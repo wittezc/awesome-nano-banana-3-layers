@@ -1,0 +1,126 @@
+{
+  "ui": {
+    "tagline": "精选 **Google Nano Banana 3** 原生分层（RGBA 透明通道、Z-order 拆件、SVG 分层、深度/法线图与 2.5D/3D 场景）高热度实战案例、开源工具与可复制 Prompt 模板。",
+    "quick_jump_label": "快速跳转：",
+    "live_demos_label": "在线体验 Demo：",
+    "nav_featured": "精选案例 (6)",
+    "nav_tools": "开源工具与演示",
+    "nav_recipes": "Prompt 模板",
+    "nav_docs": "Google 官方文档",
+    "promo_top": "想把拆好的二次元分层立绘直接变成可动的 VTuber 或 PNGTuber 形象？试试 [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)（或 [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)）。",
+    "promo_character": "将拆好的角色部件直接驱动起来：体验 [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) 或 [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)。",
+    "sec_featured": "精选高赞分层案例",
+    "sec_tools": "开源分层工具与在线演示",
+    "th_project": "项目",
+    "th_category": "分类",
+    "th_stars": "Stars",
+    "th_demo": "在线演示",
+    "th_desc": "简介",
+    "demo_link_text": "演示",
+    "sec_recipes": "可复制实战分层 Prompt 模板",
+    "recipes_intro": "点击展开任意模板即可直接复制 Prompt：",
+    "recipes_more": "完整 API 参数与避坑指南见：",
+    "categories": {
+      "character": "角色立绘、Live2D 与 VTuber 拆件",
+      "design": "海报与电商设计拆层",
+      "diagram": "科研图、架构图与可编辑 SVG/PPT",
+      "scene3d": "2.5D / 3D 场景与游戏分层",
+      "workflow": "拆图层实测、多轮编辑与工作流"
+    },
+    "card_post": "原帖",
+    "card_details": "详情",
+    "sec_refs": "Google 官方参考文档",
+    "sec_credits": "致谢与下架说明",
+    "credits_body": "本仓库收录的所有案例与演示均归原作者（`@author`）及对应开源项目维护者所有，每条条目均附原始出处链接。如您是原作者并希望修改署名或移除相关素材，请提交 Issue 或联系维护者处理。",
+    "sec_license": "开源协议",
+    "license_body": "本仓库整理内容与构建脚本采用 [MIT License](./LICENSE) 开源。"
+  },
+  "summaries": {
+    "googledeepmind-845824": "GoogleDeepMind 官方发布演示，支持点选隔离对象、场景拆层与生成透明背景。",
+    "googleai-088108": "将扁平图拆为背景、物体与文字层并自动补全遮挡，支持透明底、SVG 及 HEX 字体控制。",
+    "rickye55-047455": "2 次 API 请求约 $1、3 分钟将人物拆为 17 个图层，用于 2.5D 自动绑骨。",
+    "koraykv-934543": "将公园场景拆为 5 个深度图层，支持孤立拱门重打光与调整前后遮挡顺序。",
+    "googledevs-170655": "介绍图层拆解补全、空间遮罩与实时 SVG，并演示草图多轮转 Blender 3D 打印台灯。",
+    "higgsfield-858828": "Higgsfield 接入演示，支持图层拆解、遮罩透明、HEX 改色字体编辑与 8K 超分。",
+    "iamai-omni-592842": "开源工具 KomaRig 将插画拆为 10 个透明 RGBA 部件并补全遮挡，直出 Live2D。",
+    "javilopen-440205": "将包装袋图像拆为带透明通道的独立图层，直接选中并旋转编辑印刷图形。",
+    "sonic0828-856208": "NB3 将二次元立绘拆为独立部件，在 Antigravity 中组装为 165 FPS Live2D。",
+    "photonstorm-390559": "475 项游戏美术实测：单次拆出 20 个补全透明图层、分层 SVG、硬遮罩及 3D 贴图重绘。",
+    "misakagogogo-179347": "从单张立绘拆出 47 个像素对齐部件，在无 SDK 的 WebGL2 工作室中驱动物理与面捕。",
+    "momotomo1-584113": "API 洋红底生成 14 个零件，抠像合成 18 层 Live2D PSD 并用 Python 驱动。",
+    "lloydhightower-540252": "将单张旧橄榄球照片拆分为像素对齐的透明 PNG 图层，并自动补全干净背景。",
+    "googlecloudtech-866778": "Google Cloud API 开发指南，展示三层 SVG 拆解、透明背景与遮罩局部编辑。",
+    "nateherk-121108": "将单张产品图拆为多层并由 Claude 排布到不同景深平面，实现网页滚动视差。",
+    "nikhilbhima-375457": "将东京街景拆分为带透明背景的独立物体图层，可在画面中拆解整条街道。",
+    "kristofcreative-081189": "先生成图像再执行「convert to layers」，在编辑器中拆分为可编辑多图层。",
+    "chanduthota-686676": "将图像分层与单元素编辑集成进 Google Pics、Docs、Slides 和 Drive。",
+    "themattberman-187577": "将广告平面图拆分为可拖拽的 Figma 图层树，含人物、气泡、商品与重建背景。",
+    "sunset-evm-609756": "生成像素对齐的图层、深度图与法线图，结合 Neon 实现浏览器 60fps 实时光追重打光。",
+    "crlaze-979384": "汇总 12 项能力：3–6 层对齐 PNG 拆层、透明抠图、硬遮罩、深度图与分层 SVG。",
+    "direkturcrypto-638301": "免费版实测局部改摩托车配色、保留字体改标题，并导出镂空透明 PNG 分层海报。",
+    "jackwoth98-064309": "演示原生透明通道、图层拆解、物体抠图、硬遮罩编辑与可编辑分层 SVG 能力。",
+    "tetumemo-809204": "免 API 与 Antigravity，仅靠 Gemini Task 拆层将猫娘立绘转为 Live2D。",
+    "kumi0708-505825": "不用 Live2D SDK，用 NB3 拆层配合 FFT 定位、WebGL 网格变形与弹簧物理驱动立绘。",
+    "jangxiin-521376": "在摩天轮天空手写圈画「改成雨天」草图指令，完成精准局部图层重绘。",
+    "geekcatx-843025": "将立绘拆为 16 层零件，做出带 Stencil 眼罩与弹簧物理的 120 FPS WebGL 查看器。",
+    "direkturcrypto-187637": "2 分钟教程：免费版拆解海报为透明 PNG 图层，并保持原字体改标题与局部改色。",
+    "evanpunk2077-846843": "零手工修图，自动拆解大肥鱼立绘图层并补全遮挡，生成带视线追踪与物理晃动的网页 Live2D。",
+    "yangleiocx3-987061": "用《神奈川冲浪里》横评四款模型拆 7 层，仅 NB3 一次输出 7 张 2K 原生透明底 PNG。",
+    "jaciezyt-415445": "单文件 SVG 含 6 张 1024px Z 轴透明 RGBA 图层，跑通 2.5D 转头与表情。",
+    "qlovedudu-988608": "开源纯 WebGL 网页，用原生 RGBA 拆层实现 Live2D 互动与 9 层 3D 切片展开。",
+    "davidpham-vh-558372": "使用 NB3 视差工作流将场景拆分为多张独立透明图层，制作多层视差效果。",
+    "survivors492814-725915": "NB3 搭配 Neon 演示一键拆解独立图层、补全遮挡背景、局部重绘与可编辑分层 SVG。",
+    "densitylucky-828657": "照片转 1024×256 RGBA 4 帧精灵图与 JSON 图集，1K 单张约 $0.0336。",
+    "dextune-609663": "开源入门代码库（TS/Python/REST），提供图层拆解、分层 SVG、硬遮罩与 8K 放大示例。",
+    "egao-dene-932356": "4 轮实测：精准锁色并守住 1817×2272 Figma 透明层坐标，但 GIF 降至 360p。",
+    "alpha-cat-726773": "制作分层 3D 推镜视频，呈现推镜过程中前景逐渐虚化的分层景深效果。"
+  },
+  "tools": {
+    "scumble-app/scumble": "开源 AI 局部重绘编辑器，支持独立图层与 PSD 导出。",
+    "xikhar/playbanana3": "基于 NB3 深度与法线图在浏览器重建可交互 3D 场景。",
+    "VITASID57/nanobanana3-live2d-playground": "零依赖 WebGL Live2D 与 9 层琉璃解剖游乐场。",
+    "BAIKEMARK/happy-figure-edit": "多层科研图转可编辑 SVG/PPTX，含逐像素质检修补。",
+    "MaximeRivest/spritecraftai": "基于 AI Studio 的 NB3 精灵图 GIF 应用。",
+    "CodingCatDev/nano-banana-3-layers-starter": "TS/Python NB3 分层、SVG 与 8K 模板。",
+    "harslan/alight": "用 NB3 法线与深度图将平面图转为可打光 2.5D 场景。",
+    "machina-exm/banana-studio": "零构建本地 NB3 工作台，含空间画布、图层室与精灵游戏。",
+    "fanhhh1103/nano-banana-3-live2d-rig": "25 部件提取与零依赖 WebGL2 Live2D 查看器。",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "单图拆 5 层生成 Godot 4/WebGL2 场景。",
+    "KaishuShito/tactile-tech-slides": "用 NB3 透明图生成 16:9 HTML 幻灯片的技能。",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "基于 NB3 透明插画与前端物理交互的电子贺卡生成技能。"
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Gemini Nano Banana 3 模型卡",
+      "summary": "AI Studio 官方模型卡，介绍 gemini-nano-banana-3 的能力边界、规格限制与定价。"
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Gemini API 图像生成指南",
+      "summary": "Gemini API 官方文档，涵盖透明 RGBA 输出、图层拆解、svg_layering、硬遮罩与超分放大。"
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Nano Banana 3 开发者指南 (Google Cloud)",
+      "summary": "Google Cloud 开发者博客，详解 Interactions API 参数、分层 thinking_level 设置与多轮工作流。"
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Nano Banana 终极提示词指南",
+      "summary": "官方 Prompt 最佳实践，涵盖排版文字控制、HEX 锁色、主体隔离与避免背景伪影。"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Nano Banana 3 发布公告",
+      "summary": "Google 官方发布博客，介绍 Nano Banana 3 的原生分层、高密度视觉感知与 8K 支持。"
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Antigravity 官方博文，介绍结合 Nano Banana 3 图像生成与分层的智能体工作流。"
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Nano Banana 快速入门",
+      "summary": "可在 Colab 直接运行的官方 Jupyter Notebook 示例，快速上手 Nano Banana 生成与编辑。"
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Gemini API 图像生成文档 (ai.google.dev)",
+      "summary": "ai.google.dev 官方标准入口，重定向至 AI Studio 图像生成文档。"
+    }
+  }
+}

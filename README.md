@@ -1,18 +1,302 @@
-**English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Português (BR)](./README.pt-BR.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<div align="center">
+
+🌐 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Português (BR)](./README.pt-BR.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
 
 # Awesome Nano Banana 3 Layers — AI Image Layer Separation Examples
 
-<p align="center">
-  <img src="./assets/_readme/mosaic.jpg" alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="800" />
-</p>
+<img src="./assets/_readme/mosaic.jpg" alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="100%" />
 
 Explore curated examples of how Google Nano Banana 3 (`gemini-nano-banana-3`) lets you split an image into layers with AI—turning any flat image to layers with pixel-aligned transparent RGBA PNG extraction and editable SVG output. Browse community workflows, API parameters, and Live2D character rigging breakdowns.
 
-![Unique Cases](https://img.shields.io/badge/Unique%20Cases-38-blue) ![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-12-green) ![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-4-purple) ![Official Guides](https://img.shields.io/badge/Official%20Guides-8-orange) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-lightgrey)
+[![GitHub stars](https://img.shields.io/github/stars/wittezc/awesome-nano-banana-3-layers?style=social)](https://github.com/wittezc/awesome-nano-banana-3-layers/stargazers) ![Unique Cases](https://img.shields.io/badge/Unique%20Cases-38-blue) ![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-12-green) ![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-4-purple) ![Official Guides](https://img.shields.io/badge/Official%20Guides-8-orange) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-lightgrey)
 
-**Quick Jump:** [Tools & Demos](#open-source-layering-tools--live-demos) · [Prompt Recipes](#copy-ready-layering-prompt-recipes) · [Character, Live2D & VTuber Rigging (12)](#character-live2d--vtuber-rigging) · [Poster, E-commerce & Design Layers (3)](#poster-e-commerce--design-layers) · [2.5D, 3D Scenes & Game Environments (5)](#25d-3d-scenes--game-environments) · [Layering Techniques, Demos & Workflows (18)](#layering-techniques-demos--workflows) · [FAQ](#frequently-asked-questions-faq) · [Official Docs](#official-google-references)
+**Try Live Demos:** [🎨 Scumble](https://scumble-app.github.io/scumble/) · [🧊 PlayBanana3](https://xikhar.github.io/playbanana3/) · [🎭 Live2D Playground](https://vitasid57.github.io/nanobanana3-live2d-playground/) · [🎮 HD-2D Pipeline](https://dominonotesexpert.github.io/hd2d-nano-banana-3-pipeline/)
 
+**Quick Jump:** [Featured (6)](#featured-layering-highlights) · [Character, Live2D & VTuber Rigging (12)](#character-live2d--vtuber-rigging) · [Poster, E-commerce & Design Layers (3)](#poster-e-commerce--design-layers) · [2.5D, 3D Scenes & Game Environments (5)](#25d-3d-scenes--game-environments) · [Layering Techniques, Demos & Workflows (18)](#layering-techniques-demos--workflows) · [Tools & Demos](#open-source-layering-tools--live-demos) · [Prompt Recipes](#copy-ready-layering-prompt-recipes) · [FAQ](#frequently-asked-questions-faq) · [Official Docs](#official-google-references)
+
+</div>
+
+> [!TIP]
 > Looking to turn layered anime art straight into a working VTuber or PNGTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).
+
+## Featured Layering Highlights
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googledeepmind-845824.md"><img src="./assets/thumbs/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alph… (@GoogleDeepMind)" width="100%" /></a><br />
+      <a href="./cases/googledeepmind-845824.md"><strong>GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.</strong></a><br />
+      <sub><strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">Post</a> · <a href="./cases/googledeepmind-845824.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googleai-088108.md"><img src="./assets/thumbs/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/fo… (@GoogleAI)" width="100%" /></a><br />
+      <a href="./cases/googleai-088108.md"><strong>Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.</strong></a><br />
+      <sub><strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">Post</a> · <a href="./cases/googleai-088108.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/rickye55-047455.md"><img src="./assets/thumbs/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging. (@rickye55)" width="100%" /></a><br />
+      <a href="./cases/rickye55-047455.md"><strong>Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.</strong></a><br />
+      <sub><strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · 17 layers · <a href="https://x.com/i/status/2130463088210047455">Post</a> · <a href="./cases/rickye55-047455.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/koraykv-934543.md"><img src="./assets/thumbs/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reorderi… (@koraykv)" width="100%" /></a><br />
+      <a href="./cases/koraykv-934543.md"><strong>Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.</strong></a><br />
+      <sub><strong>@koraykv</strong> · 🎬 · ❤️ 701 · 5 layers · <a href="https://x.com/i/status/2130359160021934543">Post</a> · <a href="./cases/koraykv-934543.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/iamai-omni-592842.md"><img src="./assets/thumbs/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D riggi… (@iamai_omni)" width="100%" /></a><br />
+      <a href="./cases/iamai-omni-592842.md"><strong>KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.</strong></a><br />
+      <sub><strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">Post</a> · <a href="./cases/iamai-omni-592842.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/javilopen-440205.md"><img src="./assets/thumbs/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: Decomposes a product package into transparent layers to select and rotate printed graphics. (@javilopen)" width="100%" /></a><br />
+      <a href="./cases/javilopen-440205.md"><strong>Decomposes a product package into transparent layers to select and rotate printed graphics.</strong></a><br />
+      <sub><strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">Post</a> · <a href="./cases/javilopen-440205.md">Details</a></sub>
+    </td>
+  </tr>
+</table>
+
+## Character, Live2D & VTuber Rigging
+
+> [!TIP]
+> Turn extracted character parts into a live avatar: try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/rickye55-047455.md"><img src="./assets/thumbs/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging. (@rickye55)" width="100%" /></a><br />
+      <a href="./cases/rickye55-047455.md"><strong>Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.</strong></a><br />
+      <sub><strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · 17 layers · <a href="https://x.com/i/status/2130463088210047455">Post</a> · <a href="./cases/rickye55-047455.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/iamai-omni-592842.md"><img src="./assets/thumbs/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D riggi… (@iamai_omni)" width="100%" /></a><br />
+      <a href="./cases/iamai-omni-592842.md"><strong>KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.</strong></a><br />
+      <sub><strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">Post</a> · <a href="./cases/iamai-omni-592842.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/sonic0828-856208.md"><img src="./assets/thumbs/sonic0828-856208.jpg" alt="Nano Banana 3 layer decomposition: Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Anti… (@sonic0828)" width="100%" /></a><br />
+      <a href="./cases/sonic0828-856208.md"><strong>Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Antigravity.</strong></a><br />
+      <sub><strong>@sonic0828</strong> · 🎬 · ❤️ 320 · <a href="https://x.com/i/status/2130490442617856208">Post</a> · <a href="./cases/sonic0828-856208.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/misakagogogo-179347.md"><img src="./assets/thumbs/misakagogogo-179347.jpg" alt="Nano Banana 3 layer decomposition: Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with… (@misakagogogo)" width="100%" /></a><br />
+      <a href="./cases/misakagogogo-179347.md"><strong>Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.</strong></a><br />
+      <sub><strong>@misakagogogo</strong> · 🎬 · ❤️ 272 · 47-part rig · <a href="https://x.com/i/status/2130546112713179347">Post</a> · <a href="./cases/misakagogogo-179347.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/momotomo1-584113.md"><img src="./assets/thumbs/momotomo1-584113.jpg" alt="Nano Banana 3 layer decomposition: Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated i… (@momotomo1)" width="100%" /></a><br />
+      <a href="./cases/momotomo1-584113.md"><strong>Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.</strong></a><br />
+      <sub><strong>@momotomo1</strong> · 🎬 · ❤️ 260 · 18 layers · <a href="https://x.com/i/status/2130579862339584113">Post</a> · <a href="./cases/momotomo1-584113.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/tetumemo-809204.md"><img src="./assets/thumbs/tetumemo-809204.jpg" alt="Nano Banana 3 layer decomposition: Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no AP… (@tetumemo)" width="100%" /></a><br />
+      <a href="./cases/tetumemo-809204.md"><strong>Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).</strong></a><br />
+      <sub><strong>@tetumemo</strong> · 🎬 · ❤️ 65 · <a href="https://x.com/i/status/2130472724711809204">Post</a> · <a href="./cases/tetumemo-809204.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/kumi0708-505825.md"><img src="./assets/thumbs/kumi0708-505825.jpg" alt="Nano Banana 3 layer decomposition: Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics… (@kumi0708)" width="100%" /></a><br />
+      <a href="./cases/kumi0708-505825.md"><strong>Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics (no SDK).</strong></a><br />
+      <sub><strong>@kumi0708</strong> · 🎬 · ❤️ 62 · <a href="https://x.com/i/status/2130554834600505825">Post</a> · <a href="./cases/kumi0708-505825.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/geekcatx-843025.md"><img src="./assets/thumbs/geekcatx-843025.jpg" alt="Nano Banana 3 layer decomposition: Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye mask… (@GeekCatX)" width="100%" /></a><br />
+      <a href="./cases/geekcatx-843025.md"><strong>Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.</strong></a><br />
+      <sub><strong>@GeekCatX</strong> · 🎬 · 16 layers · <a href="https://x.com/i/status/2130587677577843025">Post</a> · <a href="./cases/geekcatx-843025.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/evanpunk2077-846843.md"><img src="./assets/thumbs/evanpunk2077-846843.jpg" alt="Nano Banana 3 layer decomposition: Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interac… (@evanpunk2077)" width="100%" /></a><br />
+      <a href="./cases/evanpunk2077-846843.md"><strong>Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interactive web rig.</strong></a><br />
+      <sub><strong>@evanpunk2077</strong> · 🎬 · <a href="https://x.com/i/status/2130585240984846843">Post</a> · <a href="./cases/evanpunk2077-846843.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/jaciezyt-415445.md"><img src="./assets/thumbs/jaciezyt-415445.jpg" alt="Nano Banana 3 layer decomposition: Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn ri… (@Jaciezyt)" width="100%" /></a><br />
+      <a href="./cases/jaciezyt-415445.md"><strong>Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.</strong></a><br />
+      <sub><strong>@Jaciezyt</strong> · 🖼️ · <a href="https://x.com/i/status/2130598891368415445">Post</a> · <a href="./cases/jaciezyt-415445.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/qlovedudu-988608.md"><img src="./assets/thumbs/qlovedudu-988608.jpg" alt="Nano Banana 3 layer decomposition: Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray sli… (@QloveDudu)" width="100%" /></a><br />
+      <a href="./cases/qlovedudu-988608.md"><strong>Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.</strong></a><br />
+      <sub><strong>@QloveDudu</strong> · 🎬 · 9 layers · <a href="https://x.com/i/status/2130541356023988608">Post</a> · <a href="./cases/qlovedudu-988608.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/densitylucky-828657.md"><img src="./assets/thumbs/densitylucky-828657.jpg" alt="Nano Banana 3 layer decomposition: Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 pe… (@Densitylucky)" width="100%" /></a><br />
+      <a href="./cases/densitylucky-828657.md"><strong>Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).</strong></a><br />
+      <sub><strong>@Densitylucky</strong> · 🎬 · <a href="https://x.com/i/status/2130557809435828657">Post</a> · <a href="./cases/densitylucky-828657.md">Details</a></sub>
+    </td>
+  </tr>
+</table>
+
+## Poster, E-commerce & Design Layers
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/javilopen-440205.md"><img src="./assets/thumbs/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: Decomposes a product package into transparent layers to select and rotate printed graphics. (@javilopen)" width="100%" /></a><br />
+      <a href="./cases/javilopen-440205.md"><strong>Decomposes a product package into transparent layers to select and rotate printed graphics.</strong></a><br />
+      <sub><strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">Post</a> · <a href="./cases/javilopen-440205.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/themattberman-187577.md"><img src="./assets/thumbs/themattberman-187577.jpg" alt="Nano Banana 3 layer decomposition: Splits an ad poster into a draggable Figma layer tree with characters, props, and rebui… (@TheMattBerman)" width="100%" /></a><br />
+      <a href="./cases/themattberman-187577.md"><strong>Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.</strong></a><br />
+      <sub><strong>@TheMattBerman</strong> · 🎬 · ❤️ 133 · <a href="https://x.com/i/status/2130445397961187577">Post</a> · <a href="./cases/themattberman-187577.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/egao-dene-932356.md"><img src="./assets/thumbs/egao-dene-932356.jpg" alt="Nano Banana 3 layer decomposition: 4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs t… (@egao_dene)" width="100%" /></a><br />
+      <a href="./cases/egao-dene-932356.md"><strong>4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.</strong></a><br />
+      <sub><strong>@egao_dene</strong> · 🎬 · <a href="https://x.com/i/status/2130518469166932356">Post</a> · <a href="./cases/egao-dene-932356.md">Details</a></sub>
+    </td>
+  </tr>
+</table>
+
+## 2.5D, 3D Scenes & Game Environments
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/koraykv-934543.md"><img src="./assets/thumbs/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reorderi… (@koraykv)" width="100%" /></a><br />
+      <a href="./cases/koraykv-934543.md"><strong>Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.</strong></a><br />
+      <sub><strong>@koraykv</strong> · 🎬 · ❤️ 701 · 5 layers · <a href="https://x.com/i/status/2130359160021934543">Post</a> · <a href="./cases/koraykv-934543.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/nateherk-121108.md"><img src="./assets/thumbs/nateherk-121108.jpg" alt="Nano Banana 3 layer decomposition: Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web… (@nateherk)" width="100%" /></a><br />
+      <a href="./cases/nateherk-121108.md"><strong>Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.</strong></a><br />
+      <sub><strong>@nateherk</strong> · 🎬 · ❤️ 218 · <a href="https://x.com/i/status/2130460840231121108">Post</a> · <a href="./cases/nateherk-121108.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/sunset-evm-609756.md"><img src="./assets/thumbs/sunset-evm-609756.jpg" alt="Nano Banana 3 layer decomposition: Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relig… (@sunset_evm)" width="100%" /></a><br />
+      <a href="./cases/sunset-evm-609756.md"><strong>Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.</strong></a><br />
+      <sub><strong>@sunset_evm</strong> · 🎬 · ❤️ 129 · <a href="https://x.com/i/status/2130439988055609756">Post</a> · <a href="./cases/sunset-evm-609756.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/davidpham-vh-558372.md"><img src="./assets/thumbs/davidpham-vh-558372.jpg" alt="Nano Banana 3 layer decomposition: Builds a multi-layer parallax scene where every plane is exported as a transparent image… (@davidpham_vh)" width="100%" /></a><br />
+      <a href="./cases/davidpham-vh-558372.md"><strong>Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.</strong></a><br />
+      <sub><strong>@davidpham_vh</strong> · 🎬 · <a href="https://x.com/i/status/2130427067355558372">Post</a> · <a href="./cases/davidpham-vh-558372.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/alpha-cat-726773.md"><img src="./assets/thumbs/alpha-cat-726773.jpg" alt="Nano Banana 3 layer decomposition: Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth lay… (@Alpha_Cat)" width="100%" /></a><br />
+      <a href="./cases/alpha-cat-726773.md"><strong>Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers.</strong></a><br />
+      <sub><strong>@Alpha_Cat</strong> · 🎬 · <a href="https://x.com/i/status/2130377869402726773">Post</a> · <a href="./cases/alpha-cat-726773.md">Details</a></sub>
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+## Layering Techniques, Demos & Workflows
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googledeepmind-845824.md"><img src="./assets/thumbs/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alph… (@GoogleDeepMind)" width="100%" /></a><br />
+      <a href="./cases/googledeepmind-845824.md"><strong>GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.</strong></a><br />
+      <sub><strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">Post</a> · <a href="./cases/googledeepmind-845824.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googleai-088108.md"><img src="./assets/thumbs/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/fo… (@GoogleAI)" width="100%" /></a><br />
+      <a href="./cases/googleai-088108.md"><strong>Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.</strong></a><br />
+      <sub><strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">Post</a> · <a href="./cases/googleai-088108.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googledevs-170655.md"><img src="./assets/thumbs/googledevs-170655.jpg" alt="Nano Banana 3 layer decomposition: Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow. (@googledevs)" width="100%" /></a><br />
+      <a href="./cases/googledevs-170655.md"><strong>Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.</strong></a><br />
+      <sub><strong>@googledevs</strong> · 🎬 · ❤️ 569 · <a href="https://x.com/i/status/2130347734054170655">Post</a> · <a href="./cases/googledevs-170655.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/higgsfield-858828.md"><img src="./assets/thumbs/higgsfield-858828.jpg" alt="Nano Banana 3 layer decomposition: Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editin… (@higgsfield)" width="100%" /></a><br />
+      <a href="./cases/higgsfield-858828.md"><strong>Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.</strong></a><br />
+      <sub><strong>@higgsfield</strong> · 🎬 · ❤️ 560 · <a href="https://x.com/i/status/2130476090015858828">Post</a> · <a href="./cases/higgsfield-858828.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/photonstorm-390559.md"><img src="./assets/thumbs/photonstorm-390559.jpg" alt="Nano Banana 3 layer decomposition: 475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG,… (@photonstorm)" width="100%" /></a><br />
+      <a href="./cases/photonstorm-390559.md"><strong>475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.</strong></a><br />
+      <sub><strong>@photonstorm</strong> · 🎬 · ❤️ 303 · 20 layers · <a href="https://x.com/i/status/2130348942789390559">Post</a> · <a href="./cases/photonstorm-390559.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/lloydhightower-540252.md"><img src="./assets/thumbs/lloydhightower-540252.jpg" alt="Nano Banana 3 layer decomposition: Converts a flat football photo into pixel-aligned transparent layers with clean backgr… (@lloydhightower)" width="100%" /></a><br />
+      <a href="./cases/lloydhightower-540252.md"><strong>Converts a flat football photo into pixel-aligned transparent layers with clean background fill.</strong></a><br />
+      <sub><strong>@lloydhightower</strong> · 🎬 · ❤️ 254 · <a href="https://x.com/i/status/2130355747955540252">Post</a> · <a href="./cases/lloydhightower-540252.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googlecloudtech-866778.md"><img src="./assets/thumbs/googlecloudtech-866778.jpg" alt="Nano Banana 3 layer decomposition: Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask… (@GoogleCloudTech)" width="100%" /></a><br />
+      <a href="./cases/googlecloudtech-866778.md"><strong>Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.</strong></a><br />
+      <sub><strong>@GoogleCloudTech</strong> · 🖼️ · ❤️ 240 · <a href="https://x.com/i/status/2130346683296866778">Post</a> · <a href="./cases/googlecloudtech-866778.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/nikhilbhima-375457.md"><img src="./assets/thumbs/nikhilbhima-375457.jpg" alt="Nano Banana 3 layer decomposition: Splits a Tokyo street scene into isolated object layers with transparent backgrounds. (@nikhilbhima)" width="100%" /></a><br />
+      <a href="./cases/nikhilbhima-375457.md"><strong>Splits a Tokyo street scene into isolated object layers with transparent backgrounds.</strong></a><br />
+      <sub><strong>@nikhilbhima</strong> · 🎬 · ❤️ 190 · <a href="https://x.com/i/status/2130391816323375457">Post</a> · <a href="./cases/nikhilbhima-375457.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/kristofcreative-081189.md"><img src="./assets/thumbs/kristofcreative-081189.jpg" alt="Nano Banana 3 layer decomposition: Generates an image and runs &quot;convert to layers&quot; inside the editor for… (@kristofcreative)" width="100%" /></a><br />
+      <a href="./cases/kristofcreative-081189.md"><strong>Generates an image and runs &quot;convert to layers&quot; inside the editor for multi-layer separation.</strong></a><br />
+      <sub><strong>@kristofcreative</strong> · 🎬 · ❤️ 182 · <a href="https://x.com/i/status/2130387448912081189">Post</a> · <a href="./cases/kristofcreative-081189.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/chanduthota-686676.md"><img src="./assets/thumbs/chanduthota-686676.jpg" alt="Nano Banana 3 layer decomposition: Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides,… (@ChanduThota)" width="100%" /></a><br />
+      <a href="./cases/chanduthota-686676.md"><strong>Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.</strong></a><br />
+      <sub><strong>@ChanduThota</strong> · 🎬 · ❤️ 138 · <a href="https://x.com/i/status/2130352171971686676">Post</a> · <a href="./cases/chanduthota-686676.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/crlaze-979384.md"><img src="./assets/thumbs/crlaze-979384.jpg" alt="Nano Banana 3 layer decomposition: 12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and laye… (@crlaze)" width="100%" /></a><br />
+      <a href="./cases/crlaze-979384.md"><strong>12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and layered SVG.</strong></a><br />
+      <sub><strong>@crlaze</strong> · 🎬 · ❤️ 102 · 3–6 aligned PNG layers · <a href="https://x.com/i/status/2130365831267979384">Post</a> · <a href="./cases/crlaze-979384.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/direkturcrypto-638301.md"><img src="./assets/thumbs/direkturcrypto-638301.jpg" alt="Nano Banana 3 layer decomposition: Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layer… (@direkturcrypto)" width="100%" /></a><br />
+      <a href="./cases/direkturcrypto-638301.md"><strong>Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).</strong></a><br />
+      <sub><strong>@direkturcrypto</strong> · 🎬 · ❤️ 90 · <a href="https://x.com/i/status/2130371686025638301">Post</a> · <a href="./cases/direkturcrypto-638301.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/jackwoth98-064309.md"><img src="./assets/thumbs/jackwoth98-064309.jpg" alt="Nano Banana 3 layer decomposition: Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and la… (@JackWoth98)" width="100%" /></a><br />
+      <a href="./cases/jackwoth98-064309.md"><strong>Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and layered SVGs.</strong></a><br />
+      <sub><strong>@JackWoth98</strong> · 🎬 · ❤️ 80 · <a href="https://x.com/i/status/2130349651828064309">Post</a> · <a href="./cases/jackwoth98-064309.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/jangxiin-521376.md"><img src="./assets/thumbs/jangxiin-521376.jpg" alt="Nano Banana 3 layer decomposition: Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edit… (@JangXiin)" width="100%" /></a><br />
+      <a href="./cases/jangxiin-521376.md"><strong>Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.</strong></a><br />
+      <sub><strong>@JangXiin</strong> · 🖼️ · <a href="https://x.com/i/status/2130550865463521376">Post</a> · <a href="./cases/jangxiin-521376.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/direkturcrypto-187637.md"><img src="./assets/thumbs/direkturcrypto-187637.jpg" alt="Nano Banana 3 layer decomposition: 2-minute walkthrough on Google&#x27;s free tier: recolor objects, swap text, and ex… (@direkturcrypto)" width="100%" /></a><br />
+      <a href="./cases/direkturcrypto-187637.md"><strong>2-minute walkthrough on Google&#x27;s free tier: recolor objects, swap text, and export transparent layers.</strong></a><br />
+      <sub><strong>@direkturcrypto</strong> · 🎬 · <a href="https://x.com/i/status/2130443304777187637">Post</a> · <a href="./cases/direkturcrypto-187637.md">Details</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/yangleiocx3-987061.md"><img src="./assets/thumbs/yangleiocx3-987061.jpg" alt="Nano Banana 3 layer decomposition: Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K al… (@yangleiocx3)" width="100%" /></a><br />
+      <a href="./cases/yangleiocx3-987061.md"><strong>Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.</strong></a><br />
+      <sub><strong>@yangleiocx3</strong> · 🎬 · 7 layers · <a href="https://x.com/i/status/2130518218468987061">Post</a> · <a href="./cases/yangleiocx3-987061.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/survivors492814-725915.md"><img src="./assets/thumbs/survivors492814-725915.jpg" alt="Nano Banana 3 layer decomposition: NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale,… (@Survivors492814)" width="100%" /></a><br />
+      <a href="./cases/survivors492814-725915.md"><strong>NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale, and layered SVG.</strong></a><br />
+      <sub><strong>@Survivors492814</strong> · 🎬 · <a href="https://x.com/i/status/2130463308486725915">Post</a> · <a href="./cases/survivors492814-725915.md">Details</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/dextune-609663.md"><img src="./assets/thumbs/dextune-609663.jpg" alt="Nano Banana 3 layer decomposition: Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and… (@dextune)" width="100%" /></a><br />
+      <a href="./cases/dextune-609663.md"><strong>Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.</strong></a><br />
+      <sub><strong>@dextune</strong> · 🖼️ · <a href="https://x.com/i/status/2130520313104609663">Post</a> · <a href="./cases/dextune-609663.md">Details</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Open-Source Layering Tools & Live Demos
 
@@ -84,283 +368,6 @@ A crisp 2D pixel-art side-scrolling hero character in an idle stance, facing rig
 </details>
 
 Full API parameters and pitfalls: [data/layering-recipes.md](./data/layering-recipes.md)
-
-## Character, Live2D & VTuber Rigging
-
-> Turn extracted character parts into a live avatar: try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/rickye55-047455.md"><img src="./assets/cases/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging. (@rickye55)" width="100%" /></a><br />
-      <strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · <a href="https://x.com/i/status/2130463088210047455">Post</a> · <a href="./cases/rickye55-047455.md">Details</a><br />
-      Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.<br />
-      <sub>17 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/iamai-omni-592842.md"><img src="./assets/cases/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D riggi… (@iamai_omni)" width="100%" /></a><br />
-      <strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">Post</a> · <a href="./cases/iamai-omni-592842.md">Details</a><br />
-      KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.<br />
-      <sub>rgba-layers, background-inpaint, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/sonic0828-856208.md"><img src="./assets/cases/sonic0828-856208.jpg" alt="Nano Banana 3 layer decomposition: Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Anti… (@sonic0828)" width="100%" /></a><br />
-      <strong>@sonic0828</strong> · 🎬 · ❤️ 320 · <a href="https://x.com/i/status/2130490442617856208">Post</a> · <a href="./cases/sonic0828-856208.md">Details</a><br />
-      Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Antigravity.<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/misakagogogo-179347.md"><img src="./assets/cases/misakagogogo-179347.jpg" alt="Nano Banana 3 layer decomposition: Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with… (@misakagogogo)" width="100%" /></a><br />
-      <strong>@misakagogogo</strong> · 🎬 · ❤️ 272 · <a href="https://x.com/i/status/2130546112713179347">Post</a> · <a href="./cases/misakagogogo-179347.md">Details</a><br />
-      Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.<br />
-      <sub>47-part rig · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/momotomo1-584113.md"><img src="./assets/cases/momotomo1-584113.jpg" alt="Nano Banana 3 layer decomposition: Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated i… (@momotomo1)" width="100%" /></a><br />
-      <strong>@momotomo1</strong> · 🎬 · ❤️ 260 · <a href="https://x.com/i/status/2130579862339584113">Post</a> · <a href="./cases/momotomo1-584113.md">Details</a><br />
-      Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.<br />
-      <sub>18 layers · background-inpaint, psd-export, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/tetumemo-809204.md"><img src="./assets/cases/tetumemo-809204.jpg" alt="Nano Banana 3 layer decomposition: Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no AP… (@tetumemo)" width="100%" /></a><br />
-      <strong>@tetumemo</strong> · 🎬 · ❤️ 65 · <a href="https://x.com/i/status/2130472724711809204">Post</a> · <a href="./cases/tetumemo-809204.md">Details</a><br />
-      Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/kumi0708-505825.md"><img src="./assets/cases/kumi0708-505825.jpg" alt="Nano Banana 3 layer decomposition: Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics… (@kumi0708)" width="100%" /></a><br />
-      <strong>@kumi0708</strong> · 🎬 · ❤️ 62 · <a href="https://x.com/i/status/2130554834600505825">Post</a> · <a href="./cases/kumi0708-505825.md">Details</a><br />
-      Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics (no SDK).<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/geekcatx-843025.md"><img src="./assets/cases/geekcatx-843025.jpg" alt="Nano Banana 3 layer decomposition: Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye mask… (@GeekCatX)" width="100%" /></a><br />
-      <strong>@GeekCatX</strong> · 🎬 · <a href="https://x.com/i/status/2130587677577843025">Post</a> · <a href="./cases/geekcatx-843025.md">Details</a><br />
-      Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.<br />
-      <sub>16 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/evanpunk2077-846843.md"><img src="./assets/cases/evanpunk2077-846843.jpg" alt="Nano Banana 3 layer decomposition: Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interac… (@evanpunk2077)" width="100%" /></a><br />
-      <strong>@evanpunk2077</strong> · 🎬 · <a href="https://x.com/i/status/2130585240984846843">Post</a> · <a href="./cases/evanpunk2077-846843.md">Details</a><br />
-      Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interactive web rig.<br />
-      <sub>rgba-layers, background-inpaint, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/jaciezyt-415445.md"><img src="./assets/cases/jaciezyt-415445.jpg" alt="Nano Banana 3 layer decomposition: Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn ri… (@Jaciezyt)" width="100%" /></a><br />
-      <strong>@Jaciezyt</strong> · 🖼️ · <a href="https://x.com/i/status/2130598891368415445">Post</a> · <a href="./cases/jaciezyt-415445.md">Details</a><br />
-      Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.<br />
-      <sub>editable-svg, rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/qlovedudu-988608.md"><img src="./assets/cases/qlovedudu-988608.jpg" alt="Nano Banana 3 layer decomposition: Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray sli… (@QloveDudu)" width="100%" /></a><br />
-      <strong>@QloveDudu</strong> · 🎬 · <a href="https://x.com/i/status/2130541356023988608">Post</a> · <a href="./cases/qlovedudu-988608.md">Details</a><br />
-      Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.<br />
-      <sub>9 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/densitylucky-828657.md"><img src="./assets/cases/densitylucky-828657.jpg" alt="Nano Banana 3 layer decomposition: Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 pe… (@Densitylucky)" width="100%" /></a><br />
-      <strong>@Densitylucky</strong> · 🎬 · <a href="https://x.com/i/status/2130557809435828657">Post</a> · <a href="./cases/densitylucky-828657.md">Details</a><br />
-      Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).<br />
-      <sub>rgba-layers, transparent-png, background-inpaint</sub>
-    </td>
-  </tr>
-</table>
-
-## Poster, E-commerce & Design Layers
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/javilopen-440205.md"><img src="./assets/cases/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: Decomposes a product package into transparent layers to select and rotate printed graphics. (@javilopen)" width="100%" /></a><br />
-      <strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">Post</a> · <a href="./cases/javilopen-440205.md">Details</a><br />
-      Decomposes a product package into transparent layers to select and rotate printed graphics.<br />
-      <sub>rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/themattberman-187577.md"><img src="./assets/cases/themattberman-187577.jpg" alt="Nano Banana 3 layer decomposition: Splits an ad poster into a draggable Figma layer tree with characters, props, and rebui… (@TheMattBerman)" width="100%" /></a><br />
-      <strong>@TheMattBerman</strong> · 🎬 · ❤️ 133 · <a href="https://x.com/i/status/2130445397961187577">Post</a> · <a href="./cases/themattberman-187577.md">Details</a><br />
-      Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.<br />
-      <sub>rgba-layers, background-inpaint, editable-svg</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/egao-dene-932356.md"><img src="./assets/cases/egao-dene-932356.jpg" alt="Nano Banana 3 layer decomposition: 4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs t… (@egao_dene)" width="100%" /></a><br />
-      <strong>@egao_dene</strong> · 🎬 · <a href="https://x.com/i/status/2130518469166932356">Post</a> · <a href="./cases/egao-dene-932356.md">Details</a><br />
-      4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.<br />
-      <sub>hex-font, transparent-png, rgba-layers</sub>
-    </td>
-  </tr>
-</table>
-
-## 2.5D, 3D Scenes & Game Environments
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/koraykv-934543.md"><img src="./assets/cases/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reorderi… (@koraykv)" width="100%" /></a><br />
-      <strong>@koraykv</strong> · 🎬 · ❤️ 701 · <a href="https://x.com/i/status/2130359160021934543">Post</a> · <a href="./cases/koraykv-934543.md">Details</a><br />
-      Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.<br />
-      <sub>5 layers · depth-normal, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/nateherk-121108.md"><img src="./assets/cases/nateherk-121108.jpg" alt="Nano Banana 3 layer decomposition: Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web… (@nateherk)" width="100%" /></a><br />
-      <strong>@nateherk</strong> · 🎬 · ❤️ 218 · <a href="https://x.com/i/status/2130460840231121108">Post</a> · <a href="./cases/nateherk-121108.md">Details</a><br />
-      Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.<br />
-      <sub>rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/sunset-evm-609756.md"><img src="./assets/cases/sunset-evm-609756.jpg" alt="Nano Banana 3 layer decomposition: Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relig… (@sunset_evm)" width="100%" /></a><br />
-      <strong>@sunset_evm</strong> · 🎬 · ❤️ 129 · <a href="https://x.com/i/status/2130439988055609756">Post</a> · <a href="./cases/sunset-evm-609756.md">Details</a><br />
-      Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.<br />
-      <sub>rgba-layers, depth-normal</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/davidpham-vh-558372.md"><img src="./assets/cases/davidpham-vh-558372.jpg" alt="Nano Banana 3 layer decomposition: Builds a multi-layer parallax scene where every plane is exported as a transparent image… (@davidpham_vh)" width="100%" /></a><br />
-      <strong>@davidpham_vh</strong> · 🎬 · <a href="https://x.com/i/status/2130427067355558372">Post</a> · <a href="./cases/davidpham-vh-558372.md">Details</a><br />
-      Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.<br />
-      <sub>transparent-png, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/alpha-cat-726773.md"><img src="./assets/cases/alpha-cat-726773.jpg" alt="Nano Banana 3 layer decomposition: Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth lay… (@Alpha_Cat)" width="100%" /></a><br />
-      <strong>@Alpha_Cat</strong> · 🎬 · <a href="https://x.com/i/status/2130377869402726773">Post</a> · <a href="./cases/alpha-cat-726773.md">Details</a><br />
-      Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers.<br />
-      <sub>Core Case</sub>
-    </td>
-    <td width="33%"></td>
-  </tr>
-</table>
-
-## Layering Techniques, Demos & Workflows
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/googledeepmind-845824.md"><img src="./assets/cases/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alph… (@GoogleDeepMind)" width="100%" /></a><br />
-      <strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">Post</a> · <a href="./cases/googledeepmind-845824.md">Details</a><br />
-      GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.<br />
-      <sub>rgba-layers, transparent-png, multi-turn</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/googleai-088108.md"><img src="./assets/cases/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/fo… (@GoogleAI)" width="100%" /></a><br />
-      <strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">Post</a> · <a href="./cases/googleai-088108.md">Details</a><br />
-      Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.<br />
-      <sub>rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/googledevs-170655.md"><img src="./assets/cases/googledevs-170655.jpg" alt="Nano Banana 3 layer decomposition: Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow. (@googledevs)" width="100%" /></a><br />
-      <strong>@googledevs</strong> · 🎬 · ❤️ 569 · <a href="https://x.com/i/status/2130347734054170655">Post</a> · <a href="./cases/googledevs-170655.md">Details</a><br />
-      Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.<br />
-      <sub>rgba-layers, background-inpaint, hard-mask</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/higgsfield-858828.md"><img src="./assets/cases/higgsfield-858828.jpg" alt="Nano Banana 3 layer decomposition: Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editin… (@higgsfield)" width="100%" /></a><br />
-      <strong>@higgsfield</strong> · 🎬 · ❤️ 560 · <a href="https://x.com/i/status/2130476090015858828">Post</a> · <a href="./cases/higgsfield-858828.md">Details</a><br />
-      Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.<br />
-      <sub>rgba-layers, hard-mask, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/photonstorm-390559.md"><img src="./assets/cases/photonstorm-390559.jpg" alt="Nano Banana 3 layer decomposition: 475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG,… (@photonstorm)" width="100%" /></a><br />
-      <strong>@photonstorm</strong> · 🎬 · ❤️ 303 · <a href="https://x.com/i/status/2130348942789390559">Post</a> · <a href="./cases/photonstorm-390559.md">Details</a><br />
-      475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.<br />
-      <sub>20 layers · rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/lloydhightower-540252.md"><img src="./assets/cases/lloydhightower-540252.jpg" alt="Nano Banana 3 layer decomposition: Converts a flat football photo into pixel-aligned transparent layers with clean backgr… (@lloydhightower)" width="100%" /></a><br />
-      <strong>@lloydhightower</strong> · 🎬 · ❤️ 254 · <a href="https://x.com/i/status/2130355747955540252">Post</a> · <a href="./cases/lloydhightower-540252.md">Details</a><br />
-      Converts a flat football photo into pixel-aligned transparent layers with clean background fill.<br />
-      <sub>transparent-png, rgba-layers, background-inpaint</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/googlecloudtech-866778.md"><img src="./assets/cases/googlecloudtech-866778.jpg" alt="Nano Banana 3 layer decomposition: Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask… (@GoogleCloudTech)" width="100%" /></a><br />
-      <strong>@GoogleCloudTech</strong> · 🖼️ · ❤️ 240 · <a href="https://x.com/i/status/2130346683296866778">Post</a> · <a href="./cases/googlecloudtech-866778.md">Details</a><br />
-      Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.<br />
-      <sub>rgba-layers, transparent-png, editable-svg</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/nikhilbhima-375457.md"><img src="./assets/cases/nikhilbhima-375457.jpg" alt="Nano Banana 3 layer decomposition: Splits a Tokyo street scene into isolated object layers with transparent backgrounds. (@nikhilbhima)" width="100%" /></a><br />
-      <strong>@nikhilbhima</strong> · 🎬 · ❤️ 190 · <a href="https://x.com/i/status/2130391816323375457">Post</a> · <a href="./cases/nikhilbhima-375457.md">Details</a><br />
-      Splits a Tokyo street scene into isolated object layers with transparent backgrounds.<br />
-      <sub>rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/kristofcreative-081189.md"><img src="./assets/cases/kristofcreative-081189.jpg" alt="Nano Banana 3 layer decomposition: Generates an image and runs &quot;convert to layers&quot; inside the editor for… (@kristofcreative)" width="100%" /></a><br />
-      <strong>@kristofcreative</strong> · 🎬 · ❤️ 182 · <a href="https://x.com/i/status/2130387448912081189">Post</a> · <a href="./cases/kristofcreative-081189.md">Details</a><br />
-      Generates an image and runs &quot;convert to layers&quot; inside the editor for multi-layer separation.<br />
-      <sub>rgba-layers</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/chanduthota-686676.md"><img src="./assets/cases/chanduthota-686676.jpg" alt="Nano Banana 3 layer decomposition: Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides,… (@ChanduThota)" width="100%" /></a><br />
-      <strong>@ChanduThota</strong> · 🎬 · ❤️ 138 · <a href="https://x.com/i/status/2130352171971686676">Post</a> · <a href="./cases/chanduthota-686676.md">Details</a><br />
-      Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.<br />
-      <sub>rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/crlaze-979384.md"><img src="./assets/cases/crlaze-979384.jpg" alt="Nano Banana 3 layer decomposition: 12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and laye… (@crlaze)" width="100%" /></a><br />
-      <strong>@crlaze</strong> · 🎬 · ❤️ 102 · <a href="https://x.com/i/status/2130365831267979384">Post</a> · <a href="./cases/crlaze-979384.md">Details</a><br />
-      12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and layered SVG.<br />
-      <sub>3–6 aligned PNG layers · multi-turn, hard-mask, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/direkturcrypto-638301.md"><img src="./assets/cases/direkturcrypto-638301.jpg" alt="Nano Banana 3 layer decomposition: Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layer… (@direkturcrypto)" width="100%" /></a><br />
-      <strong>@direkturcrypto</strong> · 🎬 · ❤️ 90 · <a href="https://x.com/i/status/2130371686025638301">Post</a> · <a href="./cases/direkturcrypto-638301.md">Details</a><br />
-      Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).<br />
-      <sub>rgba-layers, transparent-png, hex-font</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/jackwoth98-064309.md"><img src="./assets/cases/jackwoth98-064309.jpg" alt="Nano Banana 3 layer decomposition: Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and la… (@JackWoth98)" width="100%" /></a><br />
-      <strong>@JackWoth98</strong> · 🎬 · ❤️ 80 · <a href="https://x.com/i/status/2130349651828064309">Post</a> · <a href="./cases/jackwoth98-064309.md">Details</a><br />
-      Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and layered SVGs.<br />
-      <sub>transparent-png, rgba-layers, hard-mask</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/jangxiin-521376.md"><img src="./assets/cases/jangxiin-521376.jpg" alt="Nano Banana 3 layer decomposition: Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edit… (@JangXiin)" width="100%" /></a><br />
-      <strong>@JangXiin</strong> · 🖼️ · <a href="https://x.com/i/status/2130550865463521376">Post</a> · <a href="./cases/jangxiin-521376.md">Details</a><br />
-      Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.<br />
-      <sub>hard-mask</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/direkturcrypto-187637.md"><img src="./assets/cases/direkturcrypto-187637.jpg" alt="Nano Banana 3 layer decomposition: 2-minute walkthrough on Google&#x27;s free tier: recolor objects, swap text, and ex… (@direkturcrypto)" width="100%" /></a><br />
-      <strong>@direkturcrypto</strong> · 🎬 · <a href="https://x.com/i/status/2130443304777187637">Post</a> · <a href="./cases/direkturcrypto-187637.md">Details</a><br />
-      2-minute walkthrough on Google&#x27;s free tier: recolor objects, swap text, and export transparent layers.<br />
-      <sub>rgba-layers, transparent-png, hex-font</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/yangleiocx3-987061.md"><img src="./assets/cases/yangleiocx3-987061.jpg" alt="Nano Banana 3 layer decomposition: Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K al… (@yangleiocx3)" width="100%" /></a><br />
-      <strong>@yangleiocx3</strong> · 🎬 · <a href="https://x.com/i/status/2130518218468987061">Post</a> · <a href="./cases/yangleiocx3-987061.md">Details</a><br />
-      Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.<br />
-      <sub>7 layers · transparent-png, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/survivors492814-725915.md"><img src="./assets/cases/survivors492814-725915.jpg" alt="Nano Banana 3 layer decomposition: NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale,… (@Survivors492814)" width="100%" /></a><br />
-      <strong>@Survivors492814</strong> · 🎬 · <a href="https://x.com/i/status/2130463308486725915">Post</a> · <a href="./cases/survivors492814-725915.md">Details</a><br />
-      NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale, and layered SVG.<br />
-      <sub>rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/dextune-609663.md"><img src="./assets/cases/dextune-609663.jpg" alt="Nano Banana 3 layer decomposition: Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and… (@dextune)" width="100%" /></a><br />
-      <strong>@dextune</strong> · 🖼️ · <a href="https://x.com/i/status/2130520313104609663">Post</a> · <a href="./cases/dextune-609663.md">Details</a><br />
-      Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.<br />
-      <sub>rgba-layers, editable-svg, hard-mask</sub>
-    </td>
-  </tr>
-</table>
 
 ## Frequently Asked Questions (FAQ)
 

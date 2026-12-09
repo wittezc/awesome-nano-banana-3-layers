@@ -1,18 +1,302 @@
-[English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語** · [한국어](./README.ko.md) · [Português (BR)](./README.pt-BR.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<div align="center">
+
+🌐 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語** · [한국어](./README.ko.md) · [Português (BR)](./README.pt-BR.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
 
 # Awesome Nano Banana 3 Layers — AIでイラストをレイヤー分けした実例
 
-<p align="center">
-  <img src="./assets/_readme/mosaic.jpg" alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="800" />
-</p>
+<img src="./assets/_readme/mosaic.jpg" alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="100%" />
 
 Google Nano Banana 3（`gemini-nano-banana-3`）を使った AI レイヤー分け（レイヤー分割）、ピクセル単位で一致した透過 PNG（RGBA）抽出、編集可能な SVG 生成の実例を詳しく解説。コミュニティ検証済みのイラスト パーツ分け・Live2D パーツ分けレシピや API 設定をまとめています。
 
-![Unique Cases](https://img.shields.io/badge/Unique%20Cases-38-blue) ![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-12-green) ![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-4-purple) ![Official Guides](https://img.shields.io/badge/Official%20Guides-8-orange) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-lightgrey)
+[![GitHub stars](https://img.shields.io/github/stars/wittezc/awesome-nano-banana-3-layers?style=social)](https://github.com/wittezc/awesome-nano-banana-3-layers/stargazers) ![Unique Cases](https://img.shields.io/badge/Unique%20Cases-38-blue) ![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-12-green) ![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-4-purple) ![Official Guides](https://img.shields.io/badge/Official%20Guides-8-orange) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-lightgrey)
 
-**クイックジャンプ：** [ツール・デモ](#オープンソースのレイヤー分けツール--ライブデモ) · [プロンプトレシピ](#コピペで使えるレイヤー分けプロンプトレシピ) · [キャラクター・イラスト パーツ分け・Live2D・VTuber (12)](#キャラクターイラスト-パーツ分けlive2dvtuber) · [ポスター・EC・デザイン用レイヤー (3)](#ポスターecデザイン用レイヤー) · [2.5D・3D シーン・ゲーム背景 (5)](#25d3d-シーンゲーム背景) · [レイヤー分けテクニック・デモ・ワークフロー (18)](#レイヤー分けテクニックデモワークフロー) · [よくある質問](#よくある質問faq) · [公式ドキュメント](#google-公式リファレンス)
+**ライブデモを試す：** [🎨 Scumble](https://scumble-app.github.io/scumble/) · [🧊 PlayBanana3](https://xikhar.github.io/playbanana3/) · [🎭 Live2D Playground](https://vitasid57.github.io/nanobanana3-live2d-playground/) · [🎮 HD-2D Pipeline](https://dominonotesexpert.github.io/hd2d-nano-banana-3-pipeline/)
 
+**クイックジャンプ：** [厳選6選](#注目のレイヤー分け実例厳選6選) · [キャラクター・イラスト パーツ分け・Live2D・VTuber (12)](#キャラクターイラスト-パーツ分けlive2dvtuber) · [ポスター・EC・デザイン用レイヤー (3)](#ポスターecデザイン用レイヤー) · [2.5D・3D シーン・ゲーム背景 (5)](#25d3d-シーンゲーム背景) · [レイヤー分けテクニック・デモ・ワークフロー (18)](#レイヤー分けテクニックデモワークフロー) · [ツール・デモ](#オープンソースのレイヤー分けツール--ライブデモ) · [プロンプトレシピ](#コピペで使えるレイヤー分けプロンプトレシピ) · [よくある質問](#よくある質問faq) · [公式ドキュメント](#google-公式リファレンス)
+
+</div>
+
+> [!TIP]
 > レイヤー分けしたアニメイラストをそのまま動く VTuber / PNGTuber アバターにしたいですか？ [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)（または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)）をお試しください。
+
+## 注目のレイヤー分け実例（厳選6選）
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googledeepmind-845824.md"><img src="./assets/thumbs/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。 (@GoogleDeepMind)" width="100%" /></a><br />
+      <a href="./cases/googledeepmind-845824.md"><strong>GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。</strong></a><br />
+      <sub><strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">投稿</a> · <a href="./cases/googledeepmind-845824.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googleai-088108.md"><img src="./assets/thumbs/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: 1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。 (@GoogleAI)" width="100%" /></a><br />
+      <a href="./cases/googleai-088108.md"><strong>1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。</strong></a><br />
+      <sub><strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">投稿</a> · <a href="./cases/googleai-088108.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/rickye55-047455.md"><img src="./assets/thumbs/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: 2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。 (@rickye55)" width="100%" /></a><br />
+      <a href="./cases/rickye55-047455.md"><strong>2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。</strong></a><br />
+      <sub><strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · 17 layers · <a href="https://x.com/i/status/2130463088210047455">投稿</a> · <a href="./cases/rickye55-047455.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/koraykv-934543.md"><img src="./assets/thumbs/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: 公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。 (@koraykv)" width="100%" /></a><br />
+      <a href="./cases/koraykv-934543.md"><strong>公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。</strong></a><br />
+      <sub><strong>@koraykv</strong> · 🎬 · ❤️ 701 · 5 layers · <a href="https://x.com/i/status/2130359160021934543">投稿</a> · <a href="./cases/koraykv-934543.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/iamai-omni-592842.md"><img src="./assets/thumbs/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。 (@iamai_omni)" width="100%" /></a><br />
+      <a href="./cases/iamai-omni-592842.md"><strong>オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。</strong></a><br />
+      <sub><strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">投稿</a> · <a href="./cases/iamai-omni-592842.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/javilopen-440205.md"><img src="./assets/thumbs/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: 商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。 (@javilopen)" width="100%" /></a><br />
+      <a href="./cases/javilopen-440205.md"><strong>商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。</strong></a><br />
+      <sub><strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">投稿</a> · <a href="./cases/javilopen-440205.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+</table>
+
+## キャラクター・イラスト パーツ分け・Live2D・VTuber
+
+> [!TIP]
+> 抽出したキャラクターパーツを動くアバターに：[MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) を試す。
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/rickye55-047455.md"><img src="./assets/thumbs/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: 2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。 (@rickye55)" width="100%" /></a><br />
+      <a href="./cases/rickye55-047455.md"><strong>2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。</strong></a><br />
+      <sub><strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · 17 layers · <a href="https://x.com/i/status/2130463088210047455">投稿</a> · <a href="./cases/rickye55-047455.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/iamai-omni-592842.md"><img src="./assets/thumbs/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。 (@iamai_omni)" width="100%" /></a><br />
+      <a href="./cases/iamai-omni-592842.md"><strong>オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。</strong></a><br />
+      <sub><strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">投稿</a> · <a href="./cases/iamai-omni-592842.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/sonic0828-856208.md"><img src="./assets/thumbs/sonic0828-856208.jpg" alt="Nano Banana 3 layer decomposition: アニメイラストを独立したパーツに分割し、Antigravity 上で 165 FPS で動く Live2D リグを構築。 (@sonic0828)" width="100%" /></a><br />
+      <a href="./cases/sonic0828-856208.md"><strong>アニメイラストを独立したパーツに分割し、Antigravity 上で 165 FPS で動く Live2D リグを構築。</strong></a><br />
+      <sub><strong>@sonic0828</strong> · 🎬 · ❤️ 320 · <a href="https://x.com/i/status/2130490442617856208">投稿</a> · <a href="./cases/sonic0828-856208.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/misakagogogo-179347.md"><img src="./assets/thumbs/misakagogogo-179347.jpg" alt="Nano Banana 3 layer decomposition: 三面図を 47 パーツのリグに分解し、SDK 不要の WebGL2 Live2D スタジオで ARKit トラッキングに対応。 (@misakagogogo)" width="100%" /></a><br />
+      <a href="./cases/misakagogogo-179347.md"><strong>三面図を 47 パーツのリグに分解し、SDK 不要の WebGL2 Live2D スタジオで ARKit トラッキングに対応。</strong></a><br />
+      <sub><strong>@misakagogogo</strong> · 🎬 · ❤️ 272 · 47-part rig · <a href="https://x.com/i/status/2130546112713179347">投稿</a> · <a href="./cases/misakagogogo-179347.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/momotomo1-584113.md"><img src="./assets/thumbs/momotomo1-584113.jpg" alt="Nano Banana 3 layer decomposition: API 経由で #FF00FF マゼンタ背景の 14 パーツを生成し、クロマキー抜きの 18 層 Live2D PSD として Python でアニメーション。 (@momotomo1)" width="100%" /></a><br />
+      <a href="./cases/momotomo1-584113.md"><strong>API 経由で #FF00FF マゼンタ背景の 14 パーツを生成し、クロマキー抜きの 18 層 Live2D PSD として Python でアニメーション。</strong></a><br />
+      <sub><strong>@momotomo1</strong> · 🎬 · ❤️ 260 · 18 layers · <a href="https://x.com/i/status/2130579862339584113">投稿</a> · <a href="./cases/momotomo1-584113.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/tetumemo-809204.md"><img src="./assets/thumbs/tetumemo-809204.jpg" alt="Nano Banana 3 layer decomposition: API を使わず Gemini Task のみを使い、猫耳アニメイラストを Live2D 風アバターに変換。 (@tetumemo)" width="100%" /></a><br />
+      <a href="./cases/tetumemo-809204.md"><strong>API を使わず Gemini Task のみを使い、猫耳アニメイラストを Live2D 風アバターに変換。</strong></a><br />
+      <sub><strong>@tetumemo</strong> · 🎬 · ❤️ 65 · <a href="https://x.com/i/status/2130472724711809204">投稿</a> · <a href="./cases/tetumemo-809204.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/kumi0708-505825.md"><img src="./assets/thumbs/kumi0708-505825.jpg" alt="Nano Banana 3 layer decomposition: NB3 レイヤー分割、FFT 配置、スプリング物理演算を用いた SDK 不要のオープンソース WebGL Live2D ビューア。 (@kumi0708)" width="100%" /></a><br />
+      <a href="./cases/kumi0708-505825.md"><strong>NB3 レイヤー分割、FFT 配置、スプリング物理演算を用いた SDK 不要のオープンソース WebGL Live2D ビューア。</strong></a><br />
+      <sub><strong>@kumi0708</strong> · 🎬 · ❤️ 62 · <a href="https://x.com/i/status/2130554834600505825">投稿</a> · <a href="./cases/kumi0708-505825.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/geekcatx-843025.md"><img src="./assets/thumbs/geekcatx-843025.jpg" alt="Nano Banana 3 layer decomposition: イラストを 16 パーツに分割し、目のステンシルマスクを備えた 120 FPS の WebGL Live2D ビューアを構築。 (@GeekCatX)" width="100%" /></a><br />
+      <a href="./cases/geekcatx-843025.md"><strong>イラストを 16 パーツに分割し、目のステンシルマスクを備えた 120 FPS の WebGL Live2D ビューアを構築。</strong></a><br />
+      <sub><strong>@GeekCatX</strong> · 🎬 · 16 layers · <a href="https://x.com/i/status/2130587677577843025">投稿</a> · <a href="./cases/geekcatx-843025.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/evanpunk2077-846843.md"><img src="./assets/thumbs/evanpunk2077-846843.jpg" alt="Nano Banana 3 layer decomposition: 手作業ゼロの Live2D パイプライン：クジラのマスコットを自動パーツ分割＆補完し、インタラクティブな Web リグに変換。 (@evanpunk2077)" width="100%" /></a><br />
+      <a href="./cases/evanpunk2077-846843.md"><strong>手作業ゼロの Live2D パイプライン：クジラのマスコットを自動パーツ分割＆補完し、インタラクティブな Web リグに変換。</strong></a><br />
+      <sub><strong>@evanpunk2077</strong> · 🎬 · <a href="https://x.com/i/status/2130585240984846843">投稿</a> · <a href="./cases/evanpunk2077-846843.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/jaciezyt-415445.md"><img src="./assets/thumbs/jaciezyt-415445.jpg" alt="Nano Banana 3 layer decomposition: 2.5D の首振りリギング向けに、Z 順で並んだ 1024px の RGBA レイヤー 6 層を含む単一のマルチレイヤー SVG を生成。 (@Jaciezyt)" width="100%" /></a><br />
+      <a href="./cases/jaciezyt-415445.md"><strong>2.5D の首振りリギング向けに、Z 順で並んだ 1024px の RGBA レイヤー 6 層を含む単一のマルチレイヤー SVG を生成。</strong></a><br />
+      <sub><strong>@Jaciezyt</strong> · 🖼️ · <a href="https://x.com/i/status/2130598891368415445">投稿</a> · <a href="./cases/jaciezyt-415445.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/qlovedudu-988608.md"><img src="./assets/thumbs/qlovedudu-988608.jpg" alt="Nano Banana 3 layer decomposition: 依存関係ゼロのオープンソース WebGL デュアルモードアプリ：Live2D 物理演算と 9 層 3D X 線スライス表示に対応。 (@QloveDudu)" width="100%" /></a><br />
+      <a href="./cases/qlovedudu-988608.md"><strong>依存関係ゼロのオープンソース WebGL デュアルモードアプリ：Live2D 物理演算と 9 層 3D X 線スライス表示に対応。</strong></a><br />
+      <sub><strong>@QloveDudu</strong> · 🎬 · 9 layers · <a href="https://x.com/i/status/2130541356023988608">投稿</a> · <a href="./cases/qlovedudu-988608.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/densitylucky-828657.md"><img src="./assets/thumbs/densitylucky-828657.jpg" alt="Nano Banana 3 layer decomposition: 写真から 4 フレームの 1024x256 RGBA スプライトシートと JSON アトラスを生成（1K 画像あたり約 $0.0336）。 (@Densitylucky)" width="100%" /></a><br />
+      <a href="./cases/densitylucky-828657.md"><strong>写真から 4 フレームの 1024x256 RGBA スプライトシートと JSON アトラスを生成（1K 画像あたり約 $0.0336）。</strong></a><br />
+      <sub><strong>@Densitylucky</strong> · 🎬 · <a href="https://x.com/i/status/2130557809435828657">投稿</a> · <a href="./cases/densitylucky-828657.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+</table>
+
+## ポスター・EC・デザイン用レイヤー
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/javilopen-440205.md"><img src="./assets/thumbs/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: 商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。 (@javilopen)" width="100%" /></a><br />
+      <a href="./cases/javilopen-440205.md"><strong>商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。</strong></a><br />
+      <sub><strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">投稿</a> · <a href="./cases/javilopen-440205.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/themattberman-187577.md"><img src="./assets/thumbs/themattberman-187577.jpg" alt="Nano Banana 3 layer decomposition: 広告ポスターをキャラクター、小道具、再構築された背景を含むドラッグ可能な Figma レイヤーツリーに分解。 (@TheMattBerman)" width="100%" /></a><br />
+      <a href="./cases/themattberman-187577.md"><strong>広告ポスターをキャラクター、小道具、再構築された背景を含むドラッグ可能な Figma レイヤーツリーに分解。</strong></a><br />
+      <sub><strong>@TheMattBerman</strong> · 🎬 · ❤️ 133 · <a href="https://x.com/i/status/2130445397961187577">投稿</a> · <a href="./cases/themattberman-187577.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/egao-dene-932356.md"><img src="./assets/thumbs/egao-dene-932356.jpg" alt="Nano Banana 3 layer decomposition: 4 ターンの広告制作テスト：#EA580C のカラー指定と 1817x2272 Figma キャンバスの位置合わせは厳守（GIF 出力時は 360p に低下）。 (@egao_dene)" width="100%" /></a><br />
+      <a href="./cases/egao-dene-932356.md"><strong>4 ターンの広告制作テスト：#EA580C のカラー指定と 1817x2272 Figma キャンバスの位置合わせは厳守（GIF 出力時は 360p に低下）。</strong></a><br />
+      <sub><strong>@egao_dene</strong> · 🎬 · <a href="https://x.com/i/status/2130518469166932356">投稿</a> · <a href="./cases/egao-dene-932356.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+</table>
+
+## 2.5D・3D シーン・ゲーム背景
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/koraykv-934543.md"><img src="./assets/thumbs/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: 公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。 (@koraykv)" width="100%" /></a><br />
+      <a href="./cases/koraykv-934543.md"><strong>公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。</strong></a><br />
+      <sub><strong>@koraykv</strong> · 🎬 · ❤️ 701 · 5 layers · <a href="https://x.com/i/status/2130359160021934543">投稿</a> · <a href="./cases/koraykv-934543.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/nateherk-121108.md"><img src="./assets/thumbs/nateherk-121108.jpg" alt="Nano Banana 3 layer decomposition: 商品写真をレイヤー分割し、Claude で多層スクロール・パララックスの Web デザインへ組み上げ。 (@nateherk)" width="100%" /></a><br />
+      <a href="./cases/nateherk-121108.md"><strong>商品写真をレイヤー分割し、Claude で多層スクロール・パララックスの Web デザインへ組み上げ。</strong></a><br />
+      <sub><strong>@nateherk</strong> · 🎬 · ❤️ 218 · <a href="https://x.com/i/status/2130460840231121108">投稿</a> · <a href="./cases/nateherk-121108.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/sunset-evm-609756.md"><img src="./assets/thumbs/sunset-evm-609756.jpg" alt="Nano Banana 3 layer decomposition: ブラウザ上で 60fps のレイマーチング・リライティングを行うため、ピクセル一致したレイヤー、深度マップ、法線マップを生成。 (@sunset_evm)" width="100%" /></a><br />
+      <a href="./cases/sunset-evm-609756.md"><strong>ブラウザ上で 60fps のレイマーチング・リライティングを行うため、ピクセル一致したレイヤー、深度マップ、法線マップを生成。</strong></a><br />
+      <sub><strong>@sunset_evm</strong> · 🎬 · ❤️ 129 · <a href="https://x.com/i/status/2130439988055609756">投稿</a> · <a href="./cases/sunset-evm-609756.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/davidpham-vh-558372.md"><img src="./assets/thumbs/davidpham-vh-558372.jpg" alt="Nano Banana 3 layer decomposition: NB3 を使ってすべての平面を透過画像として書き出し、多層パララックスシーンを構築。 (@davidpham_vh)" width="100%" /></a><br />
+      <a href="./cases/davidpham-vh-558372.md"><strong>NB3 を使ってすべての平面を透過画像として書き出し、多層パララックスシーンを構築。</strong></a><br />
+      <sub><strong>@davidpham_vh</strong> · 🎬 · <a href="https://x.com/i/status/2130427067355558372">投稿</a> · <a href="./cases/davidpham-vh-558372.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/alpha-cat-726773.md"><img src="./assets/thumbs/alpha-cat-726773.jpg" alt="Nano Banana 3 layer decomposition: NB3 の深度レイヤーを活用し、手前のボケ感が徐々に強まる立体的な 3D プッシュイン動画を制作。 (@Alpha_Cat)" width="100%" /></a><br />
+      <a href="./cases/alpha-cat-726773.md"><strong>NB3 の深度レイヤーを活用し、手前のボケ感が徐々に強まる立体的な 3D プッシュイン動画を制作。</strong></a><br />
+      <sub><strong>@Alpha_Cat</strong> · 🎬 · <a href="https://x.com/i/status/2130377869402726773">投稿</a> · <a href="./cases/alpha-cat-726773.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+## レイヤー分けテクニック・デモ・ワークフロー
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googledeepmind-845824.md"><img src="./assets/thumbs/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。 (@GoogleDeepMind)" width="100%" /></a><br />
+      <a href="./cases/googledeepmind-845824.md"><strong>GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。</strong></a><br />
+      <sub><strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">投稿</a> · <a href="./cases/googledeepmind-845824.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googleai-088108.md"><img src="./assets/thumbs/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: 1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。 (@GoogleAI)" width="100%" /></a><br />
+      <a href="./cases/googleai-088108.md"><strong>1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。</strong></a><br />
+      <sub><strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">投稿</a> · <a href="./cases/googleai-088108.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/googledevs-170655.md"><img src="./assets/thumbs/googledevs-170655.jpg" alt="Nano Banana 3 layer decomposition: レイヤー分解、ハードマスク、編集可能な SVG、手描きスケッチから Blender 3D ランプを作るワークフローを解説。 (@googledevs)" width="100%" /></a><br />
+      <a href="./cases/googledevs-170655.md"><strong>レイヤー分解、ハードマスク、編集可能な SVG、手描きスケッチから Blender 3D ランプを作るワークフローを解説。</strong></a><br />
+      <sub><strong>@googledevs</strong> · 🎬 · ❤️ 569 · <a href="https://x.com/i/status/2130347734054170655">投稿</a> · <a href="./cases/googledevs-170655.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/higgsfield-858828.md"><img src="./assets/thumbs/higgsfield-858828.jpg" alt="Nano Banana 3 layer decomposition: Higgsfield 統合デモ：レイヤー分解、マスク生成、透過処理、HEX カラーおよびフォントの編集に対応。 (@higgsfield)" width="100%" /></a><br />
+      <a href="./cases/higgsfield-858828.md"><strong>Higgsfield 統合デモ：レイヤー分解、マスク生成、透過処理、HEX カラーおよびフォントの編集に対応。</strong></a><br />
+      <sub><strong>@higgsfield</strong> · 🎬 · ❤️ 560 · <a href="https://x.com/i/status/2130476090015858828">投稿</a> · <a href="./cases/higgsfield-858828.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/photonstorm-390559.md"><img src="./assets/thumbs/photonstorm-390559.jpg" alt="Nano Banana 3 layer decomposition: ゲームアート向け 475 件の検証テスト：インペインティング付き 20 層分離、透過 PNG、レイヤー化 SVG、UV マップを網羅。 (@photonstorm)" width="100%" /></a><br />
+      <a href="./cases/photonstorm-390559.md"><strong>ゲームアート向け 475 件の検証テスト：インペインティング付き 20 層分離、透過 PNG、レイヤー化 SVG、UV マップを網羅。</strong></a><br />
+      <sub><strong>@photonstorm</strong> · 🎬 · ❤️ 303 · 20 layers · <a href="https://x.com/i/status/2130348942789390559">投稿</a> · <a href="./cases/photonstorm-390559.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/lloydhightower-540252.md"><img src="./assets/thumbs/lloydhightower-540252.jpg" alt="Nano Banana 3 layer decomposition: サッカーの写真をピクセル単位で一致した透過レイヤーに変換し、背景もクリーンに補完。 (@lloydhightower)" width="100%" /></a><br />
+      <a href="./cases/lloydhightower-540252.md"><strong>サッカーの写真をピクセル単位で一致した透過レイヤーに変換し、背景もクリーンに補完。</strong></a><br />
+      <sub><strong>@lloydhightower</strong> · 🎬 · ❤️ 254 · <a href="https://x.com/i/status/2130355747955540252">投稿</a> · <a href="./cases/lloydhightower-540252.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/googlecloudtech-866778.md"><img src="./assets/thumbs/googlecloudtech-866778.jpg" alt="Nano Banana 3 layer decomposition: Google Cloud API ガイド：3 層 SVG 分解、透過 PNG 出力、マスクベースの編集手法を解説。 (@GoogleCloudTech)" width="100%" /></a><br />
+      <a href="./cases/googlecloudtech-866778.md"><strong>Google Cloud API ガイド：3 層 SVG 分解、透過 PNG 出力、マスクベースの編集手法を解説。</strong></a><br />
+      <sub><strong>@GoogleCloudTech</strong> · 🖼️ · ❤️ 240 · <a href="https://x.com/i/status/2130346683296866778">投稿</a> · <a href="./cases/googlecloudtech-866778.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/nikhilbhima-375457.md"><img src="./assets/thumbs/nikhilbhima-375457.jpg" alt="Nano Banana 3 layer decomposition: 東京の街並みを透過背景付きの独立したオブジェクトレイヤーに分割。 (@nikhilbhima)" width="100%" /></a><br />
+      <a href="./cases/nikhilbhima-375457.md"><strong>東京の街並みを透過背景付きの独立したオブジェクトレイヤーに分割。</strong></a><br />
+      <sub><strong>@nikhilbhima</strong> · 🎬 · ❤️ 190 · <a href="https://x.com/i/status/2130391816323375457">投稿</a> · <a href="./cases/nikhilbhima-375457.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/kristofcreative-081189.md"><img src="./assets/thumbs/kristofcreative-081189.jpg" alt="Nano Banana 3 layer decomposition: 画像を生成し、エディタ内の「レイヤーに変換」機能を使ってマルチレイヤーに分離。 (@kristofcreative)" width="100%" /></a><br />
+      <a href="./cases/kristofcreative-081189.md"><strong>画像を生成し、エディタ内の「レイヤーに変換」機能を使ってマルチレイヤーに分離。</strong></a><br />
+      <sub><strong>@kristofcreative</strong> · 🎬 · ❤️ 182 · <a href="https://x.com/i/status/2130387448912081189">投稿</a> · <a href="./cases/kristofcreative-081189.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/chanduthota-686676.md"><img src="./assets/thumbs/chanduthota-686676.jpg" alt="Nano Banana 3 layer decomposition: NB3 のレイヤー分割と単一要素編集を Google フォト、ドキュメント、スライド、ドライブに統合。 (@ChanduThota)" width="100%" /></a><br />
+      <a href="./cases/chanduthota-686676.md"><strong>NB3 のレイヤー分割と単一要素編集を Google フォト、ドキュメント、スライド、ドライブに統合。</strong></a><br />
+      <sub><strong>@ChanduThota</strong> · 🎬 · ❤️ 138 · <a href="https://x.com/i/status/2130352171971686676">投稿</a> · <a href="./cases/chanduthota-686676.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/crlaze-979384.md"><img src="./assets/thumbs/crlaze-979384.jpg" alt="Nano Banana 3 layer decomposition: 12 機能のショーケース：3〜6 層の位置合わせ済み PNG、深度マップ、ハードマスク、切り抜き、レイヤー化 SVG を紹介。 (@crlaze)" width="100%" /></a><br />
+      <a href="./cases/crlaze-979384.md"><strong>12 機能のショーケース：3〜6 層の位置合わせ済み PNG、深度マップ、ハードマスク、切り抜き、レイヤー化 SVG を紹介。</strong></a><br />
+      <sub><strong>@crlaze</strong> · 🎬 · ❤️ 102 · 3–6 aligned PNG layers · <a href="https://x.com/i/status/2130365831267979384">投稿</a> · <a href="./cases/crlaze-979384.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/direkturcrypto-638301.md"><img src="./assets/thumbs/direkturcrypto-638301.jpg" alt="Nano Banana 3 layer decomposition: 無料枠での検証：自転車の色変更、ポスターフォントの保持、透過 PNG レイヤー（スポークまで分離）の書き出し。 (@direkturcrypto)" width="100%" /></a><br />
+      <a href="./cases/direkturcrypto-638301.md"><strong>無料枠での検証：自転車の色変更、ポスターフォントの保持、透過 PNG レイヤー（スポークまで分離）の書き出し。</strong></a><br />
+      <sub><strong>@direkturcrypto</strong> · 🎬 · ❤️ 90 · <a href="https://x.com/i/status/2130371686025638301">投稿</a> · <a href="./cases/direkturcrypto-638301.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/jackwoth98-064309.md"><img src="./assets/thumbs/jackwoth98-064309.jpg" alt="Nano Banana 3 layer decomposition: ローンチデモ：ネイティブ透過、レイヤー分割、切り抜き、ハードマスク、レイヤー化 SVG 出力をハイライト。 (@JackWoth98)" width="100%" /></a><br />
+      <a href="./cases/jackwoth98-064309.md"><strong>ローンチデモ：ネイティブ透過、レイヤー分割、切り抜き、ハードマスク、レイヤー化 SVG 出力をハイライト。</strong></a><br />
+      <sub><strong>@JackWoth98</strong> · 🎬 · ❤️ 80 · <a href="https://x.com/i/status/2130349651828064309">投稿</a> · <a href="./cases/jackwoth98-064309.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/jangxiin-521376.md"><img src="./assets/thumbs/jangxiin-521376.jpg" alt="Nano Banana 3 layer decomposition: 観覧車の空に手書きのメモ書き（スクリブル）を描き込むことで、狙った箇所だけをピンポイントでレイヤー編集。 (@JangXiin)" width="100%" /></a><br />
+      <a href="./cases/jangxiin-521376.md"><strong>観覧車の空に手書きのメモ書き（スクリブル）を描き込むことで、狙った箇所だけをピンポイントでレイヤー編集。</strong></a><br />
+      <sub><strong>@JangXiin</strong> · 🖼️ · <a href="https://x.com/i/status/2130550865463521376">投稿</a> · <a href="./cases/jangxiin-521376.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/direkturcrypto-187637.md"><img src="./assets/thumbs/direkturcrypto-187637.jpg" alt="Nano Banana 3 layer decomposition: Google 無料枠での 2 分間ウォークスルー：オブジェクトの色変更、テキスト差し替え、透過レイヤーの書き出し。 (@direkturcrypto)" width="100%" /></a><br />
+      <a href="./cases/direkturcrypto-187637.md"><strong>Google 無料枠での 2 分間ウォークスルー：オブジェクトの色変更、テキスト差し替え、透過レイヤーの書き出し。</strong></a><br />
+      <sub><strong>@direkturcrypto</strong> · 🎬 · <a href="https://x.com/i/status/2130443304777187637">投稿</a> · <a href="./cases/direkturcrypto-187637.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./cases/yangleiocx3-987061.md"><img src="./assets/thumbs/yangleiocx3-987061.jpg" alt="Nano Banana 3 layer decomposition: 『富嶽三十六景 神奈川沖浪裏』の 7 層分割で 4 モデルを比較検証。純粋な 2K 透過 PNG を 7 枚出力できたのは NB3 のみ。 (@yangleiocx3)" width="100%" /></a><br />
+      <a href="./cases/yangleiocx3-987061.md"><strong>『富嶽三十六景 神奈川沖浪裏』の 7 層分割で 4 モデルを比較検証。純粋な 2K 透過 PNG を 7 枚出力できたのは NB3 のみ。</strong></a><br />
+      <sub><strong>@yangleiocx3</strong> · 🎬 · 7 layers · <a href="https://x.com/i/status/2130518218468987061">投稿</a> · <a href="./cases/yangleiocx3-987061.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/survivors492814-725915.md"><img src="./assets/thumbs/survivors492814-725915.jpg" alt="Nano Banana 3 layer decomposition: NB3 + Neon デモ：ワンクリックのレイヤー分割、背景インペインティング、8K アップスケール、レイヤー化 SVG を実演。 (@Survivors492814)" width="100%" /></a><br />
+      <a href="./cases/survivors492814-725915.md"><strong>NB3 + Neon デモ：ワンクリックのレイヤー分割、背景インペインティング、8K アップスケール、レイヤー化 SVG を実演。</strong></a><br />
+      <sub><strong>@Survivors492814</strong> · 🎬 · <a href="https://x.com/i/status/2130463308486725915">投稿</a> · <a href="./cases/survivors492814-725915.md">詳細 (EN)</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./cases/dextune-609663.md"><img src="./assets/thumbs/dextune-609663.jpg" alt="Nano Banana 3 layer decomposition: レイヤー分解、レイヤー化 SVG、マスク、8K 出力に対応したオープンソースのスターターリポジトリ（TS / Python / REST）。 (@dextune)" width="100%" /></a><br />
+      <a href="./cases/dextune-609663.md"><strong>レイヤー分解、レイヤー化 SVG、マスク、8K 出力に対応したオープンソースのスターターリポジトリ（TS / Python / REST）。</strong></a><br />
+      <sub><strong>@dextune</strong> · 🖼️ · <a href="https://x.com/i/status/2130520313104609663">投稿</a> · <a href="./cases/dextune-609663.md">詳細 (EN)</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## オープンソースのレイヤー分けツール & ライブデモ
 
@@ -84,283 +368,6 @@ A crisp 2D pixel-art side-scrolling hero character in an idle stance, facing rig
 </details>
 
 詳細な API パラメータと注意点： [data/layering-recipes.ja.md](./data/layering-recipes.ja.md)
-
-## キャラクター・イラスト パーツ分け・Live2D・VTuber
-
-> 抽出したキャラクターパーツを動くアバターに：[MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) を試す。
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/rickye55-047455.md"><img src="./assets/cases/rickye55-047455.jpg" alt="Nano Banana 3 layer decomposition: 2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。 (@rickye55)" width="100%" /></a><br />
-      <strong>@rickye55</strong> · 🎬 · ❤️ 1.3K · <a href="https://x.com/i/status/2130463088210047455">投稿</a> · <a href="./cases/rickye55-047455.md">詳細 (EN)</a><br />
-      2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。<br />
-      <sub>17 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/iamai-omni-592842.md"><img src="./assets/cases/iamai-omni-592842.jpg" alt="Nano Banana 3 layer decomposition: オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。 (@iamai_omni)" width="100%" /></a><br />
-      <strong>@iamai_omni</strong> · 🖼️ · ❤️ 417 · <a href="https://x.com/i/status/2130515288827592842">投稿</a> · <a href="./cases/iamai-omni-592842.md">詳細 (EN)</a><br />
-      オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。<br />
-      <sub>rgba-layers, background-inpaint, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/sonic0828-856208.md"><img src="./assets/cases/sonic0828-856208.jpg" alt="Nano Banana 3 layer decomposition: アニメイラストを独立したパーツに分割し、Antigravity 上で 165 FPS で動く Live2D リグを構築。 (@sonic0828)" width="100%" /></a><br />
-      <strong>@sonic0828</strong> · 🎬 · ❤️ 320 · <a href="https://x.com/i/status/2130490442617856208">投稿</a> · <a href="./cases/sonic0828-856208.md">詳細 (EN)</a><br />
-      アニメイラストを独立したパーツに分割し、Antigravity 上で 165 FPS で動く Live2D リグを構築。<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/misakagogogo-179347.md"><img src="./assets/cases/misakagogogo-179347.jpg" alt="Nano Banana 3 layer decomposition: 三面図を 47 パーツのリグに分解し、SDK 不要の WebGL2 Live2D スタジオで ARKit トラッキングに対応。 (@misakagogogo)" width="100%" /></a><br />
-      <strong>@misakagogogo</strong> · 🎬 · ❤️ 272 · <a href="https://x.com/i/status/2130546112713179347">投稿</a> · <a href="./cases/misakagogogo-179347.md">詳細 (EN)</a><br />
-      三面図を 47 パーツのリグに分解し、SDK 不要の WebGL2 Live2D スタジオで ARKit トラッキングに対応。<br />
-      <sub>47-part rig · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/momotomo1-584113.md"><img src="./assets/cases/momotomo1-584113.jpg" alt="Nano Banana 3 layer decomposition: API 経由で #FF00FF マゼンタ背景の 14 パーツを生成し、クロマキー抜きの 18 層 Live2D PSD として Python でアニメーション。 (@momotomo1)" width="100%" /></a><br />
-      <strong>@momotomo1</strong> · 🎬 · ❤️ 260 · <a href="https://x.com/i/status/2130579862339584113">投稿</a> · <a href="./cases/momotomo1-584113.md">詳細 (EN)</a><br />
-      API 経由で #FF00FF マゼンタ背景の 14 パーツを生成し、クロマキー抜きの 18 層 Live2D PSD として Python でアニメーション。<br />
-      <sub>18 layers · background-inpaint, psd-export, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/tetumemo-809204.md"><img src="./assets/cases/tetumemo-809204.jpg" alt="Nano Banana 3 layer decomposition: API を使わず Gemini Task のみを使い、猫耳アニメイラストを Live2D 風アバターに変換。 (@tetumemo)" width="100%" /></a><br />
-      <strong>@tetumemo</strong> · 🎬 · ❤️ 65 · <a href="https://x.com/i/status/2130472724711809204">投稿</a> · <a href="./cases/tetumemo-809204.md">詳細 (EN)</a><br />
-      API を使わず Gemini Task のみを使い、猫耳アニメイラストを Live2D 風アバターに変換。<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/kumi0708-505825.md"><img src="./assets/cases/kumi0708-505825.jpg" alt="Nano Banana 3 layer decomposition: NB3 レイヤー分割、FFT 配置、スプリング物理演算を用いた SDK 不要のオープンソース WebGL Live2D ビューア。 (@kumi0708)" width="100%" /></a><br />
-      <strong>@kumi0708</strong> · 🎬 · ❤️ 62 · <a href="https://x.com/i/status/2130554834600505825">投稿</a> · <a href="./cases/kumi0708-505825.md">詳細 (EN)</a><br />
-      NB3 レイヤー分割、FFT 配置、スプリング物理演算を用いた SDK 不要のオープンソース WebGL Live2D ビューア。<br />
-      <sub>rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/geekcatx-843025.md"><img src="./assets/cases/geekcatx-843025.jpg" alt="Nano Banana 3 layer decomposition: イラストを 16 パーツに分割し、目のステンシルマスクを備えた 120 FPS の WebGL Live2D ビューアを構築。 (@GeekCatX)" width="100%" /></a><br />
-      <strong>@GeekCatX</strong> · 🎬 · <a href="https://x.com/i/status/2130587677577843025">投稿</a> · <a href="./cases/geekcatx-843025.md">詳細 (EN)</a><br />
-      イラストを 16 パーツに分割し、目のステンシルマスクを備えた 120 FPS の WebGL Live2D ビューアを構築。<br />
-      <sub>16 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/evanpunk2077-846843.md"><img src="./assets/cases/evanpunk2077-846843.jpg" alt="Nano Banana 3 layer decomposition: 手作業ゼロの Live2D パイプライン：クジラのマスコットを自動パーツ分割＆補完し、インタラクティブな Web リグに変換。 (@evanpunk2077)" width="100%" /></a><br />
-      <strong>@evanpunk2077</strong> · 🎬 · <a href="https://x.com/i/status/2130585240984846843">投稿</a> · <a href="./cases/evanpunk2077-846843.md">詳細 (EN)</a><br />
-      手作業ゼロの Live2D パイプライン：クジラのマスコットを自動パーツ分割＆補完し、インタラクティブな Web リグに変換。<br />
-      <sub>rgba-layers, background-inpaint, live2d-rig</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/jaciezyt-415445.md"><img src="./assets/cases/jaciezyt-415445.jpg" alt="Nano Banana 3 layer decomposition: 2.5D の首振りリギング向けに、Z 順で並んだ 1024px の RGBA レイヤー 6 層を含む単一のマルチレイヤー SVG を生成。 (@Jaciezyt)" width="100%" /></a><br />
-      <strong>@Jaciezyt</strong> · 🖼️ · <a href="https://x.com/i/status/2130598891368415445">投稿</a> · <a href="./cases/jaciezyt-415445.md">詳細 (EN)</a><br />
-      2.5D の首振りリギング向けに、Z 順で並んだ 1024px の RGBA レイヤー 6 層を含む単一のマルチレイヤー SVG を生成。<br />
-      <sub>editable-svg, rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/qlovedudu-988608.md"><img src="./assets/cases/qlovedudu-988608.jpg" alt="Nano Banana 3 layer decomposition: 依存関係ゼロのオープンソース WebGL デュアルモードアプリ：Live2D 物理演算と 9 層 3D X 線スライス表示に対応。 (@QloveDudu)" width="100%" /></a><br />
-      <strong>@QloveDudu</strong> · 🎬 · <a href="https://x.com/i/status/2130541356023988608">投稿</a> · <a href="./cases/qlovedudu-988608.md">詳細 (EN)</a><br />
-      依存関係ゼロのオープンソース WebGL デュアルモードアプリ：Live2D 物理演算と 9 層 3D X 線スライス表示に対応。<br />
-      <sub>9 layers · rgba-layers, live2d-rig</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/densitylucky-828657.md"><img src="./assets/cases/densitylucky-828657.jpg" alt="Nano Banana 3 layer decomposition: 写真から 4 フレームの 1024x256 RGBA スプライトシートと JSON アトラスを生成（1K 画像あたり約 $0.0336）。 (@Densitylucky)" width="100%" /></a><br />
-      <strong>@Densitylucky</strong> · 🎬 · <a href="https://x.com/i/status/2130557809435828657">投稿</a> · <a href="./cases/densitylucky-828657.md">詳細 (EN)</a><br />
-      写真から 4 フレームの 1024x256 RGBA スプライトシートと JSON アトラスを生成（1K 画像あたり約 $0.0336）。<br />
-      <sub>rgba-layers, transparent-png, background-inpaint</sub>
-    </td>
-  </tr>
-</table>
-
-## ポスター・EC・デザイン用レイヤー
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/javilopen-440205.md"><img src="./assets/cases/javilopen-440205.jpg" alt="Nano Banana 3 layer decomposition: 商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。 (@javilopen)" width="100%" /></a><br />
-      <strong>@javilopen</strong> · 🎬 · ❤️ 367 · <a href="https://x.com/i/status/2130409338678440205">投稿</a> · <a href="./cases/javilopen-440205.md">詳細 (EN)</a><br />
-      商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。<br />
-      <sub>rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/themattberman-187577.md"><img src="./assets/cases/themattberman-187577.jpg" alt="Nano Banana 3 layer decomposition: 広告ポスターをキャラクター、小道具、再構築された背景を含むドラッグ可能な Figma レイヤーツリーに分解。 (@TheMattBerman)" width="100%" /></a><br />
-      <strong>@TheMattBerman</strong> · 🎬 · ❤️ 133 · <a href="https://x.com/i/status/2130445397961187577">投稿</a> · <a href="./cases/themattberman-187577.md">詳細 (EN)</a><br />
-      広告ポスターをキャラクター、小道具、再構築された背景を含むドラッグ可能な Figma レイヤーツリーに分解。<br />
-      <sub>rgba-layers, background-inpaint, editable-svg</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/egao-dene-932356.md"><img src="./assets/cases/egao-dene-932356.jpg" alt="Nano Banana 3 layer decomposition: 4 ターンの広告制作テスト：#EA580C のカラー指定と 1817x2272 Figma キャンバスの位置合わせは厳守（GIF 出力時は 360p に低下）。 (@egao_dene)" width="100%" /></a><br />
-      <strong>@egao_dene</strong> · 🎬 · <a href="https://x.com/i/status/2130518469166932356">投稿</a> · <a href="./cases/egao-dene-932356.md">詳細 (EN)</a><br />
-      4 ターンの広告制作テスト：#EA580C のカラー指定と 1817x2272 Figma キャンバスの位置合わせは厳守（GIF 出力時は 360p に低下）。<br />
-      <sub>hex-font, transparent-png, rgba-layers</sub>
-    </td>
-  </tr>
-</table>
-
-## 2.5D・3D シーン・ゲーム背景
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/koraykv-934543.md"><img src="./assets/cases/koraykv-934543.jpg" alt="Nano Banana 3 layer decomposition: 公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。 (@koraykv)" width="100%" /></a><br />
-      <strong>@koraykv</strong> · 🎬 · ❤️ 701 · <a href="https://x.com/i/status/2130359160021934543">投稿</a> · <a href="./cases/koraykv-934543.md">詳細 (EN)</a><br />
-      公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。<br />
-      <sub>5 layers · depth-normal, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/nateherk-121108.md"><img src="./assets/cases/nateherk-121108.jpg" alt="Nano Banana 3 layer decomposition: 商品写真をレイヤー分割し、Claude で多層スクロール・パララックスの Web デザインへ組み上げ。 (@nateherk)" width="100%" /></a><br />
-      <strong>@nateherk</strong> · 🎬 · ❤️ 218 · <a href="https://x.com/i/status/2130460840231121108">投稿</a> · <a href="./cases/nateherk-121108.md">詳細 (EN)</a><br />
-      商品写真をレイヤー分割し、Claude で多層スクロール・パララックスの Web デザインへ組み上げ。<br />
-      <sub>rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/sunset-evm-609756.md"><img src="./assets/cases/sunset-evm-609756.jpg" alt="Nano Banana 3 layer decomposition: ブラウザ上で 60fps のレイマーチング・リライティングを行うため、ピクセル一致したレイヤー、深度マップ、法線マップを生成。 (@sunset_evm)" width="100%" /></a><br />
-      <strong>@sunset_evm</strong> · 🎬 · ❤️ 129 · <a href="https://x.com/i/status/2130439988055609756">投稿</a> · <a href="./cases/sunset-evm-609756.md">詳細 (EN)</a><br />
-      ブラウザ上で 60fps のレイマーチング・リライティングを行うため、ピクセル一致したレイヤー、深度マップ、法線マップを生成。<br />
-      <sub>rgba-layers, depth-normal</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/davidpham-vh-558372.md"><img src="./assets/cases/davidpham-vh-558372.jpg" alt="Nano Banana 3 layer decomposition: NB3 を使ってすべての平面を透過画像として書き出し、多層パララックスシーンを構築。 (@davidpham_vh)" width="100%" /></a><br />
-      <strong>@davidpham_vh</strong> · 🎬 · <a href="https://x.com/i/status/2130427067355558372">投稿</a> · <a href="./cases/davidpham-vh-558372.md">詳細 (EN)</a><br />
-      NB3 を使ってすべての平面を透過画像として書き出し、多層パララックスシーンを構築。<br />
-      <sub>transparent-png, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/alpha-cat-726773.md"><img src="./assets/cases/alpha-cat-726773.jpg" alt="Nano Banana 3 layer decomposition: NB3 の深度レイヤーを活用し、手前のボケ感が徐々に強まる立体的な 3D プッシュイン動画を制作。 (@Alpha_Cat)" width="100%" /></a><br />
-      <strong>@Alpha_Cat</strong> · 🎬 · <a href="https://x.com/i/status/2130377869402726773">投稿</a> · <a href="./cases/alpha-cat-726773.md">詳細 (EN)</a><br />
-      NB3 の深度レイヤーを活用し、手前のボケ感が徐々に強まる立体的な 3D プッシュイン動画を制作。<br />
-      <sub>Core Case</sub>
-    </td>
-    <td width="33%"></td>
-  </tr>
-</table>
-
-## レイヤー分けテクニック・デモ・ワークフロー
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/googledeepmind-845824.md"><img src="./assets/cases/googledeepmind-845824.jpg" alt="Nano Banana 3 layer decomposition: GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。 (@GoogleDeepMind)" width="100%" /></a><br />
-      <strong>@GoogleDeepMind</strong> · 🎬 · ❤️ 33.8K · <a href="https://x.com/i/status/2130347348953845824">投稿</a> · <a href="./cases/googledeepmind-845824.md">詳細 (EN)</a><br />
-      GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。<br />
-      <sub>rgba-layers, transparent-png, multi-turn</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/googleai-088108.md"><img src="./assets/cases/googleai-088108.jpg" alt="Nano Banana 3 layer decomposition: 1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。 (@GoogleAI)" width="100%" /></a><br />
-      <strong>@GoogleAI</strong> · 🎬 · ❤️ 1.6K · <a href="https://x.com/i/status/2130347339936088108">投稿</a> · <a href="./cases/googleai-088108.md">詳細 (EN)</a><br />
-      1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。<br />
-      <sub>rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/googledevs-170655.md"><img src="./assets/cases/googledevs-170655.jpg" alt="Nano Banana 3 layer decomposition: レイヤー分解、ハードマスク、編集可能な SVG、手描きスケッチから Blender 3D ランプを作るワークフローを解説。 (@googledevs)" width="100%" /></a><br />
-      <strong>@googledevs</strong> · 🎬 · ❤️ 569 · <a href="https://x.com/i/status/2130347734054170655">投稿</a> · <a href="./cases/googledevs-170655.md">詳細 (EN)</a><br />
-      レイヤー分解、ハードマスク、編集可能な SVG、手描きスケッチから Blender 3D ランプを作るワークフローを解説。<br />
-      <sub>rgba-layers, background-inpaint, hard-mask</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/higgsfield-858828.md"><img src="./assets/cases/higgsfield-858828.jpg" alt="Nano Banana 3 layer decomposition: Higgsfield 統合デモ：レイヤー分解、マスク生成、透過処理、HEX カラーおよびフォントの編集に対応。 (@higgsfield)" width="100%" /></a><br />
-      <strong>@higgsfield</strong> · 🎬 · ❤️ 560 · <a href="https://x.com/i/status/2130476090015858828">投稿</a> · <a href="./cases/higgsfield-858828.md">詳細 (EN)</a><br />
-      Higgsfield 統合デモ：レイヤー分解、マスク生成、透過処理、HEX カラーおよびフォントの編集に対応。<br />
-      <sub>rgba-layers, hard-mask, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/photonstorm-390559.md"><img src="./assets/cases/photonstorm-390559.jpg" alt="Nano Banana 3 layer decomposition: ゲームアート向け 475 件の検証テスト：インペインティング付き 20 層分離、透過 PNG、レイヤー化 SVG、UV マップを網羅。 (@photonstorm)" width="100%" /></a><br />
-      <strong>@photonstorm</strong> · 🎬 · ❤️ 303 · <a href="https://x.com/i/status/2130348942789390559">投稿</a> · <a href="./cases/photonstorm-390559.md">詳細 (EN)</a><br />
-      ゲームアート向け 475 件の検証テスト：インペインティング付き 20 層分離、透過 PNG、レイヤー化 SVG、UV マップを網羅。<br />
-      <sub>20 layers · rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/lloydhightower-540252.md"><img src="./assets/cases/lloydhightower-540252.jpg" alt="Nano Banana 3 layer decomposition: サッカーの写真をピクセル単位で一致した透過レイヤーに変換し、背景もクリーンに補完。 (@lloydhightower)" width="100%" /></a><br />
-      <strong>@lloydhightower</strong> · 🎬 · ❤️ 254 · <a href="https://x.com/i/status/2130355747955540252">投稿</a> · <a href="./cases/lloydhightower-540252.md">詳細 (EN)</a><br />
-      サッカーの写真をピクセル単位で一致した透過レイヤーに変換し、背景もクリーンに補完。<br />
-      <sub>transparent-png, rgba-layers, background-inpaint</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/googlecloudtech-866778.md"><img src="./assets/cases/googlecloudtech-866778.jpg" alt="Nano Banana 3 layer decomposition: Google Cloud API ガイド：3 層 SVG 分解、透過 PNG 出力、マスクベースの編集手法を解説。 (@GoogleCloudTech)" width="100%" /></a><br />
-      <strong>@GoogleCloudTech</strong> · 🖼️ · ❤️ 240 · <a href="https://x.com/i/status/2130346683296866778">投稿</a> · <a href="./cases/googlecloudtech-866778.md">詳細 (EN)</a><br />
-      Google Cloud API ガイド：3 層 SVG 分解、透過 PNG 出力、マスクベースの編集手法を解説。<br />
-      <sub>rgba-layers, transparent-png, editable-svg</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/nikhilbhima-375457.md"><img src="./assets/cases/nikhilbhima-375457.jpg" alt="Nano Banana 3 layer decomposition: 東京の街並みを透過背景付きの独立したオブジェクトレイヤーに分割。 (@nikhilbhima)" width="100%" /></a><br />
-      <strong>@nikhilbhima</strong> · 🎬 · ❤️ 190 · <a href="https://x.com/i/status/2130391816323375457">投稿</a> · <a href="./cases/nikhilbhima-375457.md">詳細 (EN)</a><br />
-      東京の街並みを透過背景付きの独立したオブジェクトレイヤーに分割。<br />
-      <sub>rgba-layers, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/kristofcreative-081189.md"><img src="./assets/cases/kristofcreative-081189.jpg" alt="Nano Banana 3 layer decomposition: 画像を生成し、エディタ内の「レイヤーに変換」機能を使ってマルチレイヤーに分離。 (@kristofcreative)" width="100%" /></a><br />
-      <strong>@kristofcreative</strong> · 🎬 · ❤️ 182 · <a href="https://x.com/i/status/2130387448912081189">投稿</a> · <a href="./cases/kristofcreative-081189.md">詳細 (EN)</a><br />
-      画像を生成し、エディタ内の「レイヤーに変換」機能を使ってマルチレイヤーに分離。<br />
-      <sub>rgba-layers</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/chanduthota-686676.md"><img src="./assets/cases/chanduthota-686676.jpg" alt="Nano Banana 3 layer decomposition: NB3 のレイヤー分割と単一要素編集を Google フォト、ドキュメント、スライド、ドライブに統合。 (@ChanduThota)" width="100%" /></a><br />
-      <strong>@ChanduThota</strong> · 🎬 · ❤️ 138 · <a href="https://x.com/i/status/2130352171971686676">投稿</a> · <a href="./cases/chanduthota-686676.md">詳細 (EN)</a><br />
-      NB3 のレイヤー分割と単一要素編集を Google フォト、ドキュメント、スライド、ドライブに統合。<br />
-      <sub>rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/crlaze-979384.md"><img src="./assets/cases/crlaze-979384.jpg" alt="Nano Banana 3 layer decomposition: 12 機能のショーケース：3〜6 層の位置合わせ済み PNG、深度マップ、ハードマスク、切り抜き、レイヤー化 SVG を紹介。 (@crlaze)" width="100%" /></a><br />
-      <strong>@crlaze</strong> · 🎬 · ❤️ 102 · <a href="https://x.com/i/status/2130365831267979384">投稿</a> · <a href="./cases/crlaze-979384.md">詳細 (EN)</a><br />
-      12 機能のショーケース：3〜6 層の位置合わせ済み PNG、深度マップ、ハードマスク、切り抜き、レイヤー化 SVG を紹介。<br />
-      <sub>3–6 aligned PNG layers · multi-turn, hard-mask, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/direkturcrypto-638301.md"><img src="./assets/cases/direkturcrypto-638301.jpg" alt="Nano Banana 3 layer decomposition: 無料枠での検証：自転車の色変更、ポスターフォントの保持、透過 PNG レイヤー（スポークまで分離）の書き出し。 (@direkturcrypto)" width="100%" /></a><br />
-      <strong>@direkturcrypto</strong> · 🎬 · ❤️ 90 · <a href="https://x.com/i/status/2130371686025638301">投稿</a> · <a href="./cases/direkturcrypto-638301.md">詳細 (EN)</a><br />
-      無料枠での検証：自転車の色変更、ポスターフォントの保持、透過 PNG レイヤー（スポークまで分離）の書き出し。<br />
-      <sub>rgba-layers, transparent-png, hex-font</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/jackwoth98-064309.md"><img src="./assets/cases/jackwoth98-064309.jpg" alt="Nano Banana 3 layer decomposition: ローンチデモ：ネイティブ透過、レイヤー分割、切り抜き、ハードマスク、レイヤー化 SVG 出力をハイライト。 (@JackWoth98)" width="100%" /></a><br />
-      <strong>@JackWoth98</strong> · 🎬 · ❤️ 80 · <a href="https://x.com/i/status/2130349651828064309">投稿</a> · <a href="./cases/jackwoth98-064309.md">詳細 (EN)</a><br />
-      ローンチデモ：ネイティブ透過、レイヤー分割、切り抜き、ハードマスク、レイヤー化 SVG 出力をハイライト。<br />
-      <sub>transparent-png, rgba-layers, hard-mask</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/jangxiin-521376.md"><img src="./assets/cases/jangxiin-521376.jpg" alt="Nano Banana 3 layer decomposition: 観覧車の空に手書きのメモ書き（スクリブル）を描き込むことで、狙った箇所だけをピンポイントでレイヤー編集。 (@JangXiin)" width="100%" /></a><br />
-      <strong>@JangXiin</strong> · 🖼️ · <a href="https://x.com/i/status/2130550865463521376">投稿</a> · <a href="./cases/jangxiin-521376.md">詳細 (EN)</a><br />
-      観覧車の空に手書きのメモ書き（スクリブル）を描き込むことで、狙った箇所だけをピンポイントでレイヤー編集。<br />
-      <sub>hard-mask</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/direkturcrypto-187637.md"><img src="./assets/cases/direkturcrypto-187637.jpg" alt="Nano Banana 3 layer decomposition: Google 無料枠での 2 分間ウォークスルー：オブジェクトの色変更、テキスト差し替え、透過レイヤーの書き出し。 (@direkturcrypto)" width="100%" /></a><br />
-      <strong>@direkturcrypto</strong> · 🎬 · <a href="https://x.com/i/status/2130443304777187637">投稿</a> · <a href="./cases/direkturcrypto-187637.md">詳細 (EN)</a><br />
-      Google 無料枠での 2 分間ウォークスルー：オブジェクトの色変更、テキスト差し替え、透過レイヤーの書き出し。<br />
-      <sub>rgba-layers, transparent-png, hex-font</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="./cases/yangleiocx3-987061.md"><img src="./assets/cases/yangleiocx3-987061.jpg" alt="Nano Banana 3 layer decomposition: 『富嶽三十六景 神奈川沖浪裏』の 7 層分割で 4 モデルを比較検証。純粋な 2K 透過 PNG を 7 枚出力できたのは NB3 のみ。 (@yangleiocx3)" width="100%" /></a><br />
-      <strong>@yangleiocx3</strong> · 🎬 · <a href="https://x.com/i/status/2130518218468987061">投稿</a> · <a href="./cases/yangleiocx3-987061.md">詳細 (EN)</a><br />
-      『富嶽三十六景 神奈川沖浪裏』の 7 層分割で 4 モデルを比較検証。純粋な 2K 透過 PNG を 7 枚出力できたのは NB3 のみ。<br />
-      <sub>7 layers · transparent-png, rgba-layers</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/survivors492814-725915.md"><img src="./assets/cases/survivors492814-725915.jpg" alt="Nano Banana 3 layer decomposition: NB3 + Neon デモ：ワンクリックのレイヤー分割、背景インペインティング、8K アップスケール、レイヤー化 SVG を実演。 (@Survivors492814)" width="100%" /></a><br />
-      <strong>@Survivors492814</strong> · 🎬 · <a href="https://x.com/i/status/2130463308486725915">投稿</a> · <a href="./cases/survivors492814-725915.md">詳細 (EN)</a><br />
-      NB3 + Neon デモ：ワンクリックのレイヤー分割、背景インペインティング、8K アップスケール、レイヤー化 SVG を実演。<br />
-      <sub>rgba-layers, background-inpaint, transparent-png</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="./cases/dextune-609663.md"><img src="./assets/cases/dextune-609663.jpg" alt="Nano Banana 3 layer decomposition: レイヤー分解、レイヤー化 SVG、マスク、8K 出力に対応したオープンソースのスターターリポジトリ（TS / Python / REST）。 (@dextune)" width="100%" /></a><br />
-      <strong>@dextune</strong> · 🖼️ · <a href="https://x.com/i/status/2130520313104609663">投稿</a> · <a href="./cases/dextune-609663.md">詳細 (EN)</a><br />
-      レイヤー分解、レイヤー化 SVG、マスク、8K 出力に対応したオープンソースのスターターリポジトリ（TS / Python / REST）。<br />
-      <sub>rgba-layers, editable-svg, hard-mask</sub>
-    </td>
-  </tr>
-</table>
 
 ## よくある質問（FAQ）
 

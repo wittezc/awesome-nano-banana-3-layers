@@ -1,0 +1,126 @@
+{
+  "ui": {
+    "tagline": "A curated collection of high-signal **Google Nano Banana 3** native layering showcases (RGBA decomposition, Live2D rigging, editable SVG/PPT, depth/normal maps, and 2.5D/3D scenes), open-source tools, and copy-ready prompt recipes.",
+    "quick_jump_label": "Quick Jump:",
+    "live_demos_label": "Try Live Demos:",
+    "nav_featured": "Featured (6)",
+    "nav_tools": "Tools & Demos",
+    "nav_recipes": "Prompt Recipes",
+    "nav_docs": "Official Docs",
+    "promo_top": "Looking to turn layered anime art straight into a working VTuber or PNGTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
+    "promo_character": "Turn extracted character parts into a live avatar: try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
+    "sec_featured": "Featured Layering Highlights",
+    "sec_tools": "Open-Source Layering Tools & Live Demos",
+    "th_project": "Project",
+    "th_category": "Category",
+    "th_stars": "Stars",
+    "th_demo": "Live Demo",
+    "th_desc": "What it does",
+    "demo_link_text": "Demo",
+    "sec_recipes": "Copy-Ready Layering Prompt Recipes",
+    "recipes_intro": "Expand any template below to copy the ready-to-use prompt:",
+    "recipes_more": "Full API parameters and pitfalls:",
+    "categories": {
+      "character": "Character, Live2D & VTuber Rigging",
+      "design": "Poster, E-commerce & Design Layers",
+      "diagram": "Diagrams, Scientific Figures & Editable SVG/PPT",
+      "scene3d": "2.5D, 3D Scenes & Game Environments",
+      "workflow": "Layering Techniques, Demos & Workflows"
+    },
+    "card_post": "Post",
+    "card_details": "Details",
+    "sec_refs": "Official Google References",
+    "sec_credits": "Credits & Takedown",
+    "credits_body": "All showcased works belong to their respective creators (`@author`) and open-source maintainers, with direct attribution and source links on every entry. If you are a creator and would like your work updated or removed, please open an issue.",
+    "sec_license": "License",
+    "license_body": "Released under the [MIT License](./LICENSE)."
+  },
+  "summaries": {
+    "googledeepmind-845824": "GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.",
+    "googleai-088108": "Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.",
+    "rickye55-047455": "Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.",
+    "koraykv-934543": "Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.",
+    "googledevs-170655": "Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.",
+    "higgsfield-858828": "Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.",
+    "iamai-omni-592842": "KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.",
+    "javilopen-440205": "Decomposes a product package into transparent layers to select and rotate printed graphics.",
+    "sonic0828-856208": "Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Antigravity.",
+    "photonstorm-390559": "475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.",
+    "misakagogogo-179347": "Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.",
+    "momotomo1-584113": "Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.",
+    "lloydhightower-540252": "Converts a flat football photo into pixel-aligned transparent layers with clean background fill.",
+    "googlecloudtech-866778": "Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.",
+    "nateherk-121108": "Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.",
+    "nikhilbhima-375457": "Splits a Tokyo street scene into isolated object layers with transparent backgrounds.",
+    "kristofcreative-081189": "Generates an image and runs \"convert to layers\" inside the editor for multi-layer separation.",
+    "chanduthota-686676": "Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.",
+    "themattberman-187577": "Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.",
+    "sunset-evm-609756": "Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.",
+    "crlaze-979384": "12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and layered SVG.",
+    "direkturcrypto-638301": "Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).",
+    "jackwoth98-064309": "Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and layered SVGs.",
+    "tetumemo-809204": "Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).",
+    "kumi0708-505825": "Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics (no SDK).",
+    "jangxiin-521376": "Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.",
+    "geekcatx-843025": "Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.",
+    "direkturcrypto-187637": "2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers.",
+    "evanpunk2077-846843": "Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interactive web rig.",
+    "yangleiocx3-987061": "Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.",
+    "jaciezyt-415445": "Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.",
+    "qlovedudu-988608": "Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.",
+    "davidpham-vh-558372": "Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.",
+    "survivors492814-725915": "NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale, and layered SVG.",
+    "densitylucky-828657": "Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).",
+    "dextune-609663": "Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.",
+    "egao-dene-932356": "4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.",
+    "alpha-cat-726773": "Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers."
+  },
+  "tools": {
+    "scumble-app/scumble": "Open-source desktop AI inpainting editor turning every edit into a color-matched layer with PSD export.",
+    "xikhar/playbanana3": "Browser-based 3D scene reconstructor using Nano Banana 3 depth, normal, segment, and background maps.",
+    "VITASID57/nanobanana3-live2d-playground": "Zero-dependency WebGL Live2D and 9-layer 3D crystal anatomy playground powered by NB3 RGBA layers.",
+    "BAIKEMARK/happy-figure-edit": "Decouples layered AI scientific diagrams into editable SVG/PPTX decks with resvg pixel-diff QA.",
+    "MaximeRivest/spritecraftai": "AI Studio app for one-shot animated game sprite GIF generation with Nano Banana 3.",
+    "CodingCatDev/nano-banana-3-layers-starter": "Runnable TypeScript, Python, and REST starter covering NB3 RGBA layers, SVGs, masks, and 8K.",
+    "harslan/alight": "FastAPI and Three.js app turning flat 2D images into relightable 2.5D scenes via NB3 maps.",
+    "machina-exm/banana-studio": "Zero-build local NB3 workbench with spatial canvas, node workflows, layer studio, and sprite game.",
+    "fanhhh1103/nano-banana-3-live2d-rig": "25-part RGBA character extractor and zero-dependency WebGL2 Live2D deformable mesh rig viewer.",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "Pipeline converting single 2D concepts into 5-plane HD-2D scenes for Godot 4 and WebGL2.",
+    "KaishuShito/tactile-tech-slides": "Agent skill building tactile 16:9 HTML tech presentation slides with NB3 transparent PNG cutouts.",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "Antigravity skill generating zero-backend interactive e-cards from NB3 transparent illustrations."
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Gemini Nano Banana 3 Model Card",
+      "summary": "Official AI Studio model card documenting gemini-nano-banana-3 capabilities, limits, and pricing."
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Gemini API Image Generation Guide",
+      "summary": "Official Gemini API documentation covering transparent RGBA output, layer decomposition, svg_layering, hard masks, and upscaling."
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Developer's Guide to Nano Banana 3 (Google Cloud)",
+      "summary": "Google Cloud developer guide detailing Interactions API parameters, thinking_level for layering, and multi-turn workflows."
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Ultimate Prompting Guide for Nano Banana",
+      "summary": "Official prompting best practices for typography, HEX color locking, object isolation, and avoiding background artifacts."
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Nano Banana 3 Announcement",
+      "summary": "Official Google blog post announcing Nano Banana 3 with native layering, dense visual perception, and 8K support."
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Antigravity announcement covering agentic workflows with Nano Banana 3 visual generation and layering."
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Get Started with Nano Banana",
+      "summary": "Official Colab-ready Jupyter notebook quickstart for Nano Banana image generation and editing."
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Gemini API Image Generation Docs (ai.google.dev)",
+      "summary": "Canonical ai.google.dev entry point redirecting to the AI Studio image generation documentation."
+    }
+  }
+}

@@ -30,7 +30,10 @@
     "sec_credits": "Créditos y solicitudes de retirada",
     "credits_body": "Todas las obras mostradas pertenecen a sus respectivos creadores (`@author`) y mantenedores open-source, con atribución directa y enlaces a la fuente en cada entrada. Si eres el creador y deseas actualizar o retirar tu obra, por favor abre un issue.",
     "sec_license": "Licencia",
-    "license_body": "Publicado bajo la [Licencia MIT](./LICENSE)."
+    "license_body": "Publicado bajo la [Licencia MIT](./LICENSE).",
+    "live_demos_label": "Probar Demos en Vivo:",
+    "sec_featured": "Ejemplos Destacados en Capas (Top 6)",
+    "nav_featured": "Destacados (6)"
   },
   "summaries": {
     "googledeepmind-845824": "Demo de lanzamiento de GoogleDeepMind: aísla objetos, divide escenas en capas y exporta fondos con canal alfa.",

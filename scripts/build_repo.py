@@ -14,6 +14,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from PIL import Image
+
 CATEGORIES: list[dict[str, str]] = [
     {
         "key": "character",
@@ -305,6 +307,7 @@ def prepare_cases(
         slug_summary = (summaries_map or {}).get(slug) or {}
         summary_en = str(slug_summary.get("en") or "").strip()
         summary_zh = str(slug_summary.get("zh") or "").strip()
+        thumb_mode = str(slug_summary.get("thumb_mode") or "auto").strip() or "auto"
 
         added = existing_by_id.get(cid) or existing_by_url.get(source_url) or build_date
 
@@ -326,6 +329,7 @@ def prepare_cases(
                 "relevance_reason": str(extract.get("relevance_reason") or "").strip(),
                 "summary_en": summary_en,
                 "summary_zh": summary_zh,
+                "thumb_mode": thumb_mode,
                 "prompt": prompt_str,
                 "prompt_partial": bool(extract.get("prompt_partial")),
                 "recipe": {
@@ -347,25 +351,17 @@ def truncate_one_line(text: str, max_len: int = 110) -> str:
     return clean[: max_len - 1].rstrip() + "…"
 
 
-def format_recipe_meta(case: dict[str, Any], is_zh: bool = False) -> str:
-    parts: list[str] = []
+def format_layer_count_badge(case: dict[str, Any], is_zh: bool = False) -> str:
     lc = case["recipe"]["layer_count"]
-    if lc:
-        lc_str = "/".join(lc)
-        if not is_zh:
-            lc_str = re.sub(r"\s*(层|レイヤー)", " layers", lc_str)
-        if re.search(r"(layer|层|レイヤー|part)", lc_str, re.I):
-            parts.append(lc_str)
-        else:
-            parts.append(f"{lc_str} layers")
-    lf = case["recipe"]["layer_features"]
-    if lf:
-        parts.append(", ".join(lf[:3]))
-    if case["prompt"]:
-        parts.append("Verbatim Prompt")
-    if not parts:
-        return "Core Case"
-    return " · ".join(parts)
+    if not lc:
+        return ""
+    lc_str = "/".join(lc)
+    if not is_zh:
+        lc_str = re.sub(r"\s*(层|レイヤー)", " layers", lc_str)
+    if re.search(r"(layer|层|レイヤー|part)", lc_str, re.I):
+        return f" · {lc_str}"
+    suffix = "层" if is_zh else " layers"
+    return f" · {lc_str}{suffix}"
 
 
 def readme_image_src(case: dict[str, Any]) -> str | None:
@@ -375,6 +371,15 @@ def readme_image_src(case: dict[str, Any]) -> str | None:
     if is_valid_http_url(img):
         return img
     return f"./{img}"
+
+
+def readme_thumb_src(case: dict[str, Any]) -> str | None:
+    if case.get("_local_poster_path") is not None:
+        return f"./assets/thumbs/{case['slug']}.jpg"
+    img = case.get("image")
+    if isinstance(img, str) and img.startswith("assets/cases/"):
+        return f"./assets/thumbs/{case['slug']}.jpg"
+    return readme_image_src(case)
 
 
 def case_page_image_src(case: dict[str, Any]) -> str | None:
@@ -427,6 +432,44 @@ def render_lang_bar(current_code: str) -> str:
     return " · ".join(parts)
 
 
+FEATURED_SLUGS = [
+    "googledeepmind-845824",
+    "googleai-088108",
+    "rickye55-047455",
+    "koraykv-934543",
+    "iamai-omni-592842",
+    "javilopen-440205",
+]
+
+LIVE_DEMO_BADGES = [
+    ("scumble-app/scumble", "🎨 Scumble"),
+    ("xikhar/playbanana3", "🧊 PlayBanana3"),
+    ("VITASID57/nanobanana3-live2d-playground", "🎭 Live2D Playground"),
+    ("dominonotesexpert/hd2d-nano-banana-3-pipeline", "🎮 HD-2D Pipeline"),
+]
+
+
+def select_featured_cases(cases: list[dict[str, Any]], count: int = 6) -> list[dict[str, Any]]:
+    by_slug = {c["slug"]: c for c in cases}
+    selected: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for slug in FEATURED_SLUGS:
+        if slug in by_slug and slug not in seen:
+            selected.append(by_slug[slug])
+            seen.add(slug)
+            if len(selected) >= count:
+                return selected
+    remaining = sorted(
+        (c for c in cases if c["slug"] not in seen),
+        key=lambda c: (-int((c.get("metrics") or {}).get("likes") or 0), -float(c.get("heat_percentile") or 0.0), c["slug"]),
+    )
+    for c in remaining:
+        selected.append(c)
+        if len(selected) >= count:
+            break
+    return selected
+
+
 def render_gallery_table(
     cases: list[dict[str, Any]],
     lang: str = "en",
@@ -464,11 +507,15 @@ def render_gallery_table(
             else:
                 raw_desc = case.get("summary_en") or case["relevance_reason"]
             summary = html.escape(truncate_one_line(raw_desc, 110), quote=True)
-            meta = html.escape(format_recipe_meta(case, is_zh=is_zh), quote=True)
-            img_src = readme_image_src(case)
+            if not summary:
+                summary = html.escape(slug, quote=True)
+            img_src = readme_thumb_src(case)
             media_icon = "🎬" if case.get("has_video") else "🖼️"
             likes = int((case.get("metrics") or {}).get("likes") or 0)
             likes_part = f" · ❤️ {format_likes_badge(likes)}" if likes >= 50 else ""
+            layer_count_part = html.escape(
+                format_layer_count_badge(case, is_zh=is_zh), quote=True
+            )
 
             cell_parts = ['    <td width="33%" valign="top">']
             if img_src:
@@ -489,13 +536,13 @@ def render_gallery_table(
                     f'alt="{esc_alt}" width="100%" /></a><br />'
                 )
             cell_parts.append(
-                f'      <strong>@{author}</strong> · {media_icon}{likes_part} '
-                f'· <a href="{source_url}">{post_label}</a> '
-                f'· <a href="./cases/{slug}.md">{details_label}</a><br />'
+                f'      <a href="./cases/{slug}.md"><strong>{summary}</strong></a><br />'
             )
-            if summary:
-                cell_parts.append(f"      {summary}<br />")
-            cell_parts.append(f"      <sub>{meta}</sub>")
+            cell_parts.append(
+                f'      <sub><strong>@{author}</strong> · {media_icon}{likes_part}'
+                f'{layer_count_part} · <a href="{source_url}">{post_label}</a> '
+                f'· <a href="./cases/{slug}.md">{details_label}</a></sub>'
+            )
             cell_parts.append("    </td>")
             lines.extend(cell_parts)
 
@@ -504,6 +551,19 @@ def render_gallery_table(
         lines.append("  </tr>")
     lines.append("</table>")
     return "\n".join(lines)
+
+
+def render_live_demos_bar(tools: list[dict[str, Any]], label: str) -> str:
+    by_name = {t.get("full_name", ""): t for t in tools}
+    parts: list[str] = []
+    for full_name, display_label in LIVE_DEMO_BADGES:
+        tool = by_name.get(full_name)
+        demo_url = (tool or {}).get("live_demo_url")
+        if demo_url:
+            parts.append(f"[{display_label}]({demo_url})")
+    if not parts:
+        return ""
+    return f"**{label}** {' · '.join(parts)}"
 
 
 def render_readme(
@@ -517,6 +577,9 @@ def render_readme(
     recipes_rel: str | None = None,
     faq_entry: dict[str, Any] | None = None,
 ) -> str:
+    if i18n is None:
+        raise ValueError(f"Missing i18n data for language: {lang}")
+
     tools = sorted(
         ecosystem.get("tools", []),
         key=lambda t: (-int(t.get("stars") or 0), str(t.get("full_name") or "")),
@@ -529,269 +592,139 @@ def render_readme(
     active_categories = [c for c in CATEGORIES if grouped[c["key"]]]
 
     lang_code = "zh-CN" if lang in ("zh", "zh-CN") else lang
-    is_zh = lang_code == "zh-CN"
-    lines: list[str] = []
+    ui = i18n["ui"]
+    tools_i18n = i18n.get("tools") or {}
+    refs_i18n = i18n.get("official_refs") or {}
+    cat_titles = ui["categories"]
 
-    lines.append(render_lang_bar(lang_code))
-    lines.append("")
+    sec_featured = ui["sec_featured"]
+    sec_tools = ui["sec_tools"]
+    sec_recipes = ui["sec_recipes"]
+    sec_refs = ui["sec_refs"]
+
     h1_title = (faq_entry or {}).get("h1_title") or "Awesome Nano Banana 3 Layers"
-    lines.append(f"# {h1_title}")
-    lines.append("")
+    subtitle = (faq_entry or {}).get("seo_subtitle") or ui["tagline"]
+    featured_cases = select_featured_cases(cases, count=6)
 
-    if has_mosaic:
-        lines.append('<p align="center">')
-        lines.append(
-            '  <img src="./assets/_readme/mosaic.jpg" '
-            'alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, '
-            'RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="800" />'
-        )
-        lines.append("</p>")
-        lines.append("")
-
-    if i18n is not None:
-        ui = i18n["ui"]
-        tools_i18n = i18n.get("tools") or {}
-        refs_i18n = i18n.get("official_refs") or {}
-        cat_titles = ui["categories"]
-
-        sec_tools = ui["sec_tools"]
-        sec_recipes = ui["sec_recipes"]
-        sec_refs = ui["sec_refs"]
-
-        subtitle = (faq_entry or {}).get("seo_subtitle") or ui["tagline"]
-        lines.append(subtitle)
-        lines.append("")
-
-        # Badges
-        lines.append(
-            f"![Unique Cases](https://img.shields.io/badge/Unique%20Cases-{len(cases)}-blue) "
-            f"![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-{len(tools)}-green) "
-            f"![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-{len(recipes)}-purple) "
-            f"![Official Guides](https://img.shields.io/badge/Official%20Guides-{len(official_refs)}-orange) "
-            f"![Updated](https://img.shields.io/badge/Updated-{build_date.replace('-', '--')}-lightgrey)"
-        )
-        lines.append("")
-
-        # Quick Jump navigation bar
-        jump_links: list[str] = [
-            f"[{ui['nav_tools']}](#{slugify_heading(sec_tools)})",
-            f"[{ui['nav_recipes']}](#{slugify_heading(sec_recipes)})",
-        ]
-        for cat in active_categories:
-            title = cat_titles[cat["key"]]
-            anchor = slugify_heading(title)
-            count = len(grouped[cat["key"]])
-            jump_links.append(f"[{title} ({count})](#{anchor})")
-        if faq_entry and faq_entry.get("sec_faq") and faq_entry.get("nav_faq"):
-            jump_links.append(
-                f"[{faq_entry['nav_faq']}](#{slugify_heading(faq_entry['sec_faq'])})"
-            )
-        jump_links.append(f"[{ui['nav_docs']}](#{slugify_heading(sec_refs)})")
-        lines.append(f"**{ui['quick_jump_label']}** {' · '.join(jump_links)}")
-        lines.append("")
-
-        # MakeVTuber banner
-        lines.append(f"> {ui['promo_top']}")
-        lines.append("")
-
-        # Open-source tools table
-        lines.append(f"## {sec_tools}")
-        lines.append("")
-        lines.append(
-            f"| {ui['th_project']} | {ui['th_category']} | {ui['th_stars']} | "
-            f"{ui['th_demo']} | {ui['th_desc']} |"
-        )
-        lines.append("| --- | --- | ---: | --- | --- |")
-
-        demo_text = ui.get("demo_link_text") or "Demo"
-        for tool in tools:
-            full_name = tool.get("full_name", "")
-            url = tool.get("url", "")
-            cat_name = tool.get("category", "")
-            stars = int(tool.get("stars") or 0)
-            demo_url = tool.get("live_demo_url")
-            demo_cell = f"[{demo_text}]({demo_url})" if demo_url else "—"
-            desc = tools_i18n.get(full_name) or tool.get("one_liner_en") or ""
-            lines.append(
-                f"| [{full_name}]({url}) | `{cat_name}` | {stars} | {demo_cell} | {desc} |"
-            )
-        lines.append("")
-
-        # Copy-ready recipes
-        recipes_path_rel = recipes_rel or f"data/layering-recipes.{lang_code}.md"
-        recipes_file = f"./{recipes_path_rel}"
-        lines.append(f"## {sec_recipes}")
-        lines.append("")
-        lines.append(ui["recipes_intro"])
-        lines.append("")
-
-        for recipe in recipes:
-            r_title = html.escape(recipe["title"], quote=True)
-            r_prompt = recipe["prompt"]
-            fence = "````" if "```" in r_prompt else "```"
-            lines.append("<details>")
-            lines.append(f"<summary><strong>{r_title}</strong></summary>")
-            lines.append("")
-            lines.append(f"{fence}text")
-            lines.append(r_prompt)
-            lines.append(fence)
-            lines.append("")
-            lines.append("</details>")
-            lines.append("")
-
-        lines.append(f"{ui['recipes_more']} [{recipes_path_rel}]({recipes_file})")
-        lines.append("")
-
-        # Category galleries
-        for cat in active_categories:
-            title = cat_titles[cat["key"]]
-            cat_cases = grouped[cat["key"]]
-            lines.append(f"## {title}")
-            lines.append("")
-            if cat["key"] == "character":
-                lines.append(f"> {ui['promo_character']}")
-                lines.append("")
-            lines.append(render_gallery_table(cat_cases, lang=lang_code, i18n=i18n))
-            lines.append("")
-
-        # FAQ
-        if faq_entry and faq_entry.get("sec_faq"):
-            lines.append(f"## {faq_entry['sec_faq']}")
-            lines.append("")
-            for item in faq_entry.get("items", []):
-                lines.append(f"### {item['q']}")
-                lines.append("")
-                lines.append(item["a"])
-                lines.append("")
-
-        # Official refs
-        lines.append(f"## {sec_refs}")
-        lines.append("")
-        for ref in official_refs:
-            ref_url = ref.get("url", "")
-            ref_entry = refs_i18n.get(ref_url) or {}
-            ref_title = ref_entry.get("title") or ref.get("title", "")
-            ref_summary = ref_entry.get("summary") or ref.get("summary_en", "")
-            lines.append(f"- [{ref_title}]({ref_url}) — {ref_summary}")
-        lines.append("")
-
-        # Credits & License
-        lines.append(f"## {ui['sec_credits']}")
-        lines.append("")
-        lines.append(ui["credits_body"])
-        lines.append("")
-        lines.append(f"## {ui['sec_license']}")
-        lines.append("")
-        lines.append(ui["license_body"])
-        lines.append("")
-
-        return "\n".join(lines)
-
-    if faq_entry and faq_entry.get("seo_subtitle"):
-        lines.append(faq_entry["seo_subtitle"])
-    elif is_zh:
-        lines.append(
-            "精选 **Google Nano Banana 3** 原生分层（RGBA 透明通道、Z-order 拆件、"
-            "SVG 分层、深度/法线图与 2.5D/3D 场景）高热度实战案例、开源工具与可复制 Prompt 模板。"
-        )
-    else:
-        lines.append(
-            "A curated collection of high-signal **Google Nano Banana 3** native layering "
-            "showcases (RGBA decomposition, Live2D rigging, editable SVG/PPT, depth/normal "
-            "maps, and 2.5D/3D scenes), open-source tools, and copy-ready prompt recipes."
-        )
-    lines.append("")
-
-    # Badges
-    lines.append(
-        f"![Unique Cases](https://img.shields.io/badge/Unique%20Cases-{len(cases)}-blue) "
-        f"![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-{len(tools)}-green) "
-        f"![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-{len(recipes)}-purple) "
-        f"![Official Guides](https://img.shields.io/badge/Official%20Guides-{len(official_refs)}-orange) "
-        f"![Updated](https://img.shields.io/badge/Updated-{build_date.replace('-', '--')}-lightgrey)"
-    )
-    lines.append("")
-
-    sec_tools_heading = "开源分层工具与在线演示" if is_zh else "Open-Source Layering Tools & Live Demos"
-    sec_recipes_heading = "可复制实战分层 Prompt 模板" if is_zh else "Copy-Ready Layering Prompt Recipes"
-    sec_refs_heading = "Google 官方参考文档" if is_zh else "Official Google References"
-
-    # Quick Jump navigation bar
-    jump_links_en_zh: list[str] = []
-    if is_zh:
-        jump_links_en_zh.append(f"[开源工具与演示](#{slugify_heading(sec_tools_heading)})")
-        jump_links_en_zh.append(f"[Prompt 模板](#{slugify_heading(sec_recipes_heading)})")
-    else:
-        jump_links_en_zh.append(f"[Tools & Demos](#{slugify_heading(sec_tools_heading)})")
-        jump_links_en_zh.append(f"[Prompt Recipes](#{slugify_heading(sec_recipes_heading)})")
+    # Quick Jump navigation bar (matching page section order)
+    jump_links: list[str] = []
+    if featured_cases:
+        jump_links.append(f"[{ui['nav_featured']}](#{slugify_heading(sec_featured)})")
     for cat in active_categories:
-        title = cat["zh"] if is_zh else cat["en"]
+        title = cat_titles[cat["key"]]
         anchor = slugify_heading(title)
         count = len(grouped[cat["key"]])
-        jump_links_en_zh.append(f"[{title} ({count})](#{anchor})")
+        jump_links.append(f"[{title} ({count})](#{anchor})")
+    jump_links.append(f"[{ui['nav_tools']}](#{slugify_heading(sec_tools)})")
+    jump_links.append(f"[{ui['nav_recipes']}](#{slugify_heading(sec_recipes)})")
     if faq_entry and faq_entry.get("sec_faq") and faq_entry.get("nav_faq"):
-        jump_links_en_zh.append(
+        jump_links.append(
             f"[{faq_entry['nav_faq']}](#{slugify_heading(faq_entry['sec_faq'])})"
         )
-    if is_zh:
-        jump_links_en_zh.append(f"[Google 官方文档](#{slugify_heading(sec_refs_heading)})")
-    else:
-        jump_links_en_zh.append(f"[Official Docs](#{slugify_heading(sec_refs_heading)})")
-    lines.append(f"**Quick Jump:** {' · '.join(jump_links_en_zh)}")
-    lines.append("")
+    jump_links.append(f"[{ui['nav_docs']}](#{slugify_heading(sec_refs)})")
 
-    # Concise MakeVTuber banner
-    if is_zh:
-        lines.append(
-            f"> 想把拆好的二次元分层立绘直接变成可动的 VTuber 或 PNGTuber 形象？"
-            f"试试 [MakeVTuber]({MAKEVTUBER_MODEL_URL})（或 [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})）。"
+    live_demos_bar = render_live_demos_bar(tools, ui["live_demos_label"])
+
+    lines: list[str] = [
+        '<div align="center">',
+        "",
+        f"🌐 {render_lang_bar(lang_code)}",
+        "",
+        f"# {h1_title}",
+        "",
+    ]
+
+    if has_mosaic:
+        lines.extend(
+            [
+                '<img src="./assets/_readme/mosaic.jpg" '
+                'alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, '
+                'RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="100%" />',
+                "",
+            ]
         )
-    else:
-        lines.append(
-            f"> Looking to turn layered anime art straight into a working VTuber or PNGTuber avatar? "
-            f"Try [MakeVTuber]({MAKEVTUBER_MODEL_URL}) (or [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL}))."
-        )
+
+    lines.extend(
+        [
+            subtitle,
+            "",
+            (
+                "[![GitHub stars](https://img.shields.io/github/stars/wittezc/awesome-nano-banana-3-layers?style=social)]"
+                "(https://github.com/wittezc/awesome-nano-banana-3-layers/stargazers) "
+                f"![Unique Cases](https://img.shields.io/badge/Unique%20Cases-{len(cases)}-blue) "
+                f"![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-{len(tools)}-green) "
+                f"![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-{len(recipes)}-purple) "
+                f"![Official Guides](https://img.shields.io/badge/Official%20Guides-{len(official_refs)}-orange) "
+                f"![Updated](https://img.shields.io/badge/Updated-{build_date.replace('-', '--')}-lightgrey)"
+            ),
+            "",
+        ]
+    )
+
+    if live_demos_bar:
+        lines.extend([live_demos_bar, ""])
+
+    lines.extend(
+        [
+            f"**{ui['quick_jump_label']}** {' · '.join(jump_links)}",
+            "",
+            "</div>",
+            "",
+            "> [!TIP]",
+            f"> {ui['promo_top']}",
+            "",
+        ]
+    )
+
+    # Featured 6 cross-category highlights
+    if featured_cases:
+        lines.append(f"## {sec_featured}")
+        lines.append("")
+        lines.append(render_gallery_table(featured_cases, lang=lang_code, i18n=i18n))
+        lines.append("")
+
+    # Category galleries
+    for cat in active_categories:
+        title = cat_titles[cat["key"]]
+        cat_cases = grouped[cat["key"]]
+        lines.append(f"## {title}")
+        lines.append("")
+        if cat["key"] == "character":
+            lines.append("> [!TIP]")
+            lines.append(f"> {ui['promo_character']}")
+            lines.append("")
+        lines.append(render_gallery_table(cat_cases, lang=lang_code, i18n=i18n))
+        lines.append("")
+
+    # Open-source tools table (after category galleries)
+    lines.append(f"## {sec_tools}")
     lines.append("")
+    lines.append(
+        f"| {ui['th_project']} | {ui['th_category']} | {ui['th_stars']} | "
+        f"{ui['th_demo']} | {ui['th_desc']} |"
+    )
+    lines.append("| --- | --- | ---: | --- | --- |")
 
-    # Open-source tools table (first actionable section)
-    if is_zh:
-        lines.append(f"## {sec_tools_heading}")
-        lines.append("")
-        lines.append("| 项目 | 分类 | Stars | 在线演示 | 简介 |")
-        lines.append("| --- | --- | ---: | --- | --- |")
-    else:
-        lines.append(f"## {sec_tools_heading}")
-        lines.append("")
-        lines.append("| Project | Category | Stars | Live Demo | What it does |")
-        lines.append("| --- | --- | ---: | --- | --- |")
-
+    demo_text = ui.get("demo_link_text") or "Demo"
     for tool in tools:
         full_name = tool.get("full_name", "")
         url = tool.get("url", "")
         cat_name = tool.get("category", "")
         stars = int(tool.get("stars") or 0)
         demo_url = tool.get("live_demo_url")
-        demo_cell = f"[Demo]({demo_url})" if demo_url else "—"
-        desc = (
-            tool.get("one_liner_zh") or tool.get("one_liner_en") or ""
-            if is_zh
-            else tool.get("one_liner_en") or ""
-        )
+        demo_cell = f"[{demo_text}]({demo_url})" if demo_url else "—"
+        desc = tools_i18n.get(full_name) or tool.get("one_liner_en") or ""
         lines.append(
             f"| [{full_name}]({url}) | `{cat_name}` | {stars} | {demo_cell} | {desc} |"
         )
     lines.append("")
 
-    # Copy-ready recipes (expandable inline prompt blocks)
-    recipes_file = "./data/layering-recipes.zh-CN.md" if is_zh else "./data/layering-recipes.md"
-    if is_zh:
-        lines.append(f"## {sec_recipes_heading}")
-        lines.append("")
-        lines.append("点击展开任意模板即可直接复制 Prompt：")
-    else:
-        lines.append(f"## {sec_recipes_heading}")
-        lines.append("")
-        lines.append("Expand any template below to copy the ready-to-use prompt:")
+    # Copy-ready recipes
+    recipes_path_rel = recipes_rel or f"data/layering-recipes.{lang_code}.md"
+    recipes_file = f"./{recipes_path_rel}"
+    lines.append(f"## {sec_recipes}")
+    lines.append("")
+    lines.append(ui["recipes_intro"])
     lines.append("")
 
     for recipe in recipes:
@@ -808,39 +741,10 @@ def render_readme(
         lines.append("</details>")
         lines.append("")
 
-    if is_zh:
-        lines.append(
-            f"完整 API 参数与避坑指南见：[data/layering-recipes.zh-CN.md]({recipes_file})"
-        )
-    else:
-        lines.append(
-            f"Full API parameters and pitfalls: [data/layering-recipes.md]({recipes_file})"
-        )
+    lines.append(f"{ui['recipes_more']} [{recipes_path_rel}]({recipes_file})")
     lines.append("")
 
-    # Category galleries
-    for cat in active_categories:
-        title = cat["zh"] if is_zh else cat["en"]
-        cat_cases = grouped[cat["key"]]
-        lines.append(f"## {title}")
-        lines.append("")
-        if cat["key"] == "character":
-            if is_zh:
-                lines.append(
-                    f"> 将拆好的角色部件直接驱动起来：体验 [MakeVTuber]({MAKEVTUBER_MODEL_URL}) "
-                    f"或 [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})。"
-                )
-            else:
-                lines.append(
-                    f"> Turn extracted character parts into a live avatar: try "
-                    f"[MakeVTuber]({MAKEVTUBER_MODEL_URL}) or "
-                    f"[PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})."
-                )
-            lines.append("")
-        lines.append(render_gallery_table(cat_cases, lang=lang_code))
-        lines.append("")
-
-    # FAQ
+    # FAQ (expanded with ### question headings)
     if faq_entry and faq_entry.get("sec_faq"):
         lines.append(f"## {faq_entry['sec_faq']}")
         lines.append("")
@@ -851,38 +755,24 @@ def render_readme(
             lines.append("")
 
     # Official refs
-    lines.append(f"## {sec_refs_heading}")
+    lines.append(f"## {sec_refs}")
     lines.append("")
     for ref in official_refs:
-        lines.append(
-            f"- [{ref.get('title', '')}]({ref.get('url', '')}) — {ref.get('summary_en', '')}"
-        )
+        ref_url = ref.get("url", "")
+        ref_entry = refs_i18n.get(ref_url) or {}
+        ref_title = ref_entry.get("title") or ref.get("title", "")
+        ref_summary = ref_entry.get("summary") or ref.get("summary_en", "")
+        lines.append(f"- [{ref_title}]({ref_url}) — {ref_summary}")
     lines.append("")
 
-    # Credits & Takedown
-    if is_zh:
-        lines.append("## 致谢与下架说明")
-        lines.append("")
-        lines.append(
-            "本仓库收录的所有案例与演示均归原作者（`@author`）及对应开源项目维护者所有，"
-            "每条条目均附原始出处链接。如您是原作者并希望修改署名或移除相关素材，请提交 Issue 或联系维护者处理。"
-        )
-        lines.append("")
-        lines.append("## 开源协议")
-        lines.append("")
-        lines.append("本仓库整理内容与构建脚本采用 [MIT License](./LICENSE) 开源。")
-    else:
-        lines.append("## Credits & Takedown")
-        lines.append("")
-        lines.append(
-            "All showcased works belong to their respective creators (`@author`) and "
-            "open-source maintainers, with direct attribution and source links on every entry. "
-            "If you are a creator and would like your work updated or removed, please open an issue."
-        )
-        lines.append("")
-        lines.append("## License")
-        lines.append("")
-        lines.append("Released under the [MIT License](./LICENSE).")
+    # Credits & License
+    lines.append(f"## {ui['sec_credits']}")
+    lines.append("")
+    lines.append(ui["credits_body"])
+    lines.append("")
+    lines.append(f"## {ui['sec_license']}")
+    lines.append("")
+    lines.append(ui["license_body"])
     lines.append("")
 
     return "\n".join(lines)
@@ -1192,12 +1082,67 @@ def run_ffmpeg_convert(src: Path, dst: Path) -> None:
     subprocess.run(cmd, check=True)
 
 
-def run_ffmpeg_mosaic(poster_paths: list[Path], dst: Path) -> None:
-    if not poster_paths:
+def run_ffmpeg_thumb(src: Path, dst: Path, mode: str = "auto") -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    effective_mode = mode
+    if effective_mode == "auto":
+        with Image.open(src) as img:
+            width, height = img.size
+        effective_mode = "pad" if (width / max(1, height)) < 1.35 else "center"
+
+    if effective_mode == "pad":
+        cmd = [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-i",
+            str(src),
+            "-filter_complex",
+            (
+                "[0:v]scale=640:360:force_original_aspect_ratio=increase,"
+                "crop=640:360,boxblur=20:2[bg];"
+                "[0:v]scale=640:360:force_original_aspect_ratio=decrease[fg];"
+                "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1[out]"
+            ),
+            "-map",
+            "[out]",
+            "-frames:v",
+            "1",
+            "-q:v",
+            "3",
+            str(dst),
+        ]
+    else:
+        vf = (
+            "scale=640:360:force_original_aspect_ratio=increase,crop=640:360:0:0,setsar=1"
+            if effective_mode == "top"
+            else "scale=640:360:force_original_aspect_ratio=increase,crop=640:360,setsar=1"
+        )
+        cmd = [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-i",
+            str(src),
+            "-vf",
+            vf,
+            "-frames:v",
+            "1",
+            "-q:v",
+            "3",
+            str(dst),
+        ]
+    subprocess.run(cmd, check=True)
+
+
+def run_ffmpeg_mosaic(thumb_paths: list[Path], dst: Path) -> None:
+    if not thumb_paths:
         return
     dst.parent.mkdir(parents=True, exist_ok=True)
     # Pad/repeat up to 12 tiles for a 4x3 mosaic
-    tiles = [poster_paths[i % len(poster_paths)] for i in range(12)]
+    tiles = [thumb_paths[i % len(thumb_paths)] for i in range(12)]
     cmd: list[str] = ["ffmpeg", "-y", "-loglevel", "error"]
     for t in tiles:
         cmd.extend(["-i", str(t)])
@@ -1205,10 +1150,7 @@ def run_ffmpeg_mosaic(poster_paths: list[Path], dst: Path) -> None:
     filter_parts: list[str] = []
     inputs_labels: list[str] = []
     for i in range(12):
-        filter_parts.append(
-            f"[{i}:v]scale=320:180:force_original_aspect_ratio=increase,"
-            f"crop=320:180,setsar=1[v{i}]"
-        )
+        filter_parts.append(f"[{i}:v]scale=320:180,setsar=1[v{i}]")
         inputs_labels.append(f"[v{i}]")
 
     layout = "|".join(
@@ -1273,19 +1215,20 @@ def check_outputs(
                 mismatches += 1
 
     if expected_asset_names is not None:
-        assets_cases_dir = repo_dir / "assets" / "cases"
-        if assets_cases_dir.is_dir():
-            for existing_img in sorted(assets_cases_dir.glob("*.jpg")):
-                if existing_img.name not in expected_asset_names:
-                    print(
-                        f"[CHECK FAIL] Unexpected extra asset image: assets/cases/{existing_img.name}",
-                        file=sys.stderr,
-                    )
-                    mismatches += 1
+        for sub_rel in ("assets/cases", "assets/thumbs"):
+            asset_dir = repo_dir / sub_rel
+            if asset_dir.is_dir():
+                for existing_img in sorted(asset_dir.glob("*.jpg")):
+                    if existing_img.name not in expected_asset_names:
+                        print(
+                            f"[CHECK FAIL] Unexpected extra asset image: {sub_rel}/{existing_img.name}",
+                            file=sys.stderr,
+                        )
+                        mismatches += 1
             for expected_img in sorted(expected_asset_names):
-                if not (assets_cases_dir / expected_img).is_file():
+                if not (asset_dir / expected_img).is_file():
                     print(
-                        f"[CHECK FAIL] Missing asset image: assets/cases/{expected_img}",
+                        f"[CHECK FAIL] Missing asset image: {sub_rel}/{expected_img}",
                         file=sys.stderr,
                     )
                     mismatches += 1
@@ -1355,11 +1298,7 @@ def main() -> int:
         recipes_path = repo_dir / entry["recipes"]
         lang_recipes = parse_recipes(recipes_path) or recipes_en
         i18n_path = repo_dir / "data" / "i18n" / f"{code}.json"
-        i18n_data = (
-            load_json(i18n_path)
-            if code not in ("en", "zh-CN") and i18n_path.is_file()
-            else None
-        )
+        i18n_data = load_json(i18n_path) if i18n_path.is_file() else None
         expected_files[entry["readme"]] = render_readme(
             code,
             cases,
@@ -1387,12 +1326,15 @@ def main() -> int:
             repo_dir, expected_files, expected_asset_names=expected_asset_names
         )
 
-    # Write media assets and clean stale case images
+    # Write media assets and clean stale case/thumb images
     cases_assets_dir = repo_dir / "assets" / "cases"
+    thumbs_assets_dir = repo_dir / "assets" / "thumbs"
     cases_assets_dir.mkdir(parents=True, exist_ok=True)
-    for old_img in cases_assets_dir.glob("*.jpg"):
-        if old_img.name not in expected_asset_names:
-            old_img.unlink()
+    thumbs_assets_dir.mkdir(parents=True, exist_ok=True)
+    for asset_dir in (cases_assets_dir, thumbs_assets_dir):
+        for old_img in asset_dir.glob("*.jpg"):
+            if old_img.name not in expected_asset_names:
+                old_img.unlink()
     import hashlib
     by_cat_imgs: dict[str, list[Path]] = {}
     seen_hashes: set[str] = set()
@@ -1400,15 +1342,17 @@ def main() -> int:
         src_poster = case["_local_poster_path"]
         if src_poster is not None:
             dst_img = cases_assets_dir / f"{case['slug']}.jpg"
+            thumb_dst = thumbs_assets_dir / f"{case['slug']}.jpg"
             try:
                 run_ffmpeg_convert(src_poster, dst_img)
             except subprocess.CalledProcessError:
                 shutil.copy2(src_poster, dst_img)
+            run_ffmpeg_thumb(src_poster, thumb_dst, mode=case.get("thumb_mode", "auto"))
             # Deduplicate identical promo thumbnails and skip near-black frames for the hero mosaic
             h = hashlib.md5(dst_img.read_bytes()).hexdigest()
             if h not in seen_hashes and dst_img.stat().st_size >= 12000:
                 seen_hashes.add(h)
-                by_cat_imgs.setdefault(case["category"], []).append(dst_img)
+                by_cat_imgs.setdefault(case["category"], []).append(thumb_dst)
 
     # Pick 12 visually diverse tiles round-robin across character -> design -> scene3d -> workflow
     generated_case_images: list[Path] = []

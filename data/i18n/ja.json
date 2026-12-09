@@ -30,7 +30,10 @@
     "sec_credits": "クレジット & 削除依頼",
     "credits_body": "掲載されているすべての作品は各クリエイター（`@author`）およびオープンソースのメンテナーに帰属し、すべての項目にクレジットと元リンクを明記しています。作品の更新や削除をご希望のクリエイターの方は、Issue をお立てください。",
     "sec_license": "ライセンス",
-    "license_body": "[MIT License](./LICENSE) の下で公開されています。"
+    "license_body": "[MIT License](./LICENSE) の下で公開されています。",
+    "live_demos_label": "ライブデモを試す：",
+    "sec_featured": "注目のレイヤー分け実例（厳選6選）",
+    "nav_featured": "厳選6選"
   },
   "summaries": {
     "googledeepmind-845824": "GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。",

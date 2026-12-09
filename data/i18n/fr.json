@@ -30,7 +30,10 @@
     "sec_credits": "Crédits & Retrait",
     "credits_body": "Toutes les œuvres présentées appartiennent à leurs créateurs respectifs (`@author`) et aux mainteneurs open-source, avec attribution directe et liens sources sur chaque entrée. Si vous êtes créateur et souhaitez mettre à jour ou retirer votre œuvre, veuillez ouvrir une issue.",
     "sec_license": "Licence",
-    "license_body": "Publié sous la [Licence MIT](./LICENSE)."
+    "license_body": "Publié sous la [Licence MIT](./LICENSE).",
+    "live_demos_label": "Tester les démos en direct :",
+    "sec_featured": "Sélection des Meilleurs Exemples (Top 6)",
+    "nav_featured": "Sélection (6)"
   },
   "summaries": {
     "googledeepmind-845824": "Démo de lancement GoogleDeepMind : isoler des objets, diviser des scènes en calques et exporter des arrière-plans alpha.",

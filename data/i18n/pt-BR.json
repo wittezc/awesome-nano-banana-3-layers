@@ -30,7 +30,10 @@
     "sec_credits": "Créditos e Remoção",
     "credits_body": "Todos os trabalhos exibidos pertencem aos seus respectivos criadores (`@author`) e mantenedores open-source, com atribuição direta e links para a fonte em cada item. Se você é um criador e deseja atualizar ou remover seu trabalho, abra uma issue.",
     "sec_license": "Licença",
-    "license_body": "Disponibilizado sob a [MIT License](./LICENSE)."
+    "license_body": "Disponibilizado sob a [MIT License](./LICENSE).",
+    "live_demos_label": "Testar Demos ao Vivo:",
+    "sec_featured": "Destaques em Camadas (Top 6)",
+    "nav_featured": "Destaques (6)"
   },
   "summaries": {
     "googledeepmind-845824": "Demo de lançamento do GoogleDeepMind: isola objetos, divide a imagem em camadas e exporta fundos com canal alfa.",

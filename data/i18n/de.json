@@ -30,7 +30,10 @@
     "sec_credits": "Credits & Takedown",
     "credits_body": "Alle gezeigten Werke gehören ihren jeweiligen Creatorn (`@author`) und Open-Source-Maintainern, jeweils mit direkter Namensnennung und Quelllink bei jedem Eintrag. Wenn du als Creator möchtest, dass dein Werk aktualisiert oder entfernt wird, öffne bitte ein Issue.",
     "sec_license": "Lizenz",
-    "license_body": "Veröffentlicht unter der [MIT License](./LICENSE)."
+    "license_body": "Veröffentlicht unter der [MIT License](./LICENSE).",
+    "live_demos_label": "Live-Demos testen:",
+    "sec_featured": "Ausgewählte Ebenen-Highlights (Top 6)",
+    "nav_featured": "Highlights (6)"
   },
   "summaries": {
     "googledeepmind-845824": "Launch-Demo von GoogleDeepMind: Objekte isolieren, Szenen in Ebenen zerlegen und Alpha-Hintergründe exportieren.",

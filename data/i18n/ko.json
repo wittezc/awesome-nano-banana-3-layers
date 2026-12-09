@@ -30,7 +30,10 @@
     "sec_credits": "크레딧 & 게시 중단 요청",
     "credits_body": "소개된 모든 작업물의 저작권은 각 크리에이터(`@author`)와 오픈소스 메인테이너에게 있으며, 모든 항목에 원작자 표기와 출처 링크를 제공합니다. 본인의 작업물을 수정하거나 삭제하고 싶으시다면 이슈를 열어 주세요.",
     "sec_license": "라이선스",
-    "license_body": "[MIT License](./LICENSE)에 따라 배포됩니다."
+    "license_body": "[MIT License](./LICENSE)에 따라 배포됩니다.",
+    "live_demos_label": "라이브 데모 바로 체험:",
+    "sec_featured": "주요 레이어 분리 사례 (베스트 6)",
+    "nav_featured": "주요 사례 (6)"
   },
   "summaries": {
     "googledeepmind-845824": "GoogleDeepMind 런칭 데모: 오브젝트 분리, 씬 레이어 분할, 알파 채널 배경 내보내기.",
