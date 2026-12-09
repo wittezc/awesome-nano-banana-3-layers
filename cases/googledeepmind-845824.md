@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds (@GoogleDeepMind)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds. (@GoogleDeepMind)](../assets/cases/googledeepmind-845824.jpg)
 

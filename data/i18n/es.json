@@ -1,6 +1,6 @@
 {
   "ui": {
-    "tagline": "Una colección curada de demostraciones de alto valor sobre capacidades nativas de capas en **Google Nano Banana 3** (descomposición RGBA, rigging Live2D, SVG/PPT editables, mapas de profundidad/normales y escenas 2.5D/3D), herramientas open-source y recetas de prompts listas para copiar.",
+    "tagline": "Una colección curada de demostraciones de alto valor para separar imágenes en capas con IA en **Google Nano Banana 3** (capas RGBA, rigging Live2D, SVG/PPT editables, mapas de profundidad/normales y escenas 2.5D/3D), herramientas open-source y recetas de prompts listas para copiar.",
     "quick_jump_label": "Acceso rápido:",
     "nav_tools": "Herramientas y demos",
     "nav_recipes": "Recetas de prompts",
@@ -37,8 +37,8 @@
     "googleai-088108": "Divide imágenes planas en capas de fondo, objetos y texto con inpainting, SVG y control de HEX/tipografías.",
     "rickye55-047455": "Divide un personaje en 17 capas RGBA en 2 llamadas a la API (~$1, 3 min) para auto-rigging 2.5D.",
     "koraykv-934543": "Separa una escena de parque en 5 capas de profundidad para aislar arcos, reiluminar y reordenar la profundidad.",
-    "googledevs-170655": "Cubre descomposición en capas, máscaras duras, SVG en vivo y un flujo de trabajo de boceto a lámpara 3D en Blender.",
-    "higgsfield-858828": "Demo de integración con Higgsfield: descomposición en capas, máscaras, transparencia y edición de HEX/tipografías.",
+    "googledevs-170655": "Cubre separación en capas, máscaras duras, SVG en vivo y un flujo de trabajo de boceto a lámpara 3D en Blender.",
+    "higgsfield-858828": "Demo de integración con Higgsfield: separación en capas, máscaras, transparencia y edición de HEX/tipografías.",
     "iamai-omni-592842": "La herramienta open-source KomaRig divide una ilustración plana en 10 partes RGBA para rigging 2D en Live2D.",
     "javilopen-440205": "Descompone el empaque de un producto en capas transparentes para seleccionar y rotar gráficos impresos.",
     "sonic0828-856208": "Divide una ilustración anime en partes independientes y construye un rig Live2D a 165 FPS en Antigravity.",
@@ -46,7 +46,7 @@
     "misakagogogo-179347": "Descompone una hoja de personaje en un rig de 47 partes para un estudio Live2D WebGL2 sin SDK y con seguimiento ARKit.",
     "momotomo1-584113": "Genera 14 partes sobre magenta #FF00FF vía API, recortadas por croma en un PSD Live2D de 18 capas animado en Python.",
     "lloydhightower-540252": "Convierte una foto plana de fútbol en capas transparentes alineadas al píxel con relleno limpio del fondo.",
-    "googlecloudtech-866778": "Guía de la API de Google Cloud sobre descomposición SVG en 3 capas, PNG transparentes y edición basada en máscaras.",
+    "googlecloudtech-866778": "Guía de la API de Google Cloud sobre separación SVG en 3 capas, PNG transparentes y edición basada en máscaras.",
     "nateherk-121108": "Divide la foto de un producto en capas, apiladas por Claude en un diseño web con parallax de desplazamiento multiplano.",
     "nikhilbhima-375457": "Divide una escena callejera de Tokio en capas de objetos aislados con fondos transparentes.",
     "kristofcreative-081189": "Genera una imagen y ejecuta \"convert to layers\" dentro del editor para lograr separación multicapa.",
@@ -68,7 +68,7 @@
     "davidpham-vh-558372": "Construye una escena parallax multicapa donde cada plano se exporta como imagen transparente mediante NB3.",
     "survivors492814-725915": "Demo de NB3 + Neon mostrando división de capas en un clic, inpainting de fondo, reescalado 8K y SVG por capas.",
     "densitylucky-828657": "Genera hojas de sprites RGBA de 4 cuadros (1024x256) más atlas JSON a partir de fotos (~$0.0336 por imagen 1K).",
-    "dextune-609663": "Repositorio inicial open-source (TS, Python, REST) para descomposición en capas, SVG por capas, máscaras y 8K.",
+    "dextune-609663": "Repositorio inicial open-source (TS, Python, REST) para separación en capas, SVG por capas, máscaras y 8K.",
     "egao-dene-932356": "Prueba de anuncio en 4 turnos: bloquea colores #EA580C y alineación en lienzo Figma 1817x2272, pero baja los GIF a 360p.",
     "alpha-cat-726773": "Crea un video 3D por capas con acercamiento y desenfoque bokeh gradual en primer plano usando capas de profundidad NB3."
   },
@@ -93,7 +93,7 @@
     },
     "https://aistudio.google.com/docs/image-generation": {
       "title": "Guía de generación de imágenes de la API de Gemini",
-      "summary": "Documentación oficial de la API de Gemini que cubre salida RGBA transparente, descomposición en capas, svg_layering, máscaras duras y reescalado."
+      "summary": "Documentación oficial de la API de Gemini que cubre salida RGBA transparente, separación en capas, svg_layering, máscaras duras y reescalado."
     },
     "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
       "title": "Guía para desarrolladores de Nano Banana 3 (Google Cloud)",

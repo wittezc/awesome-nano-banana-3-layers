@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: 2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers (@direkturcrypto)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: 2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers. (@direkturcrypto)](../assets/cases/direkturcrypto-187637.jpg)
 

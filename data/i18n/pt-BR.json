@@ -1,0 +1,123 @@
+{
+  "ui": {
+    "tagline": "Uma coleção selecionada dos melhores exemplos de **Google Nano Banana 3** como IA para separar imagem em camadas (camadas RGBA, rigging Live2D, SVG/PPT editável, mapas de profundidade/normais e cenas 2.5D/3D), ferramentas open-source e prompts prontos para copiar.",
+    "quick_jump_label": "Acesso rápido:",
+    "nav_tools": "Ferramentas e Demos",
+    "nav_recipes": "Receitas de Prompt",
+    "nav_docs": "Docs Oficiais",
+    "promo_top": "Quer transformar sua arte de anime em camadas direto em um avatar VTuber ou PNGTuber funcional? Experimente o [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (ou o [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
+    "promo_character": "Transforme as partes extraídas do personagem em um avatar ao vivo: experimente o [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) ou o [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
+    "sec_tools": "Ferramentas Open-Source para Separar Imagem em Camadas e Demos",
+    "th_project": "Projeto",
+    "th_category": "Categoria",
+    "th_stars": "Estrelas",
+    "th_demo": "Demo ao Vivo",
+    "th_desc": "O que faz",
+    "demo_link_text": "Demo",
+    "sec_recipes": "Prompts Prontos para Dividir Imagem em Camadas",
+    "recipes_intro": "Expanda qualquer modelo abaixo para copiar o prompt pronto para uso:",
+    "recipes_more": "Parâmetros completos da API e armadilhas:",
+    "categories": {
+      "character": "Personagens, Live2D e Rigging VTuber",
+      "design": "Pôsteres, E-commerce e Camadas de Design",
+      "diagram": "Diagramas, Gráficos Científicos e SVG/PPT Editável",
+      "scene3d": "Cenas 2.5D, 3D e Ambientes de Jogos",
+      "workflow": "Técnicas para Separar Camadas, Demos e Fluxos"
+    },
+    "card_post": "Post",
+    "card_details": "Detalhes",
+    "sec_refs": "Referências Oficiais do Google",
+    "sec_credits": "Créditos e Remoção",
+    "credits_body": "Todos os trabalhos exibidos pertencem aos seus respectivos criadores (`@author`) e mantenedores open-source, com atribuição direta e links para a fonte em cada item. Se você é um criador e deseja atualizar ou remover seu trabalho, abra uma issue.",
+    "sec_license": "Licença",
+    "license_body": "Disponibilizado sob a [MIT License](./LICENSE)."
+  },
+  "summaries": {
+    "googledeepmind-845824": "Demo de lançamento do GoogleDeepMind: isola objetos, divide a imagem em camadas e exporta fundos com canal alfa.",
+    "googleai-088108": "Separa imagens planas em camadas de fundo, objeto e texto com inpainting, SVG e controle de HEX/fonte.",
+    "rickye55-047455": "Divide um personagem em 17 camadas RGBA com 2 chamadas de API (~US$ 1, 3 min) para auto-rigging 2.5D.",
+    "koraykv-934543": "Separa a cena de um parque em 5 camadas de profundidade para isolar arcos, reiluminar e reordenar planos.",
+    "googledevs-170655": "Mostra como separar imagem em camadas, máscaras rígidas, SVG editável e fluxo de rascunho para luminária 3D no Blender.",
+    "higgsfield-858828": "Demo integrada ao Higgsfield: separação em camadas, máscaras, transparência e edição de HEX/fontes.",
+    "iamai-omni-592842": "Ferramenta open-source KomaRig divide uma ilustração plana em 10 partes RGBA para rigging 2D no Live2D.",
+    "javilopen-440205": "Separa a embalagem de um produto em camadas transparentes para selecionar e girar os gráficos impressos.",
+    "sonic0828-856208": "Divide uma ilustração de anime em partes independentes e monta um rig Live2D a 165 FPS no Antigravity.",
+    "photonstorm-390559": "475 testes de arte para jogos cobrindo isolamento em 20 camadas com inpainting, PNG transparente, SVG em camadas e mapas UV.",
+    "misakagogogo-179347": "Separa uma folha de personagem em um rig de 47 partes para um estúdio Live2D WebGL2 sem SDK com rastreamento ARKit.",
+    "momotomo1-584113": "Gera 14 partes em fundo magenta #FF00FF via API, recortadas em um PSD Live2D de 18 camadas animado em Python.",
+    "lloydhightower-540252": "Converte uma foto plana de futebol em camadas transparentes alinhadas por pixel com reconstrução limpa do fundo.",
+    "googlecloudtech-866778": "Guia da API do Google Cloud cobrindo SVG em 3 camadas, PNG transparente e edições baseadas em máscaras.",
+    "nateherk-121108": "Separa a foto de um produto em camadas, empilhadas pelo Claude em um web design com parallax multi-plano no scroll.",
+    "nikhilbhima-375457": "Divide uma cena de rua em Tóquio em camadas de objetos isolados com fundo transparente.",
+    "kristofcreative-081189": "Gera uma imagem e executa \"convert to layers\" dentro do editor para separar em múltiplas camadas.",
+    "chanduthota-686676": "Integra a separação em camadas do NB3 e edição de elemento único no Google Pics, Docs, Slides e Drive.",
+    "themattberman-187577": "Divide um pôster publicitário em uma árvore de camadas arrastáveis no Figma com personagens, objetos e fundo reconstruído.",
+    "sunset-evm-609756": "Gera camadas alinhadas por pixel, mapas de profundidade e normais para reiluminação ray-marched a 60fps no navegador.",
+    "crlaze-979384": "Vitrine de 12 recursos cobrindo 3 a 6 camadas PNG alinhadas, mapas de profundidade, máscaras rígidas, recortes e SVG em camadas.",
+    "direkturcrypto-638301": "Teste no plano gratuito: recolore uma bicicleta, preserva as fontes do pôster e exporta camadas em PNG transparente (incluindo os raios).",
+    "jackwoth98-064309": "Demo de lançamento destacando transparência nativa, divisão em camadas, recortes, máscaras rígidas e SVGs em camadas.",
+    "tetumemo-809204": "Transforma uma ilustração de anime catgirl em um avatar estilo Live2D usando apenas o Gemini Task (sem API).",
+    "kumi0708-505825": "Visualizador Live2D WebGL open-source usando separação em camadas do NB3, posicionamento FFT e física de molas (sem SDK).",
+    "jangxiin-521376": "Usa rabiscos manuscritos sobre o céu de uma roda-gigante para acionar edições direcionadas em camadas.",
+    "geekcatx-843025": "Divide uma ilustração em 16 partes para um visualizador Live2D WebGL a 120 FPS com máscaras de estêncil nos olhos.",
+    "direkturcrypto-187637": "Passo a passo de 2 minutos no plano gratuito do Google: recolorir objetos, trocar textos e exportar camadas transparentes.",
+    "evanpunk2077-846843": "Pipeline Live2D zero-manual que separa e preenche automaticamente um mascote baleia em um rig interativo na web.",
+    "yangleiocx3-987061": "Compara 4 modelos ao dividir A Grande Onda em 7 camadas; apenas o NB3 entrega 7 arquivos PNG transparente reais em 2K.",
+    "jaciezyt-415445": "Gera um único SVG multicamadas com 6 camadas RGBA de 1024px ordenadas em Z para rigging de rotação de cabeça 2.5D.",
+    "qlovedudu-988608": "App WebGL open-source sem dependências em modo duplo: física Live2D mais visão de raio-X 3D em 9 camadas.",
+    "davidpham-vh-558372": "Constrói uma cena parallax multicamadas onde cada plano é exportado como imagem transparente via NB3.",
+    "survivors492814-725915": "Demo NB3 + Neon mostrando separação em camadas com um clique, inpainting de fundo, upscale 8K e SVG em camadas.",
+    "densitylucky-828657": "Gera sprite sheets RGBA de 4 quadros em 1024x256 e atlas JSON a partir de fotos (~US$ 0,0336 por imagem 1K).",
+    "dextune-609663": "Repositório inicial open-source (TS, Python, REST) para separar imagem em camadas, SVGs em camadas, máscaras e 8K.",
+    "egao-dene-932356": "Teste de anúncio em 4 turnos: trava cores #EA580C e alinhamento de tela 1817x2272 no Figma, mas reduz GIFs para 360p.",
+    "alpha-cat-726773": "Cria um vídeo 3D com efeito push-in em camadas e desfoque bokeh gradual no primeiro plano usando mapas de profundidade do NB3."
+  },
+  "tools": {
+    "scumble-app/scumble": "Editor desktop open-source de inpainting com IA que transforma cada edição em uma camada com cores ajustadas e exportação PSD.",
+    "xikhar/playbanana3": "Reconstrutor de cenas 3D no navegador usando mapas de profundidade, normais, segmentação e fundo do Nano Banana 3.",
+    "VITASID57/nanobanana3-live2d-playground": "Playground WebGL Live2D sem dependências e anatomia de cristal 3D em 9 camadas movido por camadas RGBA do NB3.",
+    "BAIKEMARK/happy-figure-edit": "Desacopla diagramas científicos em camadas feitos por IA para apresentações SVG/PPTX editáveis com QA pixel-diff via resvg.",
+    "MaximeRivest/spritecraftai": "App do AI Studio para geração em uma única etapa de GIFs animados de sprites de jogos com Nano Banana 3.",
+    "CodingCatDev/nano-banana-3-layers-starter": "Kit inicial executável em TypeScript, Python e REST cobrindo camadas RGBA do NB3, SVGs, máscaras e 8K.",
+    "harslan/alight": "App FastAPI e Three.js que transforma imagens 2D planas em cenas 2.5D reilumináveis usando mapas do NB3.",
+    "machina-exm/banana-studio": "Bancada local NB3 zero-build com canvas espacial, fluxos em nós, estúdio de camadas e jogo de sprites.",
+    "fanhhh1103/nano-banana-3-live2d-rig": "Extrator de personagens em 25 partes RGBA e visualizador de rig com malha deformável Live2D WebGL2 sem dependências.",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "Pipeline que converte conceitos 2D únicos em cenas HD-2D de 5 planos para Godot 4 e WebGL2.",
+    "KaishuShito/tactile-tech-slides": "Skill de agente que cria slides de apresentação técnica HTML 16:9 táteis com recortes em PNG transparente do NB3.",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "Skill do Antigravity que gera cartões digitais interativos sem backend a partir de ilustrações transparentes do NB3."
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Model Card do Gemini Nano Banana 3",
+      "summary": "Model card oficial do AI Studio documentando recursos, limites e preços do gemini-nano-banana-3."
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Guia de Geração de Imagens da Gemini API",
+      "summary": "Documentação oficial da Gemini API cobrindo saída RGBA transparente, separação em camadas, svg_layering, máscaras rígidas e upscale."
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Guia do Desenvolvedor para o Nano Banana 3 (Google Cloud)",
+      "summary": "Guia para desenvolvedores do Google Cloud detalhando parâmetros da Interactions API, thinking_level para camadas e fluxos multi-turno."
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Guia Definitivo de Prompts para o Nano Banana",
+      "summary": "Boas práticas oficiais de prompt para tipografia, travamento de cor HEX, isolamento de objetos e como evitar artefatos no fundo."
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Anúncio do Nano Banana 3",
+      "summary": "Post oficial no blog do Google anunciando o Nano Banana 3 com suporte nativo para separar imagem em camadas, percepção visual densa e 8K."
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Anúncio do Antigravity cobrindo fluxos agênticos com geração visual e separação em camadas do Nano Banana 3."
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Primeiros Passos com o Nano Banana",
+      "summary": "Notebook Jupyter oficial pronto para Colab para começar a gerar e editar imagens com o Nano Banana."
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Docs de Geração de Imagens da Gemini API (ai.google.dev)",
+      "summary": "Ponto de entrada canônico em ai.google.dev que redireciona para a documentação de geração de imagens no AI Studio."
+    }
+  }
+}

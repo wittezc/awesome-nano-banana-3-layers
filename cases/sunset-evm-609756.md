@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting (@sunset_evm)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting. (@sunset_evm)](../assets/cases/sunset-evm-609756.jpg)
 

@@ -70,6 +70,12 @@ LANGUAGES: list[dict[str, str]] = [
         "recipes": "data/layering-recipes.ko.md",
     },
     {
+        "code": "pt-BR",
+        "label": "Português (BR)",
+        "readme": "README.pt-BR.md",
+        "recipes": "data/layering-recipes.pt-BR.md",
+    },
+    {
         "code": "es",
         "label": "Español",
         "readme": "README.es.md",
@@ -430,7 +436,10 @@ def render_gallery_table(
     ui = (i18n or {}).get("ui") or {}
     i18n_summaries = (i18n or {}).get("summaries") or {}
     post_label = html.escape(str(ui.get("card_post") or "Post"), quote=True)
-    details_label = html.escape(str(ui.get("card_details") or "Details"), quote=True)
+    raw_details = str(ui.get("card_details") or "Details")
+    if lang != "en" and "(EN)" not in raw_details:
+        raw_details = f"{raw_details} (EN)"
+    details_label = html.escape(raw_details, quote=True)
 
     lines: list[str] = ["<table>"]
     for idx in range(0, len(cases), 3):
@@ -525,7 +534,8 @@ def render_readme(
 
     lines.append(render_lang_bar(lang_code))
     lines.append("")
-    lines.append("# Awesome Nano Banana 3 Layers")
+    h1_title = (faq_entry or {}).get("h1_title") or "Awesome Nano Banana 3 Layers"
+    lines.append(f"# {h1_title}")
     lines.append("")
 
     if has_mosaic:

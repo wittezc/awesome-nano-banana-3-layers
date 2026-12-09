@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging (@Jaciezyt)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging. (@Jaciezyt)](../assets/cases/jaciezyt-415445.jpg)
 

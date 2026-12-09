@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop (@TheMattBerman)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop. (@TheMattBerman)](../assets/cases/themattberman-187577.jpg)
 

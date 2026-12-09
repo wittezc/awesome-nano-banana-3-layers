@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: Converts a flat football photo into pixel-aligned transparent layers with clean background fill (@lloydhightower)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: Converts a flat football photo into pixel-aligned transparent layers with clean background fill. (@lloydhightower)](../assets/cases/lloydhightower-540252.jpg)
 

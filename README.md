@@ -1,12 +1,12 @@
-**English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+**English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Português (BR)](./README.pt-BR.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
 
-# Awesome Nano Banana 3 Layers
+# Awesome Nano Banana 3 Layers — AI Image Layer Separation Examples
 
 <p align="center">
   <img src="./assets/_readme/mosaic.jpg" alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="800" />
 </p>
 
-Discover how Google Nano Banana 3 (`gemini-nano-banana-3`) powers native image layer decomposition, pixel-aligned transparent RGBA PNG extraction, and editable SVG generation. Explore curated workflows, API parameters, and Live2D character rigging breakdowns from the community.
+Explore curated examples of how Google Nano Banana 3 (`gemini-nano-banana-3`) lets you split an image into layers with AI—turning any flat image to layers with pixel-aligned transparent RGBA PNG extraction and editable SVG output. Browse community workflows, API parameters, and Live2D character rigging breakdowns.
 
 ![Unique Cases](https://img.shields.io/badge/Unique%20Cases-38-blue) ![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-12-green) ![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-4-purple) ![Official Guides](https://img.shields.io/badge/Official%20Guides-8-orange) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-lightgrey)
 
@@ -364,9 +364,9 @@ Full API parameters and pitfalls: [data/layering-recipes.md](./data/layering-rec
 
 ## Frequently Asked Questions (FAQ)
 
-### How does Nano Banana 3 (`gemini-nano-banana-3`) image layer decomposition work?
+### How does Nano Banana 3 (`gemini-nano-banana-3`) split an image into layers with AI?
 
-Nano Banana 3 decomposes a flat image into 3–6 full-canvas, pixel-aligned RGBA PNG layers ordered back-to-front in Z-order. Layer 0 provides a clean, solid inpainted background, while subsequent layers isolate transparent foreground subjects, effects, or text; setting `thinking_level: "high"` is recommended for accurate occlusion recovery.
+Nano Banana 3 converts a flat image to layers—outputting 3–6 full-canvas, pixel-aligned RGBA PNG layers ordered back-to-front in Z-order. Layer 0 provides a clean, solid inpainted background, while subsequent layers isolate transparent foreground subjects, effects, or text; setting `thinking_level: "high"` is recommended for accurate occlusion recovery.
 
 ### How do I split an anime character into Live2D / VTuber layers with Nano Banana 3?
 
@@ -380,7 +380,7 @@ Set the API parameters `response_format.background: "transparent"` and `mime_typ
 
 Yes—for editable vector graphics, use single-turn `task: "svg_layering"`, which outputs grouped SVG layers with live `<text>` nodes and exact `#HEX` color values. For layered PSD or editable PPTX decks, combine Nano Banana 3 RGBA layers with open-source tools listed above such as `scumble-app/scumble` (PSD) and `BAIKEMARK/happy-figure-edit` (SVG/PPTX).
 
-### What resolution and API cost should I expect for Nano Banana 3 layering?
+### What resolution and API cost should I expect when converting an image to layers with Nano Banana 3?
 
 Nano Banana 3 supports native 1K and 2K generation, plus upscaling up to 4K/8K via `task: "upscale"` without a text prompt. Google announced the same 1K pricing tier as Nano Banana 2.1, while community API benchmarks report ~$0.0336 per 1K image and roughly ~$1 total for a multi-request 17-layer 2K character breakdown.
 

@@ -1,6 +1,6 @@
 {
   "ui": {
-    "tagline": "Une sélection de vitrines haute précision sur le découpage en calques natif de **Google Nano Banana 3** (décomposition RGBA, rigging Live2D, SVG/PPT éditables, cartes de profondeur/normales et scènes 2.5D/3D), d'outils open-source et de recettes de prompts prêtes à copier.",
+    "tagline": "Une sélection de vitrines haute précision pour séparer une image en calques avec l’IA grâce à **Google Nano Banana 3** (calques RGBA, rigging Live2D, SVG/PPT éditables, cartes de profondeur/normales et scènes 2.5D/3D), d'outils open-source et de recettes de prompts prêtes à copier.",
     "quick_jump_label": "Accès rapide :",
     "nav_tools": "Outils & Démos",
     "nav_recipes": "Recettes de prompts",
@@ -37,8 +37,8 @@
     "googleai-088108": "Divise des images plates en calques d'arrière-plan, d'objet et de texte avec inpainting, SVG et contrôle HEX/police.",
     "rickye55-047455": "Divise un personnage en 17 calques RGBA en 2 appels API (~1 $, 3 min) pour du rigging automatique 2.5D.",
     "koraykv-934543": "Sépare une scène de parc en 5 calques de profondeur pour l'isolation d'arches, le rééclairage et le réordonnancement Z.",
-    "googledevs-170655": "Couvre la décomposition en calques, les masques durs, le SVG dynamique et un workflow d'esquisse vers lampe 3D Blender.",
-    "higgsfield-858828": "Démo d'intégration Higgsfield : décomposition en calques, masques, transparence et édition HEX/police.",
+    "googledevs-170655": "Couvre la séparation en calques, les masques durs, le SVG dynamique et un workflow d'esquisse vers lampe 3D Blender.",
+    "higgsfield-858828": "Démo d'intégration Higgsfield : séparation en calques, masques, transparence et édition HEX/police.",
     "iamai-omni-592842": "L'outil open-source KomaRig divise une illustration plate en 10 parties RGBA pour le rigging Live2D 2D.",
     "javilopen-440205": "Décompose un emballage produit en calques transparents pour sélectionner et pivoter les graphismes imprimés.",
     "sonic0828-856208": "Divise une illustration anime en parties indépendantes et génère un rig Live2D à 165 FPS dans Antigravity.",
@@ -46,7 +46,7 @@
     "misakagogogo-179347": "Décompose une planche de personnage en un rig de 47 parties pour un studio Live2D WebGL2 sans SDK avec suivi ARKit.",
     "momotomo1-584113": "Génère 14 parties sur fond magenta #FF00FF via API, détourées en un PSD Live2D de 18 calques animé en Python.",
     "lloydhightower-540252": "Convertit une photo de football plate en calques transparents alignés au pixel près avec remplissage propre de l'arrière-plan.",
-    "googlecloudtech-866778": "Guide API Google Cloud couvrant la décomposition SVG en 3 calques, les PNG transparents et l'édition par masques.",
+    "googlecloudtech-866778": "Guide API Google Cloud couvrant la séparation SVG en 3 calques, les PNG transparents et l'édition par masques.",
     "nateherk-121108": "Divise une photo produit en calques, empilés par Claude dans un design web à parallaxe au défilement multi-plans.",
     "nikhilbhima-375457": "Divise une scène de rue de Tokyo en calques d'objets isolés avec arrière-plans transparents.",
     "kristofcreative-081189": "Génère une image et exécute « convert to layers » dans l'éditeur pour une séparation multi-calques.",
@@ -68,7 +68,7 @@
     "davidpham-vh-558372": "Construit une scène parallaxe multi-calques où chaque plan est exporté en image transparente via NB3.",
     "survivors492814-725915": "Démo NB3 + Neon montrant le découpage en un clic, l'inpainting d'arrière-plan, l'upscale 8K et le SVG en calques.",
     "densitylucky-828657": "Génère des planches de sprites RGBA 1024x256 à 4 images et des atlas JSON à partir de photos (~0,0336 $ par image 1K).",
-    "dextune-609663": "Dépôt de démarrage open-source (TS, Python, REST) pour la décomposition en calques, les SVG en calques, les masques et la 8K.",
+    "dextune-609663": "Dépôt de démarrage open-source (TS, Python, REST) pour la séparation en calques, les SVG en calques, les masques et la 8K.",
     "egao-dene-932356": "Test publicitaire en 4 tours : verrouille les couleurs #EA580C et l'alignement canevas Figma 1817x2272, mais réduit les GIF en 360p.",
     "alpha-cat-726773": "Crée une vidéo 3D en travelling avant par calques avec flou bokeh progressif au premier plan grâce aux calques de profondeur NB3."
   },
@@ -93,7 +93,7 @@
     },
     "https://aistudio.google.com/docs/image-generation": {
       "title": "Guide de génération d'images Gemini API",
-      "summary": "Documentation officielle Gemini API couvrant la sortie RGBA transparente, la décomposition en calques, svg_layering, les masques durs et l'upscaling."
+      "summary": "Documentation officielle Gemini API couvrant la sortie RGBA transparente, la séparation en calques, svg_layering, les masques durs et l'upscaling."
     },
     "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
       "title": "Guide du développeur Nano Banana 3 (Google Cloud)",

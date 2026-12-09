@@ -1,4 +1,4 @@
-[English](./layering-recipes.md) · [简体中文](./layering-recipes.zh-CN.md) · [日本語](./layering-recipes.ja.md) · [한국어](./layering-recipes.ko.md) · **Español** · [Français](./layering-recipes.fr.md) · [Deutsch](./layering-recipes.de.md)
+[English](./layering-recipes.md) · [简体中文](./layering-recipes.zh-CN.md) · [日本語](./layering-recipes.ja.md) · [한국어](./layering-recipes.ko.md) · [Português (BR)](./layering-recipes.pt-BR.md) · **Español** · [Français](./layering-recipes.fr.md) · [Deutsch](./layering-recipes.de.md)
 
 # Recetas de prompts para capas en Nano Banana 3
 

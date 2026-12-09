@@ -1,28 +1,28 @@
 {
   "ui": {
-    "tagline": "**Google Nano Banana 3** のネイティブレイヤー分解（RGBA パーツ分離、Live2D リギング、編集可能な SVG/PPT、深度・法線マップ、2.5D/3D シーン）の厳選ショーケース、オープンソースツール、コピペで使えるプロンプトレシピ集。",
+    "tagline": "**Google Nano Banana 3** の AI レイヤー分け（RGBA イラスト パーツ分け、Live2D リギング、編集可能な SVG/PPT、深度・法線マップ、2.5D/3D シーン）の厳選ショーケース、オープンソースツール、コピペで使えるプロンプトレシピ集。",
     "quick_jump_label": "クイックジャンプ：",
     "nav_tools": "ツール・デモ",
     "nav_recipes": "プロンプトレシピ",
     "nav_docs": "公式ドキュメント",
     "promo_top": "レイヤー分けしたアニメイラストをそのまま動く VTuber / PNGTuber アバターにしたいですか？ [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)（または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)）をお試しください。",
     "promo_character": "抽出したキャラクターパーツを動くアバターに：[MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) を試す。",
-    "sec_tools": "オープンソースのレイヤー分解ツール & ライブデモ",
+    "sec_tools": "オープンソースのレイヤー分けツール & ライブデモ",
     "th_project": "プロジェクト",
     "th_category": "カテゴリ",
     "th_stars": "Stars",
     "th_demo": "ライブデモ",
     "th_desc": "概要",
     "demo_link_text": "デモ",
-    "sec_recipes": "コピペで使えるレイヤー分解プロンプトレシピ",
+    "sec_recipes": "コピペで使えるレイヤー分けプロンプトレシピ",
     "recipes_intro": "以下のテンプレートを展開して、そのまま使えるプロンプトをコピーできます：",
     "recipes_more": "詳細な API パラメータと注意点：",
     "categories": {
-      "character": "キャラクター・Live2D・VTuber リギング",
+      "character": "キャラクター・イラスト パーツ分け・Live2D・VTuber",
       "design": "ポスター・EC・デザイン用レイヤー",
       "diagram": "図解・科学イラスト・編集可能な SVG/PPT",
       "scene3d": "2.5D・3D シーン・ゲーム背景",
-      "workflow": "レイヤー分解テクニック・デモ・ワークフロー"
+      "workflow": "レイヤー分けテクニック・デモ・ワークフロー"
     },
     "card_post": "投稿",
     "card_details": "詳細",

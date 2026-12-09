@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging (@iamai_omni)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging. (@iamai_omni)](../assets/cases/iamai-omni-592842.jpg)
 

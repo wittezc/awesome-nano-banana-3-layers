@@ -1,20 +1,20 @@
 {
   "ui": {
-    "tagline": "Eine kuratierte Sammlung hochkarätiger Showcases zu nativem Layering mit **Google Nano Banana 3** (RGBA-Zerlegung, Live2D-Rigging, editierbares SVG/PPT, Tiefen-/Normal-Maps sowie 2.5D/3D-Szenen), Open-Source-Tools und direkt kopierbaren Prompt-Rezepten.",
+    "tagline": "Eine kuratierte Sammlung hochkarätiger Showcases, um ein Bild mit KI in Ebenen zu zerlegen – mit **Google Nano Banana 3** (RGBA-Ebenenaufteilung, Live2D-Rigging, editierbares SVG/PPT, Tiefen-/Normal-Maps sowie 2.5D/3D-Szenen), Open-Source-Tools und direkt kopierbaren Prompt-Rezepten.",
     "quick_jump_label": "Schnellnavigation:",
     "nav_tools": "Tools & Demos",
     "nav_recipes": "Prompt-Rezepte",
     "nav_docs": "Offizielle Doku",
     "promo_top": "Du möchtest gelayerte Anime-Artworks direkt in einen funktionsfähigen VTuber- oder PNGTuber-Avatar verwandeln? Probiere [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (oder [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
     "promo_character": "Verwandle extrahierte Charakter-Teile in einen Live-Avatar: Probiere [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) oder [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
-    "sec_tools": "Open-Source-Layering-Tools & Live-Demos",
+    "sec_tools": "Open-Source-Tools für Ebenenaufteilung & Live-Demos",
     "th_project": "Projekt",
     "th_category": "Kategorie",
     "th_stars": "Stars",
     "th_demo": "Live-Demo",
     "th_desc": "Funktion",
     "demo_link_text": "Demo",
-    "sec_recipes": "Kopierfertige Layering-Prompt-Rezepte",
+    "sec_recipes": "Kopierfertige Prompt-Rezepte für Ebenen",
     "recipes_intro": "Klappe eine der folgenden Vorlagen auf, um den einsatzbereiten Prompt zu kopieren:",
     "recipes_more": "Vollständige API-Parameter und Fallstricke:",
     "categories": {
@@ -22,7 +22,7 @@
       "design": "Poster, E-Commerce & Design-Ebenen",
       "diagram": "Diagramme, wissenschaftliche Abbildungen & editierbares SVG/PPT",
       "scene3d": "2.5D-, 3D-Szenen & Spielumgebungen",
-      "workflow": "Layering-Techniken, Demos & Workflows"
+      "workflow": "Ebenen-Techniken, Demos & Workflows"
     },
     "card_post": "Beitrag",
     "card_details": "Details",
@@ -37,8 +37,8 @@
     "googleai-088108": "Zerlegt flache Bilder in Hintergrund-, Objekt- und Textebenen mit Inpainting, SVG sowie HEX-/Font-Kontrolle.",
     "rickye55-047455": "Zerlegt einen Charakter in 2 API-Calls (~1 $, 3 Min.) in 17 RGBA-Ebenen für 2.5D-Auto-Rigging.",
     "koraykv-934543": "Trennt eine Parkszene in 5 Tiefenebenen für Bogen-Isolierung, Relighting und Tiefen-Neuanordnung.",
-    "googledevs-170655": "Zeigt Ebenenzerlegung, Hard Masks, Live-SVG und einen Sketch-to-Blender-3D-Lampen-Workflow.",
-    "higgsfield-858828": "Higgsfield-Integrationsdemo: Ebenenzerlegung, Masken, Transparenz und HEX-/Font-Bearbeitung.",
+    "googledevs-170655": "Zeigt Bild in Ebenen zerlegen, Hard Masks, Live-SVG und einen Sketch-to-Blender-3D-Lampen-Workflow.",
+    "higgsfield-858828": "Higgsfield-Integrationsdemo: Ebenenaufteilung, Masken, Transparenz und HEX-/Font-Bearbeitung.",
     "iamai-omni-592842": "Das Open-Source-Tool KomaRig zerlegt eine flache Illustration in 10 RGBA-Teile für 2D-Live2D-Rigging.",
     "javilopen-440205": "Zerlegt eine Produktverpackung in transparente Ebenen, um aufgedruckte Grafiken auszuwählen und zu drehen.",
     "sonic0828-856208": "Zerlegt eine Anime-Illustration in unabhängige Teile und baut daraus ein 165-FPS-Live2D-Rig in Antigravity.",
@@ -68,7 +68,7 @@
     "davidpham-vh-558372": "Baut eine mehrschichtige Parallax-Szene auf, bei der jede Ebene über NB3 als transparentes Bild exportiert wird.",
     "survivors492814-725915": "NB3 + Neon Demo mit Ein-Klick-Ebenentrennung, Hintergrund-Inpainting, 8K-Upscale und gelayertem SVG.",
     "densitylucky-828657": "Generiert 4-Frame-1024x256-RGBA-Sprite-Sheets plus JSON-Atlanten aus Fotos (~0,0336 $ pro 1K-Bild).",
-    "dextune-609663": "Open-Source-Starter-Repo (TS, Python, REST) für Ebenenzerlegung, gelayerte SVGs, Masken und 8K.",
+    "dextune-609663": "Open-Source-Starter-Repo (TS, Python, REST) für Ebenenaufteilung, gelayerte SVGs, Masken und 8K.",
     "egao-dene-932356": "4-Turn-Werbetest: fixiert #EA580C-Farben und 1817x2272-Figma-Canvas-Ausrichtung, stuft GIFs aber auf 360p herunter.",
     "alpha-cat-726773": "Erstellt ein gelayertes 3D-Push-in-Video mit graduellem Vordergrund-Bokeh-Defokus mithilfe von NB3-Tiefenebenen."
   },
@@ -93,7 +93,7 @@
     },
     "https://aistudio.google.com/docs/image-generation": {
       "title": "Gemini API Leitfaden zur Bildgenerierung",
-      "summary": "Offizielle Gemini-API-Dokumentation zu transparenter RGBA-Ausgabe, Ebenenzerlegung, svg_layering, Hard Masks und Upscaling."
+      "summary": "Offizielle Gemini-API-Dokumentation zu transparenter RGBA-Ausgabe, Ebenenaufteilung, svg_layering, Hard Masks und Upscaling."
     },
     "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
       "title": "Entwicklerleitfaden zu Nano Banana 3 (Google Cloud)",

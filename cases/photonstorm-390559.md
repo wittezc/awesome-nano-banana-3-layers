@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: 475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps (@photonstorm)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: 475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps. (@photonstorm)](../assets/cases/photonstorm-390559.jpg)
 

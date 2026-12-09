@@ -1,6 +1,6 @@
 # Nano Banana 3 Layering: Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow (@googledevs)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Português (BR)](../README.pt-BR.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
 ![Nano Banana 3 layering showcase: Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow. (@googledevs)](../assets/cases/googledevs-170655.jpg)
 
