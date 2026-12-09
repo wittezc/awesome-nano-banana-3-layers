@@ -1,0 +1,123 @@
+{
+  "ui": {
+    "tagline": "Une sélection de vitrines haute précision sur le découpage en calques natif de **Google Nano Banana 3** (décomposition RGBA, rigging Live2D, SVG/PPT éditables, cartes de profondeur/normales et scènes 2.5D/3D), d'outils open-source et de recettes de prompts prêtes à copier.",
+    "quick_jump_label": "Accès rapide :",
+    "nav_tools": "Outils & Démos",
+    "nav_recipes": "Recettes de prompts",
+    "nav_docs": "Docs officielles",
+    "promo_top": "Vous souhaitez transformer une illustration anime en calques directement en un avatar VTuber ou PNGTuber fonctionnel ? Essayez [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (ou [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
+    "promo_character": "Transformez les parties de personnage extraites en un avatar animé : essayez [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) ou [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
+    "sec_tools": "Outils open-source de découpage en calques & Démos en direct",
+    "th_project": "Projet",
+    "th_category": "Catégorie",
+    "th_stars": "Étoiles",
+    "th_demo": "Démo en direct",
+    "th_desc": "Description",
+    "demo_link_text": "Démo",
+    "sec_recipes": "Recettes de prompts prêtes à copier",
+    "recipes_intro": "Dépliez n'importe quel modèle ci-dessous pour copier le prompt prêt à l'emploi :",
+    "recipes_more": "Paramètres API complets et pièges à éviter :",
+    "categories": {
+      "character": "Personnages, Live2D & Rigging VTuber",
+      "design": "Affiches, E-commerce & Calques de design",
+      "diagram": "Diagrammes, Figures scientifiques & SVG/PPT éditables",
+      "scene3d": "2.5D, Scènes 3D & Environnements de jeu",
+      "workflow": "Techniques de calques, Démos & Workflows"
+    },
+    "card_post": "Publication",
+    "card_details": "Détails",
+    "sec_refs": "Références officielles Google",
+    "sec_credits": "Crédits & Retrait",
+    "credits_body": "Toutes les œuvres présentées appartiennent à leurs créateurs respectifs (`@author`) et aux mainteneurs open-source, avec attribution directe et liens sources sur chaque entrée. Si vous êtes créateur et souhaitez mettre à jour ou retirer votre œuvre, veuillez ouvrir une issue.",
+    "sec_license": "Licence",
+    "license_body": "Publié sous la [Licence MIT](./LICENSE)."
+  },
+  "summaries": {
+    "googledeepmind-845824": "Démo de lancement GoogleDeepMind : isoler des objets, diviser des scènes en calques et exporter des arrière-plans alpha.",
+    "googleai-088108": "Divise des images plates en calques d'arrière-plan, d'objet et de texte avec inpainting, SVG et contrôle HEX/police.",
+    "rickye55-047455": "Divise un personnage en 17 calques RGBA en 2 appels API (~1 $, 3 min) pour du rigging automatique 2.5D.",
+    "koraykv-934543": "Sépare une scène de parc en 5 calques de profondeur pour l'isolation d'arches, le rééclairage et le réordonnancement Z.",
+    "googledevs-170655": "Couvre la décomposition en calques, les masques durs, le SVG dynamique et un workflow d'esquisse vers lampe 3D Blender.",
+    "higgsfield-858828": "Démo d'intégration Higgsfield : décomposition en calques, masques, transparence et édition HEX/police.",
+    "iamai-omni-592842": "L'outil open-source KomaRig divise une illustration plate en 10 parties RGBA pour le rigging Live2D 2D.",
+    "javilopen-440205": "Décompose un emballage produit en calques transparents pour sélectionner et pivoter les graphismes imprimés.",
+    "sonic0828-856208": "Divise une illustration anime en parties indépendantes et génère un rig Live2D à 165 FPS dans Antigravity.",
+    "photonstorm-390559": "475 tests de game-art couvrant l'isolation en 20 calques avec inpainting, PNG alpha, SVG en calques et cartes UV.",
+    "misakagogogo-179347": "Décompose une planche de personnage en un rig de 47 parties pour un studio Live2D WebGL2 sans SDK avec suivi ARKit.",
+    "momotomo1-584113": "Génère 14 parties sur fond magenta #FF00FF via API, détourées en un PSD Live2D de 18 calques animé en Python.",
+    "lloydhightower-540252": "Convertit une photo de football plate en calques transparents alignés au pixel près avec remplissage propre de l'arrière-plan.",
+    "googlecloudtech-866778": "Guide API Google Cloud couvrant la décomposition SVG en 3 calques, les PNG transparents et l'édition par masques.",
+    "nateherk-121108": "Divise une photo produit en calques, empilés par Claude dans un design web à parallaxe au défilement multi-plans.",
+    "nikhilbhima-375457": "Divise une scène de rue de Tokyo en calques d'objets isolés avec arrière-plans transparents.",
+    "kristofcreative-081189": "Génère une image et exécute « convert to layers » dans l'éditeur pour une séparation multi-calques.",
+    "chanduthota-686676": "Intègre le découpage en calques NB3 et l'édition d'élément unique dans Google Pics, Docs, Slides et Drive.",
+    "themattberman-187577": "Divise une affiche publicitaire en une arborescence de calques Figma déplaçables avec personnages, accessoires et décor reconstruit.",
+    "sunset-evm-609756": "Génère des calques alignés au pixel, cartes de profondeur et de normales pour un rééclairage ray-marché dans le navigateur à 60 FPS.",
+    "crlaze-979384": "Vitrine de 12 fonctionnalités couvrant 3 à 6 calques PNG alignés, cartes de profondeur, masques durs, détourages et SVG en calques.",
+    "direkturcrypto-638301": "Test en offre gratuite : recolore un vélo, conserve les polices de l'affiche et exporte des calques PNG transparents (rayons inclus).",
+    "jackwoth98-064309": "Démo de lancement mettant en avant la transparence native, le découpage en calques, les détourages, les masques durs et les SVG en calques.",
+    "tetumemo-809204": "Transforme une illustration de fille-chat anime en avatar style Live2D en utilisant uniquement Gemini Task (sans API).",
+    "kumi0708-505825": "Visionneuse Live2D WebGL open-source utilisant le découpage NB3, le placement FFT et la physique à ressorts (sans SDK).",
+    "jangxiin-521376": "Utilise des annotations manuscrites griffonnées sur le ciel d'une grande roue pour déclencher des retouches ciblées par calque.",
+    "geekcatx-843025": "Divise une illustration en 16 parties pour une visionneuse Live2D WebGL à 120 FPS avec masques stencil pour les yeux.",
+    "direkturcrypto-187637": "Présentation de 2 minutes sur l'offre gratuite Google : recolorer des objets, remplacer du texte et exporter des calques transparents.",
+    "evanpunk2077-846843": "Pipeline Live2D sans intervention manuelle qui découpe et inpaint automatiquement une mascotte baleine en un rig web interactif.",
+    "yangleiocx3-987061": "Compare 4 modèles sur le découpage en 7 calques de La Grande Vague ; seul NB3 produit 7 vrais PNG alpha 2K.",
+    "jaciezyt-415445": "Génère un unique SVG multi-calques avec 6 calques RGBA 1024px ordonnés en Z pour un rigging de rotation de tête 2.5D.",
+    "qlovedudu-988608": "App WebGL open-source sans dépendance à double mode : physique Live2D et vue en coupes rayons X 3D à 9 calques.",
+    "davidpham-vh-558372": "Construit une scène parallaxe multi-calques où chaque plan est exporté en image transparente via NB3.",
+    "survivors492814-725915": "Démo NB3 + Neon montrant le découpage en un clic, l'inpainting d'arrière-plan, l'upscale 8K et le SVG en calques.",
+    "densitylucky-828657": "Génère des planches de sprites RGBA 1024x256 à 4 images et des atlas JSON à partir de photos (~0,0336 $ par image 1K).",
+    "dextune-609663": "Dépôt de démarrage open-source (TS, Python, REST) pour la décomposition en calques, les SVG en calques, les masques et la 8K.",
+    "egao-dene-932356": "Test publicitaire en 4 tours : verrouille les couleurs #EA580C et l'alignement canevas Figma 1817x2272, mais réduit les GIF en 360p.",
+    "alpha-cat-726773": "Crée une vidéo 3D en travelling avant par calques avec flou bokeh progressif au premier plan grâce aux calques de profondeur NB3."
+  },
+  "tools": {
+    "scumble-app/scumble": "Éditeur d'inpainting IA de bureau open-source transformant chaque retouche en calque harmonisé avec export PSD.",
+    "xikhar/playbanana3": "Reconstructeur de scènes 3D dans le navigateur utilisant les cartes de profondeur, normales, segmentation et arrière-plan de Nano Banana 3.",
+    "VITASID57/nanobanana3-live2d-playground": "Terrain de jeu WebGL sans dépendance pour Live2D et anatomie cristal 3D en 9 calques propulsé par les calques RGBA NB3.",
+    "BAIKEMARK/happy-figure-edit": "Découple des diagrammes scientifiques IA en calques vers des présentations SVG/PPTX éditables avec QA pixel-diff resvg.",
+    "MaximeRivest/spritecraftai": "Application AI Studio pour générer en une fois des GIF de sprites de jeu animés avec Nano Banana 3.",
+    "CodingCatDev/nano-banana-3-layers-starter": "Projet de démarrage exécutable en TypeScript, Python et REST couvrant les calques RGBA NB3, SVG, masques et 8K.",
+    "harslan/alight": "Application FastAPI et Three.js transformant des images 2D plates en scènes 2.5D rééclairables via les cartes NB3.",
+    "machina-exm/banana-studio": "Établi NB3 local sans build avec canevas spatial, workflows par nœuds, studio de calques et jeu de sprites.",
+    "fanhhh1103/nano-banana-3-live2d-rig": "Extracteur de personnages RGBA en 25 parties et visionneuse de rig à maillage déformable Live2D WebGL2 sans dépendance.",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "Pipeline convertissant un concept 2D unique en scènes HD-2D à 5 plans pour Godot 4 et WebGL2.",
+    "KaishuShito/tactile-tech-slides": "Skill d'agent créant des diapositives de présentation tech HTML 16:9 tactiles avec des détourages PNG transparents NB3.",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "Skill Antigravity générant des cartes électroniques interactives sans backend à partir d'illustrations transparentes NB3."
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Fiche modèle Gemini Nano Banana 3",
+      "summary": "Fiche modèle officielle AI Studio documentant les capacités, limites et tarifs de gemini-nano-banana-3."
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Guide de génération d'images Gemini API",
+      "summary": "Documentation officielle Gemini API couvrant la sortie RGBA transparente, la décomposition en calques, svg_layering, les masques durs et l'upscaling."
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Guide du développeur Nano Banana 3 (Google Cloud)",
+      "summary": "Guide développeur Google Cloud détaillant les paramètres de l'API Interactions, thinking_level pour les calques et les workflows multi-tours."
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Guide ultime de prompting pour Nano Banana",
+      "summary": "Bonnes pratiques officielles de prompting pour la typographie, le verrouillage des couleurs HEX, l'isolation d'objets et l'évitement des artefacts d'arrière-plan."
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Annonce de Nano Banana 3",
+      "summary": "Article officiel du blog Google annonçant Nano Banana 3 avec découpage en calques natif, perception visuelle dense et support 8K."
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity : Nano Banana 3",
+      "summary": "Annonce Antigravity présentant les workflows agentiques avec génération visuelle et découpage en calques Nano Banana 3."
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook : Démarrer avec Nano Banana",
+      "summary": "Notebook Jupyter officiel prêt pour Colab pour démarrer rapidement avec la génération et l'édition d'images Nano Banana."
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Docs génération d'images Gemini API (ai.google.dev)",
+      "summary": "Point d'entrée canonique ai.google.dev redirigeant vers la documentation de génération d'images d'AI Studio."
+    }
+  }
+}

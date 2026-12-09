@@ -1,4 +1,4 @@
-[English](./README.md) · **简体中文**
+[English](./README.md) · **简体中文** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
 
 # Awesome Nano Banana 3 Layers
 

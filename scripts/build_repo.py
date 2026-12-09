@@ -44,6 +44,51 @@ CATEGORIES: list[dict[str, str]] = [
 
 CATEGORY_MAP = {c["key"]: c for c in CATEGORIES}
 
+LANGUAGES: list[dict[str, str]] = [
+    {
+        "code": "en",
+        "label": "English",
+        "readme": "README.md",
+        "recipes": "data/layering-recipes.md",
+    },
+    {
+        "code": "zh-CN",
+        "label": "简体中文",
+        "readme": "README.zh-CN.md",
+        "recipes": "data/layering-recipes.zh-CN.md",
+    },
+    {
+        "code": "ja",
+        "label": "日本語",
+        "readme": "README.ja.md",
+        "recipes": "data/layering-recipes.ja.md",
+    },
+    {
+        "code": "ko",
+        "label": "한국어",
+        "readme": "README.ko.md",
+        "recipes": "data/layering-recipes.ko.md",
+    },
+    {
+        "code": "es",
+        "label": "Español",
+        "readme": "README.es.md",
+        "recipes": "data/layering-recipes.es.md",
+    },
+    {
+        "code": "fr",
+        "label": "Français",
+        "readme": "README.fr.md",
+        "recipes": "data/layering-recipes.fr.md",
+    },
+    {
+        "code": "de",
+        "label": "Deutsch",
+        "readme": "README.de.md",
+        "recipes": "data/layering-recipes.de.md",
+    },
+]
+
 MAKEVTUBER_MODEL_URL = (
     "https://makevtuber.com/ai-vtuber-model"
     "?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers"
@@ -366,8 +411,27 @@ def parse_recipes(recipes_md_path: Path) -> list[dict[str, str]]:
     return recipes
 
 
-def render_gallery_table(cases: list[dict[str, Any]], lang: str = "en") -> str:
-    is_zh = lang == "zh"
+def render_lang_bar(current_code: str) -> str:
+    parts: list[str] = []
+    for entry in LANGUAGES:
+        if entry["code"] == current_code:
+            parts.append(f"**{entry['label']}**")
+        else:
+            parts.append(f"[{entry['label']}](./{entry['readme']})")
+    return " · ".join(parts)
+
+
+def render_gallery_table(
+    cases: list[dict[str, Any]],
+    lang: str = "en",
+    i18n: dict[str, Any] | None = None,
+) -> str:
+    is_zh = lang in ("zh", "zh-CN")
+    ui = (i18n or {}).get("ui") or {}
+    i18n_summaries = (i18n or {}).get("summaries") or {}
+    post_label = html.escape(str(ui.get("card_post") or "Post"), quote=True)
+    details_label = html.escape(str(ui.get("card_details") or "Details"), quote=True)
+
     lines: list[str] = ["<table>"]
     for idx in range(0, len(cases), 3):
         row = cases[idx : idx + 3]
@@ -376,7 +440,13 @@ def render_gallery_table(cases: list[dict[str, Any]], lang: str = "en") -> str:
             slug = case["slug"]
             author = html.escape(case["author"], quote=True)
             source_url = html.escape(case["source_url"], quote=True)
-            if is_zh:
+            if i18n is not None:
+                raw_desc = (
+                    i18n_summaries.get(slug)
+                    or case.get("summary_en")
+                    or case["relevance_reason"]
+                )
+            elif is_zh:
                 raw_desc = (
                     case.get("summary_zh")
                     or case.get("summary_en")
@@ -400,8 +470,8 @@ def render_gallery_table(cases: list[dict[str, Any]], lang: str = "en") -> str:
                 )
             cell_parts.append(
                 f'      <strong>@{author}</strong> · {media_icon}{likes_part} '
-                f'· <a href="{source_url}">Post</a> '
-                f'· <a href="./cases/{slug}.md">Details</a><br />'
+                f'· <a href="{source_url}">{post_label}</a> '
+                f'· <a href="./cases/{slug}.md">{details_label}</a><br />'
             )
             if summary:
                 cell_parts.append(f"      {summary}<br />")
@@ -423,6 +493,8 @@ def render_readme(
     recipes: list[dict[str, str]],
     build_date: str,
     has_mosaic: bool,
+    i18n: dict[str, Any] | None = None,
+    recipes_rel: str | None = None,
 ) -> str:
     tools = sorted(
         ecosystem.get("tools", []),
@@ -435,19 +507,15 @@ def render_readme(
         grouped[case["category"]].append(case)
     active_categories = [c for c in CATEGORIES if grouped[c["key"]]]
 
-    is_zh = lang == "zh"
+    lang_code = "zh-CN" if lang in ("zh", "zh-CN") else lang
+    is_zh = lang_code == "zh-CN"
     lines: list[str] = []
 
-    if is_zh:
-        lines.append("[English](./README.md) · **简体中文**")
-        lines.append("")
-        lines.append("# Awesome Nano Banana 3 Layers")
-    else:
-        lines.append("**English** · [简体中文](./README.zh-CN.md)")
-        lines.append("")
-        lines.append("# Awesome Nano Banana 3 Layers")
-
+    lines.append(render_lang_bar(lang_code))
     lines.append("")
+    lines.append("# Awesome Nano Banana 3 Layers")
+    lines.append("")
+
     if has_mosaic:
         lines.append('<p align="center">')
         lines.append(
@@ -456,6 +524,130 @@ def render_readme(
         )
         lines.append("</p>")
         lines.append("")
+
+    if i18n is not None:
+        ui = i18n["ui"]
+        tools_i18n = i18n.get("tools") or {}
+        refs_i18n = i18n.get("official_refs") or {}
+        cat_titles = ui["categories"]
+
+        sec_tools = ui["sec_tools"]
+        sec_recipes = ui["sec_recipes"]
+        sec_refs = ui["sec_refs"]
+
+        lines.append(ui["tagline"])
+        lines.append("")
+
+        # Badges
+        lines.append(
+            f"![Unique Cases](https://img.shields.io/badge/Unique%20Cases-{len(cases)}-blue) "
+            f"![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-{len(tools)}-green) "
+            f"![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-{len(recipes)}-purple) "
+            f"![Official Guides](https://img.shields.io/badge/Official%20Guides-{len(official_refs)}-orange) "
+            f"![Updated](https://img.shields.io/badge/Updated-{build_date.replace('-', '--')}-lightgrey)"
+        )
+        lines.append("")
+
+        # Quick Jump navigation bar
+        jump_links: list[str] = [
+            f"[{ui['nav_tools']}](#{slugify_heading(sec_tools)})",
+            f"[{ui['nav_recipes']}](#{slugify_heading(sec_recipes)})",
+        ]
+        for cat in active_categories:
+            title = cat_titles[cat["key"]]
+            anchor = slugify_heading(title)
+            count = len(grouped[cat["key"]])
+            jump_links.append(f"[{title} ({count})](#{anchor})")
+        jump_links.append(f"[{ui['nav_docs']}](#{slugify_heading(sec_refs)})")
+        lines.append(f"**{ui['quick_jump_label']}** {' · '.join(jump_links)}")
+        lines.append("")
+
+        # MakeVTuber banner
+        lines.append(f"> {ui['promo_top']}")
+        lines.append("")
+
+        # Open-source tools table
+        lines.append(f"## {sec_tools}")
+        lines.append("")
+        lines.append(
+            f"| {ui['th_project']} | {ui['th_category']} | {ui['th_stars']} | "
+            f"{ui['th_demo']} | {ui['th_desc']} |"
+        )
+        lines.append("| --- | --- | ---: | --- | --- |")
+
+        demo_text = ui.get("demo_link_text") or "Demo"
+        for tool in tools:
+            full_name = tool.get("full_name", "")
+            url = tool.get("url", "")
+            cat_name = tool.get("category", "")
+            stars = int(tool.get("stars") or 0)
+            demo_url = tool.get("live_demo_url")
+            demo_cell = f"[{demo_text}]({demo_url})" if demo_url else "—"
+            desc = tools_i18n.get(full_name) or tool.get("one_liner_en") or ""
+            lines.append(
+                f"| [{full_name}]({url}) | `{cat_name}` | {stars} | {demo_cell} | {desc} |"
+            )
+        lines.append("")
+
+        # Copy-ready recipes
+        recipes_path_rel = recipes_rel or f"data/layering-recipes.{lang_code}.md"
+        recipes_file = f"./{recipes_path_rel}"
+        lines.append(f"## {sec_recipes}")
+        lines.append("")
+        lines.append(ui["recipes_intro"])
+        lines.append("")
+
+        for recipe in recipes:
+            r_title = html.escape(recipe["title"], quote=True)
+            r_prompt = recipe["prompt"]
+            fence = "````" if "```" in r_prompt else "```"
+            lines.append("<details>")
+            lines.append(f"<summary><strong>{r_title}</strong></summary>")
+            lines.append("")
+            lines.append(f"{fence}text")
+            lines.append(r_prompt)
+            lines.append(fence)
+            lines.append("")
+            lines.append("</details>")
+            lines.append("")
+
+        lines.append(f"{ui['recipes_more']} [{recipes_path_rel}]({recipes_file})")
+        lines.append("")
+
+        # Category galleries
+        for cat in active_categories:
+            title = cat_titles[cat["key"]]
+            cat_cases = grouped[cat["key"]]
+            lines.append(f"## {title}")
+            lines.append("")
+            if cat["key"] == "character":
+                lines.append(f"> {ui['promo_character']}")
+                lines.append("")
+            lines.append(render_gallery_table(cat_cases, lang=lang_code, i18n=i18n))
+            lines.append("")
+
+        # Official refs
+        lines.append(f"## {sec_refs}")
+        lines.append("")
+        for ref in official_refs:
+            ref_url = ref.get("url", "")
+            ref_entry = refs_i18n.get(ref_url) or {}
+            ref_title = ref_entry.get("title") or ref.get("title", "")
+            ref_summary = ref_entry.get("summary") or ref.get("summary_en", "")
+            lines.append(f"- [{ref_title}]({ref_url}) — {ref_summary}")
+        lines.append("")
+
+        # Credits & License
+        lines.append(f"## {ui['sec_credits']}")
+        lines.append("")
+        lines.append(ui["credits_body"])
+        lines.append("")
+        lines.append(f"## {ui['sec_license']}")
+        lines.append("")
+        lines.append(ui["license_body"])
+        lines.append("")
+
+        return "\n".join(lines)
 
     if is_zh:
         lines.append(
@@ -480,25 +672,28 @@ def render_readme(
     )
     lines.append("")
 
+    sec_tools_heading = "开源分层工具与在线演示" if is_zh else "Open-Source Layering Tools & Live Demos"
+    sec_recipes_heading = "可复制实战分层 Prompt 模板" if is_zh else "Copy-Ready Layering Prompt Recipes"
+    sec_refs_heading = "Google 官方参考文档" if is_zh else "Official Google References"
+
     # Quick Jump navigation bar
-    jump_links: list[str] = []
+    jump_links_en_zh: list[str] = []
     if is_zh:
-        jump_links.append("[开源工具与演示](#开源分层工具与在线演示)")
-        jump_links.append("[Prompt 模板](#可复制实战分层-prompt-模板)")
+        jump_links_en_zh.append(f"[开源工具与演示](#{slugify_heading(sec_tools_heading)})")
+        jump_links_en_zh.append(f"[Prompt 模板](#{slugify_heading(sec_recipes_heading)})")
     else:
-        jump_links.append("[Tools & Demos](#open-source-layering-tools--live-demos)")
-        jump_links.append("[Prompt Recipes](#copy-ready-layering-prompt-recipes)")
+        jump_links_en_zh.append(f"[Tools & Demos](#{slugify_heading(sec_tools_heading)})")
+        jump_links_en_zh.append(f"[Prompt Recipes](#{slugify_heading(sec_recipes_heading)})")
     for cat in active_categories:
         title = cat["zh"] if is_zh else cat["en"]
         anchor = slugify_heading(title)
         count = len(grouped[cat["key"]])
-        jump_links.append(f"[{title} ({count})](#{anchor})")
+        jump_links_en_zh.append(f"[{title} ({count})](#{anchor})")
     if is_zh:
-        jump_links.append("[Google 官方文档](#google-官方参考文档)")
-        lines.append(f"**Quick Jump:** {' · '.join(jump_links)}")
+        jump_links_en_zh.append(f"[Google 官方文档](#{slugify_heading(sec_refs_heading)})")
     else:
-        jump_links.append("[Official Docs](#official-google-references)")
-        lines.append(f"**Quick Jump:** {' · '.join(jump_links)}")
+        jump_links_en_zh.append(f"[Official Docs](#{slugify_heading(sec_refs_heading)})")
+    lines.append(f"**Quick Jump:** {' · '.join(jump_links_en_zh)}")
     lines.append("")
 
     # Concise MakeVTuber banner
@@ -516,12 +711,12 @@ def render_readme(
 
     # Open-source tools table (first actionable section)
     if is_zh:
-        lines.append("## 开源分层工具与在线演示")
+        lines.append(f"## {sec_tools_heading}")
         lines.append("")
         lines.append("| 项目 | 分类 | Stars | 在线演示 | 简介 |")
         lines.append("| --- | --- | ---: | --- | --- |")
     else:
-        lines.append("## Open-Source Layering Tools & Live Demos")
+        lines.append(f"## {sec_tools_heading}")
         lines.append("")
         lines.append("| Project | Category | Stars | Live Demo | What it does |")
         lines.append("| --- | --- | ---: | --- | --- |")
@@ -546,11 +741,11 @@ def render_readme(
     # Copy-ready recipes (expandable inline prompt blocks)
     recipes_file = "./data/layering-recipes.zh-CN.md" if is_zh else "./data/layering-recipes.md"
     if is_zh:
-        lines.append("## 可复制实战分层 Prompt 模板")
+        lines.append(f"## {sec_recipes_heading}")
         lines.append("")
         lines.append("点击展开任意模板即可直接复制 Prompt：")
     else:
-        lines.append("## Copy-Ready Layering Prompt Recipes")
+        lines.append(f"## {sec_recipes_heading}")
         lines.append("")
         lines.append("Expand any template below to copy the ready-to-use prompt:")
     lines.append("")
@@ -598,11 +793,11 @@ def render_readme(
                     f"[PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})."
                 )
             lines.append("")
-        lines.append(render_gallery_table(cat_cases, lang=lang))
+        lines.append(render_gallery_table(cat_cases, lang=lang_code))
         lines.append("")
 
     # Official refs
-    lines.append("## Google 官方参考文档" if is_zh else "## Official Google References")
+    lines.append(f"## {sec_refs_heading}")
     lines.append("")
     for ref in official_refs:
         lines.append(
@@ -824,6 +1019,10 @@ def render_llms_txt(
         "- [data/ecosystem.json](./data/ecosystem.json): Open-source layering tools and official Google references",
         "- [data/layering-recipes.md](./data/layering-recipes.md): 4 copy-ready Nano Banana 3 layering prompt templates",
         "",
+        "## Multilingual READMEs",
+        "",
+        *[f"- [{entry['readme']}](./{entry['readme']}): {entry['label']}" for entry in LANGUAGES],
+        "",
         "## Categories",
         "",
     ]
@@ -988,14 +1187,12 @@ def main() -> int:
 
     ecosystem_path = repo_dir / "data" / "ecosystem.json"
     recipes_en_path = repo_dir / "data" / "layering-recipes.md"
-    recipes_zh_path = repo_dir / "data" / "layering-recipes.zh-CN.md"
     summaries_path = repo_dir / "data" / "summaries.json"
     cases_json_path = repo_dir / "data" / "cases.json"
 
     site_data = load_json(site_json_path)
     ecosystem = load_json(ecosystem_path)
     recipes_en = parse_recipes(recipes_en_path)
-    recipes_zh = parse_recipes(recipes_zh_path) or recipes_en
     summaries_map: dict[str, dict[str, str]] = (
         load_json(summaries_path) if summaries_path.is_file() else {}
     )
@@ -1030,15 +1227,29 @@ def main() -> int:
     has_mosaic = len(local_posters) > 0
 
     expected_files: dict[str, str] = {
-        "README.md": render_readme(
-            "en", cases, ecosystem, recipes_en, args.date, has_mosaic
-        ),
-        "README.zh-CN.md": render_readme(
-            "zh", cases, ecosystem, recipes_zh, args.date, has_mosaic
-        ),
         "data/cases.json": render_cases_json(cases, args.date),
         "llms.txt": render_llms_txt(cases, ecosystem, args.date),
     }
+    for entry in LANGUAGES:
+        code = entry["code"]
+        recipes_path = repo_dir / entry["recipes"]
+        lang_recipes = parse_recipes(recipes_path) or recipes_en
+        i18n_path = repo_dir / "data" / "i18n" / f"{code}.json"
+        i18n_data = (
+            load_json(i18n_path)
+            if code not in ("en", "zh-CN") and i18n_path.is_file()
+            else None
+        )
+        expected_files[entry["readme"]] = render_readme(
+            code,
+            cases,
+            ecosystem,
+            lang_recipes,
+            args.date,
+            has_mosaic,
+            i18n=i18n_data,
+            recipes_rel=entry["recipes"],
+        )
     for case in cases:
         expected_files[f"cases/{case['slug']}.md"] = render_case_page(
             case, recipes_en=recipes_en

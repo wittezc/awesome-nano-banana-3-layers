@@ -1,0 +1,123 @@
+{
+  "ui": {
+    "tagline": "Eine kuratierte Sammlung hochkarätiger Showcases zu nativem Layering mit **Google Nano Banana 3** (RGBA-Zerlegung, Live2D-Rigging, editierbares SVG/PPT, Tiefen-/Normal-Maps sowie 2.5D/3D-Szenen), Open-Source-Tools und direkt kopierbaren Prompt-Rezepten.",
+    "quick_jump_label": "Schnellnavigation:",
+    "nav_tools": "Tools & Demos",
+    "nav_recipes": "Prompt-Rezepte",
+    "nav_docs": "Offizielle Doku",
+    "promo_top": "Du möchtest gelayerte Anime-Artworks direkt in einen funktionsfähigen VTuber- oder PNGTuber-Avatar verwandeln? Probiere [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (oder [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
+    "promo_character": "Verwandle extrahierte Charakter-Teile in einen Live-Avatar: Probiere [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) oder [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
+    "sec_tools": "Open-Source-Layering-Tools & Live-Demos",
+    "th_project": "Projekt",
+    "th_category": "Kategorie",
+    "th_stars": "Stars",
+    "th_demo": "Live-Demo",
+    "th_desc": "Funktion",
+    "demo_link_text": "Demo",
+    "sec_recipes": "Kopierfertige Layering-Prompt-Rezepte",
+    "recipes_intro": "Klappe eine der folgenden Vorlagen auf, um den einsatzbereiten Prompt zu kopieren:",
+    "recipes_more": "Vollständige API-Parameter und Fallstricke:",
+    "categories": {
+      "character": "Charaktere, Live2D & VTuber-Rigging",
+      "design": "Poster, E-Commerce & Design-Ebenen",
+      "diagram": "Diagramme, wissenschaftliche Abbildungen & editierbares SVG/PPT",
+      "scene3d": "2.5D-, 3D-Szenen & Spielumgebungen",
+      "workflow": "Layering-Techniken, Demos & Workflows"
+    },
+    "card_post": "Beitrag",
+    "card_details": "Details",
+    "sec_refs": "Offizielle Google-Referenzen",
+    "sec_credits": "Credits & Takedown",
+    "credits_body": "Alle gezeigten Werke gehören ihren jeweiligen Creatorn (`@author`) und Open-Source-Maintainern, jeweils mit direkter Namensnennung und Quelllink bei jedem Eintrag. Wenn du als Creator möchtest, dass dein Werk aktualisiert oder entfernt wird, öffne bitte ein Issue.",
+    "sec_license": "Lizenz",
+    "license_body": "Veröffentlicht unter der [MIT License](./LICENSE)."
+  },
+  "summaries": {
+    "googledeepmind-845824": "Launch-Demo von GoogleDeepMind: Objekte isolieren, Szenen in Ebenen zerlegen und Alpha-Hintergründe exportieren.",
+    "googleai-088108": "Zerlegt flache Bilder in Hintergrund-, Objekt- und Textebenen mit Inpainting, SVG sowie HEX-/Font-Kontrolle.",
+    "rickye55-047455": "Zerlegt einen Charakter in 2 API-Calls (~1 $, 3 Min.) in 17 RGBA-Ebenen für 2.5D-Auto-Rigging.",
+    "koraykv-934543": "Trennt eine Parkszene in 5 Tiefenebenen für Bogen-Isolierung, Relighting und Tiefen-Neuanordnung.",
+    "googledevs-170655": "Zeigt Ebenenzerlegung, Hard Masks, Live-SVG und einen Sketch-to-Blender-3D-Lampen-Workflow.",
+    "higgsfield-858828": "Higgsfield-Integrationsdemo: Ebenenzerlegung, Masken, Transparenz und HEX-/Font-Bearbeitung.",
+    "iamai-omni-592842": "Das Open-Source-Tool KomaRig zerlegt eine flache Illustration in 10 RGBA-Teile für 2D-Live2D-Rigging.",
+    "javilopen-440205": "Zerlegt eine Produktverpackung in transparente Ebenen, um aufgedruckte Grafiken auszuwählen und zu drehen.",
+    "sonic0828-856208": "Zerlegt eine Anime-Illustration in unabhängige Teile und baut daraus ein 165-FPS-Live2D-Rig in Antigravity.",
+    "photonstorm-390559": "475 Game-Art-Tests zu 20-Ebenen-Isolierung mit Inpainting, Alpha-PNGs, gelayertem SVG und UV-Maps.",
+    "misakagogogo-179347": "Zerlegt ein Character Sheet in ein 47-teiliges Rig für ein Zero-SDK-WebGL2-Live2D-Studio mit ARKit-Tracking.",
+    "momotomo1-584113": "Generiert per API 14 Teile auf #FF00FF-Magenta, gekeyt in eine 18-Ebenen-Live2D-PSD mit Python-Animation.",
+    "lloydhightower-540252": "Wandelt ein flaches Fußballfoto in pixelgenau ausgerichtete transparente Ebenen mit sauberem Hintergrund-Fill um.",
+    "googlecloudtech-866778": "Google-Cloud-API-Guide zu 3-Ebenen-SVG-Zerlegung, transparenten PNGs und maskenbasierten Bearbeitungen.",
+    "nateherk-121108": "Zerlegt ein Produktfoto in Ebenen, die Claude zu einem mehrschichtigen Scroll-Parallax-Webdesign stapelt.",
+    "nikhilbhima-375457": "Zerlegt eine Straßenszene in Tokio in isolierte Objektebenen mit transparentem Hintergrund.",
+    "kristofcreative-081189": "Generiert ein Bild und führt im Editor direkt „convert to layers“ für eine Mehrebenen-Trennung aus.",
+    "chanduthota-686676": "Integriert NB3-Ebenentrennung und Einzelelement-Bearbeitung in Google Pics, Docs, Slides und Drive.",
+    "themattberman-187577": "Zerlegt ein Werbeplakat in einen ziehbaren Figma-Ebenenbaum mit Figuren, Requisiten und rekonstruiertem Hintergrund.",
+    "sunset-evm-609756": "Generiert pixelgenau ausgerichtete Ebenen, Tiefen- und Normal-Maps für 60-FPS-Browser-Raymarching-Relighting.",
+    "crlaze-979384": "12-Feature-Showcase zu 3–6 ausgerichteten PNG-Ebenen, Tiefenkarten, Hard Masks, Cutouts und gelayertem SVG.",
+    "direkturcrypto-638301": "Free-Tier-Test: färbt ein Fahrrad um, behält Poster-Schriften bei und exportiert transparente PNG-Ebenen (inkl. Speichen).",
+    "jackwoth98-064309": "Launch-Demo mit Fokus auf native Transparenz, Ebenentrennung, Cutouts, Hard Masks und gelayerte SVGs.",
+    "tetumemo-809204": "Verwandelt eine Anime-Catgirl-Illustration allein über Gemini Task (ohne API) in einen Live2D-ähnlichen Avatar.",
+    "kumi0708-505825": "Open-Source-WebGL-Live2D-Viewer mit NB3-Ebenentrennung, FFT-Platzierung und Federphysik (ohne SDK).",
+    "jangxiin-521376": "Nutzt handschriftliche Kritzel-Annotationen auf dem Himmel eines Riesenrads für gezielte Ebenenbearbeitungen.",
+    "geekcatx-843025": "Zerlegt eine Illustration in 16 Teile für einen 120-FPS-WebGL-Live2D-Viewer mit Stencil-Augenmasken.",
+    "direkturcrypto-187637": "2-Minuten-Walkthrough im Google Free Tier: Objekte umfärben, Text tauschen und transparente Ebenen exportieren.",
+    "evanpunk2077-846843": "Live2D-Pipeline ohne manuelle Arbeit: zerlegt und inpaintet ein Wal-Maskottchen automatisch zu einem interaktiven Web-Rig.",
+    "yangleiocx3-987061": "Benchmark von 4 Modellen bei der 7-Ebenen-Zerlegung von „Die große Welle“; nur NB3 liefert 7 echte 2K-Alpha-PNGs.",
+    "jaciezyt-415445": "Generiert ein einzelnes Multi-Layer-SVG mit 6 Z-sortierten 1024px-RGBA-Ebenen für 2.5D-Kopfdreh-Rigging.",
+    "qlovedudu-988608": "Open-Source-WebGL-App ohne Abhängigkeiten im Dual-Modus: Live2D-Physik plus eine 9-Ebenen-3D-Röntgenschnittansicht.",
+    "davidpham-vh-558372": "Baut eine mehrschichtige Parallax-Szene auf, bei der jede Ebene über NB3 als transparentes Bild exportiert wird.",
+    "survivors492814-725915": "NB3 + Neon Demo mit Ein-Klick-Ebenentrennung, Hintergrund-Inpainting, 8K-Upscale und gelayertem SVG.",
+    "densitylucky-828657": "Generiert 4-Frame-1024x256-RGBA-Sprite-Sheets plus JSON-Atlanten aus Fotos (~0,0336 $ pro 1K-Bild).",
+    "dextune-609663": "Open-Source-Starter-Repo (TS, Python, REST) für Ebenenzerlegung, gelayerte SVGs, Masken und 8K.",
+    "egao-dene-932356": "4-Turn-Werbetest: fixiert #EA580C-Farben und 1817x2272-Figma-Canvas-Ausrichtung, stuft GIFs aber auf 360p herunter.",
+    "alpha-cat-726773": "Erstellt ein gelayertes 3D-Push-in-Video mit graduellem Vordergrund-Bokeh-Defokus mithilfe von NB3-Tiefenebenen."
+  },
+  "tools": {
+    "scumble-app/scumble": "Open-Source-Desktop-KI-Inpainting-Editor, der jede Bearbeitung in eine farblich abgestimmte Ebene mit PSD-Export verwandelt.",
+    "xikhar/playbanana3": "Browserbasierter 3D-Szenen-Rekonstruktor auf Basis von Nano-Banana-3-Tiefen-, Normal-, Segment- und Hintergrund-Maps.",
+    "VITASID57/nanobanana3-live2d-playground": "WebGL-Live2D- und 9-Ebenen-3D-Kristallanatomie-Playground ohne Abhängigkeiten, angetrieben von NB3-RGBA-Ebenen.",
+    "BAIKEMARK/happy-figure-edit": "Entkoppelt gelayerte wissenschaftliche KI-Diagramme in editierbare SVG-/PPTX-Decks mit resvg-Pixel-Diff-QA.",
+    "MaximeRivest/spritecraftai": "AI-Studio-App zur One-Shot-Generierung animierter Game-Sprite-GIFs mit Nano Banana 3.",
+    "CodingCatDev/nano-banana-3-layers-starter": "Lauffähiger TypeScript-, Python- und REST-Starter für NB3-RGBA-Ebenen, SVGs, Masken und 8K.",
+    "harslan/alight": "FastAPI- und Three.js-App, die flache 2D-Bilder über NB3-Maps in neu beleuchtbare 2.5D-Szenen verwandelt.",
+    "machina-exm/banana-studio": "Lokale NB3-Workbench ohne Build-Schritt mit Spatial Canvas, Node-Workflows, Layer Studio und Sprite-Game.",
+    "fanhhh1103/nano-banana-3-live2d-rig": "25-teiliger RGBA-Charakter-Extraktor und WebGL2-Live2D-Viewer mit verformbarem Mesh-Rig ohne Abhängigkeiten.",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "Pipeline zur Umwandlung einzelner 2D-Konzepte in 5-Ebenen-HD-2D-Szenen für Godot 4 und WebGL2.",
+    "KaishuShito/tactile-tech-slides": "Agent-Skill zur Erstellung taktiler 16:9-HTML-Tech-Präsentationsfolien mit transparenten NB3-PNG-Cutouts.",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "Antigravity-Skill zur Generierung interaktiver E-Cards ohne Backend aus transparenten NB3-Illustrationen."
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Gemini Nano Banana 3 Model Card",
+      "summary": "Offizielle AI-Studio-Model-Card mit Dokumentation zu Fähigkeiten, Limits und Preisen von gemini-nano-banana-3."
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Gemini API Leitfaden zur Bildgenerierung",
+      "summary": "Offizielle Gemini-API-Dokumentation zu transparenter RGBA-Ausgabe, Ebenenzerlegung, svg_layering, Hard Masks und Upscaling."
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Entwicklerleitfaden zu Nano Banana 3 (Google Cloud)",
+      "summary": "Google-Cloud-Entwicklerleitfaden mit Details zu Interactions-API-Parametern, thinking_level für Layering und Multi-Turn-Workflows."
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Ultimativer Prompting-Leitfaden für Nano Banana",
+      "summary": "Offizielle Prompting-Best-Practices für Typografie, HEX-Farbfixierung, Objektisolierung und das Vermeiden von Hintergrundartefakten."
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Ankündigung von Nano Banana 3",
+      "summary": "Offizieller Google-Blogbeitrag zur Ankündigung von Nano Banana 3 mit nativem Layering, dichter visueller Wahrnehmung und 8K-Support."
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Antigravity-Ankündigung zu agentischen Workflows mit visueller Generierung und Layering in Nano Banana 3."
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Erste Schritte mit Nano Banana",
+      "summary": "Offizieller Colab-fertiger Jupyter-Notebook-Quickstart für Bildgenerierung und -bearbeitung mit Nano Banana."
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Gemini API Bildgenerierungs-Doku (ai.google.dev)",
+      "summary": "Kanonischer ai.google.dev-Einstiegspunkt mit Weiterleitung zur Bildgenerierungs-Dokumentation im AI Studio."
+    }
+  }
+}

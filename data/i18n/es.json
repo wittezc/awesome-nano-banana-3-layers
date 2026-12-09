@@ -1,0 +1,123 @@
+{
+  "ui": {
+    "tagline": "Una colección curada de demostraciones de alto valor sobre capacidades nativas de capas en **Google Nano Banana 3** (descomposición RGBA, rigging Live2D, SVG/PPT editables, mapas de profundidad/normales y escenas 2.5D/3D), herramientas open-source y recetas de prompts listas para copiar.",
+    "quick_jump_label": "Acceso rápido:",
+    "nav_tools": "Herramientas y demos",
+    "nav_recipes": "Recetas de prompts",
+    "nav_docs": "Documentación oficial",
+    "promo_top": "¿Quieres convertir arte anime por capas directamente en un avatar VTuber o PNGTuber funcional? Prueba [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) (o [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)).",
+    "promo_character": "Convierte las partes extraídas del personaje en un avatar en vivo: prueba [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) o [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).",
+    "sec_tools": "Herramientas open-source de capas y demos en vivo",
+    "th_project": "Proyecto",
+    "th_category": "Categoría",
+    "th_stars": "Estrellas",
+    "th_demo": "Demo en vivo",
+    "th_desc": "Qué hace",
+    "demo_link_text": "Demo",
+    "sec_recipes": "Recetas de prompts para capas listas para copiar",
+    "recipes_intro": "Despliega cualquier plantilla a continuación para copiar el prompt listo para usar:",
+    "recipes_more": "Parámetros completos de la API y errores comunes:",
+    "categories": {
+      "character": "Personajes, Live2D y rigging VTuber",
+      "design": "Pósters, e-commerce y capas de diseño",
+      "diagram": "Diagramas, figuras científicas y SVG/PPT editables",
+      "scene3d": "Escenas 2.5D, 3D y entornos de videojuegos",
+      "workflow": "Técnicas de capas, demos y flujos de trabajo"
+    },
+    "card_post": "Publicación",
+    "card_details": "Detalles",
+    "sec_refs": "Referencias oficiales de Google",
+    "sec_credits": "Créditos y solicitudes de retirada",
+    "credits_body": "Todas las obras mostradas pertenecen a sus respectivos creadores (`@author`) y mantenedores open-source, con atribución directa y enlaces a la fuente en cada entrada. Si eres el creador y deseas actualizar o retirar tu obra, por favor abre un issue.",
+    "sec_license": "Licencia",
+    "license_body": "Publicado bajo la [Licencia MIT](./LICENSE)."
+  },
+  "summaries": {
+    "googledeepmind-845824": "Demo de lanzamiento de GoogleDeepMind: aísla objetos, divide escenas en capas y exporta fondos con canal alfa.",
+    "googleai-088108": "Divide imágenes planas en capas de fondo, objetos y texto con inpainting, SVG y control de HEX/tipografías.",
+    "rickye55-047455": "Divide un personaje en 17 capas RGBA en 2 llamadas a la API (~$1, 3 min) para auto-rigging 2.5D.",
+    "koraykv-934543": "Separa una escena de parque en 5 capas de profundidad para aislar arcos, reiluminar y reordenar la profundidad.",
+    "googledevs-170655": "Cubre descomposición en capas, máscaras duras, SVG en vivo y un flujo de trabajo de boceto a lámpara 3D en Blender.",
+    "higgsfield-858828": "Demo de integración con Higgsfield: descomposición en capas, máscaras, transparencia y edición de HEX/tipografías.",
+    "iamai-omni-592842": "La herramienta open-source KomaRig divide una ilustración plana en 10 partes RGBA para rigging 2D en Live2D.",
+    "javilopen-440205": "Descompone el empaque de un producto en capas transparentes para seleccionar y rotar gráficos impresos.",
+    "sonic0828-856208": "Divide una ilustración anime en partes independientes y construye un rig Live2D a 165 FPS en Antigravity.",
+    "photonstorm-390559": "475 pruebas de arte para videojuegos cubriendo aislamiento de 20 capas con inpainting, PNG con alfa, SVG por capas y mapas UV.",
+    "misakagogogo-179347": "Descompone una hoja de personaje en un rig de 47 partes para un estudio Live2D WebGL2 sin SDK y con seguimiento ARKit.",
+    "momotomo1-584113": "Genera 14 partes sobre magenta #FF00FF vía API, recortadas por croma en un PSD Live2D de 18 capas animado en Python.",
+    "lloydhightower-540252": "Convierte una foto plana de fútbol en capas transparentes alineadas al píxel con relleno limpio del fondo.",
+    "googlecloudtech-866778": "Guía de la API de Google Cloud sobre descomposición SVG en 3 capas, PNG transparentes y edición basada en máscaras.",
+    "nateherk-121108": "Divide la foto de un producto en capas, apiladas por Claude en un diseño web con parallax de desplazamiento multiplano.",
+    "nikhilbhima-375457": "Divide una escena callejera de Tokio en capas de objetos aislados con fondos transparentes.",
+    "kristofcreative-081189": "Genera una imagen y ejecuta \"convert to layers\" dentro del editor para lograr separación multicapa.",
+    "chanduthota-686676": "Integra la división en capas de NB3 y la edición de elementos individuales en Google Pics, Docs, Slides y Drive.",
+    "themattberman-187577": "Divide un póster publicitario en un árbol de capas arrastrables en Figma con personajes, utilería y fondo reconstruido.",
+    "sunset-evm-609756": "Genera capas alineadas al píxel, mapas de profundidad y normales para reiluminación por ray-marching a 60 FPS en el navegador.",
+    "crlaze-979384": "Demostración de 12 funciones: 3-6 capas PNG alineadas, mapas de profundidad, máscaras duras, recortes y SVG por capas.",
+    "direkturcrypto-638301": "Prueba en nivel gratuito: recolorea una bicicleta, conserva fuentes del póster y exporta capas PNG transparentes (incluidos los radios).",
+    "jackwoth98-064309": "Demo de lanzamiento destacando transparencia nativa, división de capas, recortes, máscaras duras y SVG por capas.",
+    "tetumemo-809204": "Convierte una ilustración anime de chica gato en un avatar estilo Live2D usando solo Gemini Task (sin API).",
+    "kumi0708-505825": "Visor WebGL Live2D open-source que usa división de capas NB3, posicionamiento FFT y físicas de resorte (sin SDK).",
+    "jangxiin-521376": "Usa anotaciones manuscritas sobre el cielo de una noria para disparar ediciones dirigidas por capas.",
+    "geekcatx-843025": "Divide una ilustración en 16 partes para un visor WebGL Live2D a 120 FPS con máscaras stencil para los ojos.",
+    "direkturcrypto-187637": "Recorrido de 2 minutos en el nivel gratuito de Google: recolorea objetos, cambia texto y exporta capas transparentes.",
+    "evanpunk2077-846843": "Pipeline Live2D sin intervención manual que divide y rellena automáticamente una mascota ballena en un rig web interactivo.",
+    "yangleiocx3-987061": "Compara 4 modelos dividiendo La gran ola en 7 capas; solo NB3 genera 7 PNG reales de 2K con canal alfa.",
+    "jaciezyt-415445": "Genera un único SVG multicapa con 6 capas RGBA de 1024px ordenadas en Z para rigging de giro de cabeza 2.5D.",
+    "qlovedudu-988608": "App WebGL open-source sin dependencias de doble modo: físicas Live2D más vista de cortes 3D tipo rayos X de 9 capas.",
+    "davidpham-vh-558372": "Construye una escena parallax multicapa donde cada plano se exporta como imagen transparente mediante NB3.",
+    "survivors492814-725915": "Demo de NB3 + Neon mostrando división de capas en un clic, inpainting de fondo, reescalado 8K y SVG por capas.",
+    "densitylucky-828657": "Genera hojas de sprites RGBA de 4 cuadros (1024x256) más atlas JSON a partir de fotos (~$0.0336 por imagen 1K).",
+    "dextune-609663": "Repositorio inicial open-source (TS, Python, REST) para descomposición en capas, SVG por capas, máscaras y 8K.",
+    "egao-dene-932356": "Prueba de anuncio en 4 turnos: bloquea colores #EA580C y alineación en lienzo Figma 1817x2272, pero baja los GIF a 360p.",
+    "alpha-cat-726773": "Crea un video 3D por capas con acercamiento y desenfoque bokeh gradual en primer plano usando capas de profundidad NB3."
+  },
+  "tools": {
+    "scumble-app/scumble": "Editor de escritorio open-source con inpainting por IA que convierte cada edición en una capa con color igualado y exportación a PSD.",
+    "xikhar/playbanana3": "Reconstructor de escenas 3D en el navegador que usa mapas de profundidad, normales, segmentación y fondo de Nano Banana 3.",
+    "VITASID57/nanobanana3-live2d-playground": "Entorno de pruebas WebGL Live2D sin dependencias y anatomía de cristal 3D de 9 capas impulsado por capas RGBA de NB3.",
+    "BAIKEMARK/happy-figure-edit": "Desacopla diagramas científicos con IA por capas en presentaciones SVG/PPTX editables con control de calidad pixel-diff vía resvg.",
+    "MaximeRivest/spritecraftai": "App de AI Studio para generar en un solo paso GIFs animados de sprites para videojuegos con Nano Banana 3.",
+    "CodingCatDev/nano-banana-3-layers-starter": "Plantilla ejecutable en TypeScript, Python y REST que cubre capas RGBA de NB3, SVG, máscaras y 8K.",
+    "harslan/alight": "Aplicación con FastAPI y Three.js que convierte imágenes 2D planas en escenas 2.5D reiluminables mediante mapas de NB3.",
+    "machina-exm/banana-studio": "Mesa de trabajo local NB3 sin compilación con lienzo espacial, flujos por nodos, estudio de capas y juego de sprites.",
+    "fanhhh1103/nano-banana-3-live2d-rig": "Extractor de personajes RGBA en 25 partes y visor de rig Live2D WebGL2 con malla deformable sin dependencias.",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "Pipeline que convierte conceptos 2D individuales en escenas HD-2D de 5 planos para Godot 4 y WebGL2.",
+    "KaishuShito/tactile-tech-slides": "Skill de agente que construye diapositivas técnicas HTML 16:9 táctiles con recortes PNG transparentes de NB3.",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "Skill de Antigravity que genera tarjetas electrónicas interactivas sin backend a partir de ilustraciones transparentes de NB3."
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Ficha del modelo Gemini Nano Banana 3",
+      "summary": "Ficha oficial en AI Studio que documenta las capacidades, límites y precios de gemini-nano-banana-3."
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Guía de generación de imágenes de la API de Gemini",
+      "summary": "Documentación oficial de la API de Gemini que cubre salida RGBA transparente, descomposición en capas, svg_layering, máscaras duras y reescalado."
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "Guía para desarrolladores de Nano Banana 3 (Google Cloud)",
+      "summary": "Guía para desarrolladores de Google Cloud que detalla parámetros de la Interactions API, thinking_level para capas y flujos multiturno."
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Guía definitiva de prompting para Nano Banana",
+      "summary": "Mejores prácticas oficiales de prompting para tipografía, bloqueo de colores HEX, aislamiento de objetos y cómo evitar artefactos de fondo."
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Anuncio de Nano Banana 3",
+      "summary": "Publicación oficial del blog de Google anunciando Nano Banana 3 con capas nativas, percepción visual densa y soporte 8K."
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Anuncio de Antigravity que cubre flujos agénticos con generación visual y capas de Nano Banana 3."
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Primeros pasos con Nano Banana",
+      "summary": "Cuaderno Jupyter oficial listo para Colab para comenzar con la generación y edición de imágenes en Nano Banana."
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Documentación de generación de imágenes de la API de Gemini (ai.google.dev)",
+      "summary": "Punto de entrada canónico en ai.google.dev que redirige a la documentación de generación de imágenes en AI Studio."
+    }
+  }
+}

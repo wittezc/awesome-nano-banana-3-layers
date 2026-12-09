@@ -1,4 +1,4 @@
-[English](./layering-recipes.md) · **简体中文**
+[English](./layering-recipes.md) · **简体中文** · [日本語](./layering-recipes.ja.md) · [한국어](./layering-recipes.ko.md) · [Español](./layering-recipes.es.md) · [Français](./layering-recipes.fr.md) · [Deutsch](./layering-recipes.de.md)
 
 # Nano Banana 3 分层 Prompt 实战模板（Layering Recipes）
 

@@ -1,0 +1,123 @@
+{
+  "ui": {
+    "tagline": "**Google Nano Banana 3** のネイティブレイヤー分解（RGBA パーツ分離、Live2D リギング、編集可能な SVG/PPT、深度・法線マップ、2.5D/3D シーン）の厳選ショーケース、オープンソースツール、コピペで使えるプロンプトレシピ集。",
+    "quick_jump_label": "クイックジャンプ：",
+    "nav_tools": "ツール・デモ",
+    "nav_recipes": "プロンプトレシピ",
+    "nav_docs": "公式ドキュメント",
+    "promo_top": "レイヤー分けしたアニメイラストをそのまま動く VTuber / PNGTuber アバターにしたいですか？ [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)（または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)）をお試しください。",
+    "promo_character": "抽出したキャラクターパーツを動くアバターに：[MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) または [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) を試す。",
+    "sec_tools": "オープンソースのレイヤー分解ツール & ライブデモ",
+    "th_project": "プロジェクト",
+    "th_category": "カテゴリ",
+    "th_stars": "Stars",
+    "th_demo": "ライブデモ",
+    "th_desc": "概要",
+    "demo_link_text": "デモ",
+    "sec_recipes": "コピペで使えるレイヤー分解プロンプトレシピ",
+    "recipes_intro": "以下のテンプレートを展開して、そのまま使えるプロンプトをコピーできます：",
+    "recipes_more": "詳細な API パラメータと注意点：",
+    "categories": {
+      "character": "キャラクター・Live2D・VTuber リギング",
+      "design": "ポスター・EC・デザイン用レイヤー",
+      "diagram": "図解・科学イラスト・編集可能な SVG/PPT",
+      "scene3d": "2.5D・3D シーン・ゲーム背景",
+      "workflow": "レイヤー分解テクニック・デモ・ワークフロー"
+    },
+    "card_post": "投稿",
+    "card_details": "詳細",
+    "sec_refs": "Google 公式リファレンス",
+    "sec_credits": "クレジット & 削除依頼",
+    "credits_body": "掲載されているすべての作品は各クリエイター（`@author`）およびオープンソースのメンテナーに帰属し、すべての項目にクレジットと元リンクを明記しています。作品の更新や削除をご希望のクリエイターの方は、Issue をお立てください。",
+    "sec_license": "ライセンス",
+    "license_body": "[MIT License](./LICENSE) の下で公開されています。"
+  },
+  "summaries": {
+    "googledeepmind-845824": "GoogleDeepMind 公式ローンチデモ：オブジェクトの切り抜き、シーンのレイヤー分割、透過背景での書き出し。",
+    "googleai-088108": "1枚の画像を背景・オブジェクト・テキストレイヤーに分解し、インペインティング、SVG 化、HEX/フォント制御まで対応。",
+    "rickye55-047455": "2 回の API コール（約 $1・3 分）でキャラクターを 17 枚の RGBA レイヤーに分割し、2.5D 自動リギングを実現。",
+    "koraykv-934543": "公園のシーンを 5 層の深度レイヤーに分離し、建築物の独立編集、リライティング、奥行き順の入れ替えを実現。",
+    "googledevs-170655": "レイヤー分解、ハードマスク、編集可能な SVG、手描きスケッチから Blender 3D ランプを作るワークフローを解説。",
+    "higgsfield-858828": "Higgsfield 統合デモ：レイヤー分解、マスク生成、透過処理、HEX カラーおよびフォントの編集に対応。",
+    "iamai-omni-592842": "オープンソースツール KomaRig により、1枚のイラストを Live2D 用の 10 パーツ RGBA レイヤーに分割。",
+    "javilopen-440205": "商品パッケージを透過レイヤーに分解し、印刷されたグラフィックの選択や回転操作を可能に。",
+    "sonic0828-856208": "アニメイラストを独立したパーツに分割し、Antigravity 上で 165 FPS で動く Live2D リグを構築。",
+    "photonstorm-390559": "ゲームアート向け 475 件の検証テスト：インペインティング付き 20 層分離、透過 PNG、レイヤー化 SVG、UV マップを網羅。",
+    "misakagogogo-179347": "三面図を 47 パーツのリグに分解し、SDK 不要の WebGL2 Live2D スタジオで ARKit トラッキングに対応。",
+    "momotomo1-584113": "API 経由で #FF00FF マゼンタ背景の 14 パーツを生成し、クロマキー抜きの 18 層 Live2D PSD として Python でアニメーション。",
+    "lloydhightower-540252": "サッカーの写真をピクセル単位で一致した透過レイヤーに変換し、背景もクリーンに補完。",
+    "googlecloudtech-866778": "Google Cloud API ガイド：3 層 SVG 分解、透過 PNG 出力、マスクベースの編集手法を解説。",
+    "nateherk-121108": "商品写真をレイヤー分割し、Claude で多層スクロール・パララックスの Web デザインへ組み上げ。",
+    "nikhilbhima-375457": "東京の街並みを透過背景付きの独立したオブジェクトレイヤーに分割。",
+    "kristofcreative-081189": "画像を生成し、エディタ内の「レイヤーに変換」機能を使ってマルチレイヤーに分離。",
+    "chanduthota-686676": "NB3 のレイヤー分割と単一要素編集を Google フォト、ドキュメント、スライド、ドライブに統合。",
+    "themattberman-187577": "広告ポスターをキャラクター、小道具、再構築された背景を含むドラッグ可能な Figma レイヤーツリーに分解。",
+    "sunset-evm-609756": "ブラウザ上で 60fps のレイマーチング・リライティングを行うため、ピクセル一致したレイヤー、深度マップ、法線マップを生成。",
+    "crlaze-979384": "12 機能のショーケース：3〜6 層の位置合わせ済み PNG、深度マップ、ハードマスク、切り抜き、レイヤー化 SVG を紹介。",
+    "direkturcrypto-638301": "無料枠での検証：自転車の色変更、ポスターフォントの保持、透過 PNG レイヤー（スポークまで分離）の書き出し。",
+    "jackwoth98-064309": "ローンチデモ：ネイティブ透過、レイヤー分割、切り抜き、ハードマスク、レイヤー化 SVG 出力をハイライト。",
+    "tetumemo-809204": "API を使わず Gemini Task のみを使い、猫耳アニメイラストを Live2D 風アバターに変換。",
+    "kumi0708-505825": "NB3 レイヤー分割、FFT 配置、スプリング物理演算を用いた SDK 不要のオープンソース WebGL Live2D ビューア。",
+    "jangxiin-521376": "観覧車の空に手書きのメモ書き（スクリブル）を描き込むことで、狙った箇所だけをピンポイントでレイヤー編集。",
+    "geekcatx-843025": "イラストを 16 パーツに分割し、目のステンシルマスクを備えた 120 FPS の WebGL Live2D ビューアを構築。",
+    "direkturcrypto-187637": "Google 無料枠での 2 分間ウォークスルー：オブジェクトの色変更、テキスト差し替え、透過レイヤーの書き出し。",
+    "evanpunk2077-846843": "手作業ゼロの Live2D パイプライン：クジラのマスコットを自動パーツ分割＆補完し、インタラクティブな Web リグに変換。",
+    "yangleiocx3-987061": "『富嶽三十六景 神奈川沖浪裏』の 7 層分割で 4 モデルを比較検証。純粋な 2K 透過 PNG を 7 枚出力できたのは NB3 のみ。",
+    "jaciezyt-415445": "2.5D の首振りリギング向けに、Z 順で並んだ 1024px の RGBA レイヤー 6 層を含む単一のマルチレイヤー SVG を生成。",
+    "qlovedudu-988608": "依存関係ゼロのオープンソース WebGL デュアルモードアプリ：Live2D 物理演算と 9 層 3D X 線スライス表示に対応。",
+    "davidpham-vh-558372": "NB3 を使ってすべての平面を透過画像として書き出し、多層パララックスシーンを構築。",
+    "survivors492814-725915": "NB3 + Neon デモ：ワンクリックのレイヤー分割、背景インペインティング、8K アップスケール、レイヤー化 SVG を実演。",
+    "densitylucky-828657": "写真から 4 フレームの 1024x256 RGBA スプライトシートと JSON アトラスを生成（1K 画像あたり約 $0.0336）。",
+    "dextune-609663": "レイヤー分解、レイヤー化 SVG、マスク、8K 出力に対応したオープンソースのスターターリポジトリ（TS / Python / REST）。",
+    "egao-dene-932356": "4 ターンの広告制作テスト：#EA580C のカラー指定と 1817x2272 Figma キャンバスの位置合わせは厳守（GIF 出力時は 360p に低下）。",
+    "alpha-cat-726773": "NB3 の深度レイヤーを活用し、手前のボケ感が徐々に強まる立体的な 3D プッシュイン動画を制作。"
+  },
+  "tools": {
+    "scumble-app/scumble": "編集するたびに色調を合わせたレイヤーとして保持し、PSD 書き出しにも対応するオープンソースのデスクトップ AI インペインティングエディタ。",
+    "xikhar/playbanana3": "Nano Banana 3 の深度・法線・セグメント・背景マップを用いてブラウザ上で 3D シーンを再構築するツール。",
+    "VITASID57/nanobanana3-live2d-playground": "NB3 の RGBA レイヤーで動作する、依存関係ゼロの WebGL Live2D および 9 層 3D クリスタル解剖プレイグラウンド。",
+    "BAIKEMARK/happy-figure-edit": "レイヤー化された AI 科学図解を編集可能な SVG/PPTX スライドに分解し、resvg によるピクセル差分 QA を実行。",
+    "MaximeRivest/spritecraftai": "Nano Banana 3 を使ってアニメーション付きゲームスプライト GIF をワンショット生成する AI Studio アプリ。",
+    "CodingCatDev/nano-banana-3-layers-starter": "NB3 の RGBA レイヤー、SVG、マスク、8K 出力を網羅した、すぐ動かせる TypeScript / Python / REST スターター。",
+    "harslan/alight": "NB3 マップを活用して 1 枚の 2D 画像をリライティング可能な 2.5D シーンに変換する FastAPI + Three.js アプリ。",
+    "machina-exm/banana-studio": "空間キャンバス、ノードワークフロー、レイヤースタジオ、スプライトゲームを備えたビルド不要のローカル NB3 ワークベンチ。",
+    "fanhhh1103/nano-banana-3-live2d-rig": "25 パーツの RGBA キャラクター抽出機能と、依存関係ゼロの WebGL2 Live2D 変形メッシュリグビューア。",
+    "dominonotesexpert/hd2d-nano-banana-3-pipeline": "1 枚の 2D コンセプトアートを Godot 4 / WebGL2 向けの 5 平面 HD-2D シーンに変換するパイプライン。",
+    "KaishuShito/tactile-tech-slides": "NB3 の透過 PNG 切り抜き画像を使って、立体感のある 16:9 HTML テックプレゼンスライドを生成する Agent Skill。",
+    "10291124jcjc-dotcom/interactive-ecard-studio-skill": "NB3 の透過イラストからバックエンド不要のインタラクティブ e カードを生成する Antigravity Skill。"
+  },
+  "official_refs": {
+    "https://aistudio.google.com/docs/models/gemini-nano-banana-3": {
+      "title": "Gemini Nano Banana 3 モデルカード",
+      "summary": "gemini-nano-banana-3 の機能、制限事項、料金体系をまとめた AI Studio 公式モデルカード。"
+    },
+    "https://aistudio.google.com/docs/image-generation": {
+      "title": "Gemini API 画像生成ガイド",
+      "summary": "透過 RGBA 出力、レイヤー分解、svg_layering、ハードマスク、アップスケーリングを解説する Gemini API 公式ドキュメント。"
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3": {
+      "title": "開発者向け Nano Banana 3 ガイド (Google Cloud)",
+      "summary": "Interactions API のパラメータ、レイヤー分解時の thinking_level 設定、マルチターンワークフローを詳述した Google Cloud 開発者ガイド。"
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+      "title": "Nano Banana 究極のプロンプトガイド",
+      "summary": "タイポグラフィ、HEX カラー固定、オブジェクト切り抜き、背景アーティファクト回避のための公式プロンプトベストプラクティス。"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "title": "Nano Banana 3 発表ブログ",
+      "summary": "ネイティブレイヤー分解、高密度な視覚認識、8K 対応を発表した Google 公式ブログ記事。"
+    },
+    "https://antigravity.google/blog/nano-banana-3/": {
+      "title": "Google Antigravity: Nano Banana 3",
+      "summary": "Nano Banana 3 の画像生成・レイヤー分解機能を活用したエージェンティックワークフローを紹介する Antigravity の発表記事。"
+    },
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb": {
+      "title": "Google Gemini Cookbook: Nano Banana 入門",
+      "summary": "Google Colab ですぐに試せる Nano Banana 画像生成・編集の公式 Jupyter Notebook クイックスタート。"
+    },
+    "https://ai.google.dev/gemini-api/docs/image-generation": {
+      "title": "Gemini API 画像生成ドキュメント (ai.google.dev)",
+      "summary": "AI Studio の画像生成ドキュメントへリダイレクトされる ai.google.dev の正規エントリポイント。"
+    }
+  }
+}
