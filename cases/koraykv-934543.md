@@ -1,0 +1,34 @@
+# @koraykv — 2.5D, 3D Scenes & Game Environments
+
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+
+![@koraykv showcase](../assets/cases/koraykv-934543.jpg)
+
+## Metadata
+
+- **Author**: `@koraykv`
+- **Source**: twitter ([Original Post](https://x.com/i/status/2130359160021934543))
+- **Category**: 2.5D, 3D Scenes & Game Environments / 2.5D / 3D 场景与游戏分层
+- **Created**: Tue Dec 08 17:49:38 +0000 2026
+- **Added**: 2026-12-09
+- **Heat / Metrics**: 89.6 percentile · 701 likes · 38566 views
+- **NB3 Layer Features**: depth-normal, rgba-layers
+- **Layer Count**: 5 layers
+
+## Summary
+
+展示团队基于 Nano Banana 3 构建的交互式演示，将华盛顿广场公园拆分为 5 个深度图层并支持重光与深度排序。
+
+## Original Post
+
+> Today we’re introducing Nano Banana 3, our best image model yet, built to give people more precision and control over their visuals. Nano Banana 3 understands the distinct objects, depth, and layers inside a scene. 
+>
+> Here’s an interactive demo the team built: starting from an image of Washington Square Park, NB3 separates the scene into five depth layers so you can isolate the arch, relight it from daylight through sunset to night, and reorder it along the depth stack in front of the tree canopy.
+>
+> Rolling out starting today across the @GeminiApp, @GoogleAIStudio and the Gemini API, Gemini for business, @FlowbyGoogle, Google Search, Google Pics, and Google @Antigravity (features, limits & availability vary by product, country & plan).
+>
+> Full details: https://t.co/qZBytIR4Vs
+
+## Prompt
+
+The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.

@@ -1,0 +1,41 @@
+# @GoogleAI — Layering Techniques, Demos & Workflows
+
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+
+![@GoogleAI showcase](../assets/cases/googleai-088108.jpg)
+
+## Metadata
+
+- **Author**: `@GoogleAI`
+- **Source**: twitter ([Original Post](https://x.com/i/status/2130347339936088108))
+- **Category**: Layering Techniques, Demos & Workflows / 拆图层实测、多轮编辑与工作流
+- **Created**: Tue Dec 08 17:02:40 +0000 2026
+- **Added**: 2026-12-09
+- **Heat / Metrics**: 97.2 percentile · 1592 likes · 101222 views
+- **NB3 Layer Features**: rgba-layers, background-inpaint, transparent-png, editable-svg, hex-font, multi-turn
+- **Layer Count**: —
+
+## Summary
+
+GoogleAI 官方长推与演示视频，系统展示扁平图拆层补全、透明背景、可编辑 SVG、HEX/字体控制及多轮编辑。
+
+## Original Post
+
+> You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌
+>
+> It turns image generation into a true editing workflow. No more starting over just to refine one small detail.
+>
+> So, what exactly can it do?
+>
+> — Edit with precision: Tap, doodle, or prompt to isolate a single object and change just that piece while keeping the rest of your scene consistent
+> — Split flat images into layers: Break any image into separate background, object, and text layers as the model fills in what was hidden behind each piece
+> — Nail the exact color and font: Recolor an object using a specific HEX code, or restyle text simply by naming a font
+> — Make any background transparent: Create clean stickers, icons, and assets, or pull subjects straight out of existing images
+> — Go beyond flat images: Need customizable vector files? Request SVG outputs in @FlowbyGoogle’s Flow Tools or the Gemini API via @GoogleAIStudio, or Gemini for business via API to rewrite, restyle, or reposition text directly, complete with dynamic, scene-aware effects
+> — Level up the essentials: Tighter multi-turn edits, consistent characters and brand styles, crisp text and translation, flexible aspect ratios, more accurate real-world knowledge, and native 1K/2K generation with upscaling up to 4K/8K on select surfaces
+>
+> Watch as the model generates custom animations for a digital zoetrope built in @antigravity with six 12-frame strips, complete with looping motion previews and adjustable playback speed ⬇️
+
+## Prompt
+
+The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.

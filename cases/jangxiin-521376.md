@@ -1,0 +1,30 @@
+# @JangXiin — Layering Techniques, Demos & Workflows
+
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+
+![@JangXiin showcase](../assets/cases/jangxiin-521376.jpg)
+
+## Metadata
+
+- **Author**: `@JangXiin`
+- **Source**: twitter ([Original Post](https://x.com/i/status/2130550865463521376))
+- **Category**: Layering Techniques, Demos & Workflows / 拆图层实测、多轮编辑与工作流
+- **Created**: Wed Dec 09 06:31:24 +0000 2026
+- **Added**: 2026-12-09
+- **Heat / Metrics**: 53.8 percentile · 48 likes · 3039 views
+- **NB3 Layer Features**: hard-mask
+- **Layer Count**: —
+
+## Summary
+
+Demonstrates NB3 scribble-guided layered image editing by circling the sky around a Ferris wheel with handwritten '改成雨天' instructions.
+
+## Original Post
+
+> Nano Banana 3 太弱了？带你领略一下它真正强大的地方
+>
+> 它能看懂你的潦草字迹，像一个顶级的视觉特效师一样精准交稿，分层修图无敌了只能说 https://t.co/ScLyotUYu5
+
+## Prompt
+
+The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.

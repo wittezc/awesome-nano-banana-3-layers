@@ -1,0 +1,280 @@
+{
+  "checked_at": "2026-12-09",
+  "tools": [
+    {
+      "full_name": "scumble-app/scumble",
+      "url": "https://github.com/scumble-app/scumble",
+      "stars": 195,
+      "forks": 15,
+      "created_at": "2026-09-07T20:38:30Z",
+      "category": "editor_studio",
+      "nb3_capabilities": [
+        "layer_inpainting",
+        "color_matched_layers",
+        "psd_export",
+        "mcp_integration"
+      ],
+      "live_demo_url": "https://scumble-app.github.io/scumble/",
+      "one_liner_en": "Open-source desktop AI inpainting editor turning every edit into a color-matched layer with PSD export.",
+      "one_liner_zh": "开源 AI 局部重绘编辑器，支持独立图层与 PSD 导出。"
+    },
+    {
+      "full_name": "xikhar/playbanana3",
+      "url": "https://github.com/xikhar/playbanana3",
+      "stars": 113,
+      "forks": 8,
+      "created_at": "2026-12-08T19:48:58Z",
+      "category": "3d_scene",
+      "nb3_capabilities": [
+        "dense_perception_depth",
+        "surface_normals",
+        "instance_segmentation",
+        "layer_decomposition_background",
+        "glb_export"
+      ],
+      "live_demo_url": "https://xikhar.github.io/playbanana3/",
+      "one_liner_en": "Browser-based 3D scene reconstructor using Nano Banana 3 depth, normal, segment, and background maps.",
+      "one_liner_zh": "基于 NB3 深度与法线图在浏览器重建可交互 3D 场景。"
+    },
+    {
+      "full_name": "VITASID57/nanobanana3-live2d-playground",
+      "url": "https://github.com/VITASID57/nanobanana3-live2d-playground",
+      "stars": 5,
+      "forks": 2,
+      "created_at": "2026-12-09T05:07:57Z",
+      "category": "live2d_character",
+      "nb3_capabilities": [
+        "native_rgba_decomposition",
+        "closed_eye_layer_swap",
+        "9_layer_3d_anatomy",
+        "webgl_spring_physics"
+      ],
+      "live_demo_url": "https://vitasid57.github.io/nanobanana3-live2d-playground/",
+      "one_liner_en": "Zero-dependency WebGL Live2D and 9-layer 3D crystal anatomy playground powered by NB3 RGBA layers.",
+      "one_liner_zh": "零依赖 WebGL Live2D 与 9 层琉璃解剖游乐场。"
+    },
+    {
+      "full_name": "BAIKEMARK/happy-figure-edit",
+      "url": "https://github.com/BAIKEMARK/happy-figure-edit",
+      "stars": 4,
+      "forks": 0,
+      "created_at": "2026-06-20T15:32:37Z",
+      "category": "svg_pptx_design",
+      "nb3_capabilities": [
+        "multi_layer_decoupling",
+        "pixel_diff_qa",
+        "surgical_svg_repair",
+        "editable_pptx_export"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "Decouples layered AI scientific diagrams into editable SVG/PPTX decks with resvg pixel-diff QA.",
+      "one_liner_zh": "多层科研图转可编辑 SVG/PPTX，含逐像素质检修补。"
+    },
+    {
+      "full_name": "MaximeRivest/spritecraftai",
+      "url": "https://github.com/MaximeRivest/spritecraftai",
+      "stars": 3,
+      "forks": 0,
+      "created_at": "2025-11-24T00:12:32Z",
+      "category": "game_sprite",
+      "nb3_capabilities": [
+        "one_shot_sprite_sheet",
+        "animated_gif_export"
+      ],
+      "live_demo_url": "https://ai.studio/apps/drive/12nR48PbPJvf1xlx0ienBo15UqCxRoxv5",
+      "one_liner_en": "AI Studio app for one-shot animated game sprite GIF generation with Nano Banana 3.",
+      "one_liner_zh": "基于 AI Studio 的 NB3 精灵图 GIF 应用。"
+    },
+    {
+      "full_name": "CodingCatDev/nano-banana-3-layers-starter",
+      "url": "https://github.com/CodingCatDev/nano-banana-3-layers-starter",
+      "stars": 2,
+      "forks": 2,
+      "created_at": "2026-12-08T17:31:12Z",
+      "category": "sdk_starter",
+      "nb3_capabilities": [
+        "transparent_rgba",
+        "layer_decomposition",
+        "svg_layering",
+        "hard_mask_edit",
+        "visual_markup_segmentation",
+        "8k_upscale",
+        "hex_font_control"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "Runnable TypeScript, Python, and REST starter covering NB3 RGBA layers, SVGs, masks, and 8K.",
+      "one_liner_zh": "TS/Python NB3 分层、SVG 与 8K 模板。"
+    },
+    {
+      "full_name": "harslan/alight",
+      "url": "https://github.com/harslan/alight",
+      "stars": 1,
+      "forks": 0,
+      "created_at": "2026-12-08T23:48:43Z",
+      "category": "3d_scene",
+      "nb3_capabilities": [
+        "camera_space_normals",
+        "relative_depth_map",
+        "threejs_relighting"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "FastAPI and Three.js app turning flat 2D images into relightable 2.5D scenes via NB3 maps.",
+      "one_liner_zh": "用 NB3 法线与深度图将平面图转为可打光 2.5D 场景。"
+    },
+    {
+      "full_name": "machina-exm/banana-studio",
+      "url": "https://github.com/machina-exm/banana-studio",
+      "stars": 1,
+      "forks": 0,
+      "created_at": "2026-12-09T04:37:07Z",
+      "category": "editor_studio",
+      "nb3_capabilities": [
+        "spatial_canvas",
+        "node_workflows",
+        "transparent_rgba",
+        "svg_layering",
+        "sprite_atlas_export",
+        "2_5d_parallax"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "Zero-build local NB3 workbench with spatial canvas, node workflows, layer studio, and sprite game.",
+      "one_liner_zh": "零构建本地 NB3 工作台，含空间画布、图层室与精灵游戏。"
+    },
+    {
+      "full_name": "fanhhh1103/nano-banana-3-live2d-rig",
+      "url": "https://github.com/fanhhh1103/nano-banana-3-live2d-rig",
+      "stars": 1,
+      "forks": 0,
+      "created_at": "2026-12-09T08:29:21Z",
+      "category": "live2d_character",
+      "nb3_capabilities": [
+        "in_place_layer_splitting",
+        "auto_inpainting",
+        "25_part_rgba_extraction",
+        "webgl2_mesh_rig"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "25-part RGBA character extractor and zero-dependency WebGL2 Live2D deformable mesh rig viewer.",
+      "one_liner_zh": "25 部件提取与零依赖 WebGL2 Live2D 查看器。"
+    },
+    {
+      "full_name": "dominonotesexpert/hd2d-nano-banana-3-pipeline",
+      "url": "https://github.com/dominonotesexpert/hd2d-nano-banana-3-pipeline",
+      "stars": 0,
+      "forks": 0,
+      "created_at": "2026-12-09T09:31:04Z",
+      "category": "3d_scene",
+      "nb3_capabilities": [
+        "5_plane_z_decomposition",
+        "inpainted_plates",
+        "normals_and_depth",
+        "godot4_webgl2_hd2d"
+      ],
+      "live_demo_url": "https://dominonotesexpert.github.io/hd2d-nano-banana-3-pipeline/",
+      "one_liner_en": "Pipeline converting single 2D concepts into 5-plane HD-2D scenes for Godot 4 and WebGL2.",
+      "one_liner_zh": "单图拆 5 层生成 Godot 4/WebGL2 场景。"
+    },
+    {
+      "full_name": "KaishuShito/tactile-tech-slides",
+      "url": "https://github.com/KaishuShito/tactile-tech-slides",
+      "stars": 0,
+      "forks": 0,
+      "created_at": "2026-12-09T08:35:40Z",
+      "category": "svg_pptx_design",
+      "nb3_capabilities": [
+        "transparent_png_cutouts",
+        "html_slide_assembly"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "Agent skill building tactile 16:9 HTML tech presentation slides with NB3 transparent PNG cutouts.",
+      "one_liner_zh": "用 NB3 透明图生成 16:9 HTML 幻灯片的技能。"
+    },
+    {
+      "full_name": "10291124jcjc-dotcom/interactive-ecard-studio-skill",
+      "url": "https://github.com/10291124jcjc-dotcom/interactive-ecard-studio-skill",
+      "stars": 0,
+      "forks": 0,
+      "created_at": "2026-12-09T09:02:23Z",
+      "category": "svg_pptx_design",
+      "nb3_capabilities": [
+        "transparent_rgba_illustrations",
+        "interactive_html_physics"
+      ],
+      "live_demo_url": null,
+      "one_liner_en": "Antigravity skill generating zero-backend interactive e-cards from NB3 transparent illustrations.",
+      "one_liner_zh": "基于 NB3 透明插画与前端物理交互的电子贺卡生成技能。"
+    }
+  ],
+  "official_refs": [
+    {
+      "title": "Gemini Nano Banana 3 Model Card",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "http_status": 200,
+      "summary_en": "Official AI Studio model card documenting gemini-nano-banana-3 capabilities, limits, and pricing."
+    },
+    {
+      "title": "Gemini API Image Generation Guide",
+      "url": "https://aistudio.google.com/docs/image-generation",
+      "http_status": 200,
+      "summary_en": "Official Gemini API documentation covering transparent RGBA output, layer decomposition, svg_layering, hard masks, and upscaling."
+    },
+    {
+      "title": "Developer's Guide to Nano Banana 3 (Google Cloud)",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "http_status": 200,
+      "summary_en": "Google Cloud developer guide detailing Interactions API parameters, thinking_level for layering, and multi-turn workflows."
+    },
+    {
+      "title": "Ultimate Prompting Guide for Nano Banana",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "http_status": 200,
+      "summary_en": "Official prompting best practices for typography, HEX color locking, object isolation, and avoiding background artifacts."
+    },
+    {
+      "title": "Nano Banana 3 Announcement",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "http_status": 200,
+      "summary_en": "Official Google blog post announcing Nano Banana 3 with native layering, dense visual perception, and 8K support."
+    },
+    {
+      "title": "Google Antigravity: Nano Banana 3",
+      "url": "https://antigravity.google/blog/nano-banana-3/",
+      "http_status": 200,
+      "summary_en": "Antigravity announcement covering agentic workflows with Nano Banana 3 visual generation and layering."
+    },
+    {
+      "title": "Google Gemini Cookbook: Get Started with Nano Banana",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "http_status": 200,
+      "summary_en": "Official Colab-ready Jupyter notebook quickstart for Nano Banana image generation and editing."
+    },
+    {
+      "title": "Gemini API Image Generation Docs (ai.google.dev)",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation",
+      "http_status": 301,
+      "summary_en": "Canonical ai.google.dev entry point redirecting to the AI Studio image generation documentation."
+    }
+  ],
+  "excluded": [
+    {
+      "full_name": "bunnymarcus/nano-banana-3-api",
+      "reason": "Third-party API wrapper promoting paid Runblob proxy (runblob.io), not an open-source layering tool."
+    },
+    {
+      "full_name": "runblob/nano-banana-3-api",
+      "reason": "Commercial API reseller client (runblob.io, $0.0070/image) rather than an open-source layering tool."
+    },
+    {
+      "full_name": "runblob/nano-banana-3",
+      "reason": "Marketing and pricing landing repo for commercial API proxy runblob.io."
+    },
+    {
+      "full_name": "Anil-matcha/Nano-Banana-3-API",
+      "reason": "Third-party MuAPI wrapper/watchlist (muapi.ai) where NB3 is listed as unconfirmed."
+    },
+    {
+      "full_name": "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide",
+      "reason": "Affiliate billing guide promoting CoreGold virtual credit cards, not a technical tool."
+    }
+  ]
+}

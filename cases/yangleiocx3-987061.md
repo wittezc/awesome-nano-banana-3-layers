@@ -1,0 +1,39 @@
+# @yangleiocx3 — Layering Techniques, Demos & Workflows
+
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+
+![@yangleiocx3 showcase](../assets/cases/yangleiocx3-987061.jpg)
+
+## Metadata
+
+- **Author**: `@yangleiocx3`
+- **Source**: twitter ([Original Post](https://x.com/i/status/2130518218468987061))
+- **Category**: Layering Techniques, Demos & Workflows / 拆图层实测、多轮编辑与工作流
+- **Created**: Wed Dec 09 04:21:41 +0000 2026
+- **Added**: 2026-12-09
+- **Heat / Metrics**: 41.5 percentile · 24 likes · 2685 views
+- **NB3 Layer Features**: transparent-png, rgba-layers
+- **Layer Count**: 7 layers
+
+## Summary
+
+用《神奈川冲浪里》横评四个模型拆 7 层效果，实测仅 Nano Banana 3 成功输出 7 张 2K 原生透明底 PNG 图层。
+
+## Original Post
+
+> PS 最引以为傲的图层功能被攻克了，PS 可以完全卸载了 
+>   🤯  🤯
+>
+> 现在连拆图层带透明底都能一句话出完
+>
+> 同一幅《神奈川冲浪里》，丢给四个最强生图模型拆 7 层：
+>
+> Nano Banana 2.1 手画假棋盘格糊弄我。
+> GPT Image 2.5 全挤在一张白底拼图里。
+> GPT Image 2.6 画质拉满，但把大巨浪直接删没了。
+>
+> 只有 Nano Banana 3，一次真吐出 7 张 2K 透明底 PNG。太猛了
+
+## Prompt
+
+The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.

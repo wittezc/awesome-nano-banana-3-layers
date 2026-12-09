@@ -1,0 +1,92 @@
+# Awesome Nano Banana 3 Layers
+
+> Curated directory of Google Nano Banana 3 native layering showcases, open-source tools, and copy-ready prompt recipes.
+
+- Updated: 2026-12-09
+- Total Core Cases: 52
+- Open-Source Tools: 12
+
+## Primary Entry Points
+
+- [README.md](./README.md): English main showcase gallery
+- [README.zh-CN.md](./README.zh-CN.md): Simplified Chinese showcase gallery
+- [data/cases.json](./data/cases.json): Structured JSON of all curated layering cases
+- [data/ecosystem.json](./data/ecosystem.json): Open-source layering tools and official Google references
+- [data/layering-recipes.md](./data/layering-recipes.md): 4 copy-ready Nano Banana 3 layering prompt templates
+
+## Categories
+
+- Character, Live2D & VTuber Rigging (character): 18 cases
+- Poster, E-commerce & Design Layers (design): 4 cases
+- 2.5D, 3D Scenes & Game Environments (scene3d): 5 cases
+- Layering Techniques, Demos & Workflows (workflow): 25 cases
+
+## Open-Source Tools
+
+- [scumble-app/scumble](https://github.com/scumble-app/scumble): Open-source desktop AI inpainting editor turning every edit into a color-matched layer with PSD export.
+- [xikhar/playbanana3](https://github.com/xikhar/playbanana3): Browser-based 3D scene reconstructor using Nano Banana 3 depth, normal, segment, and background maps.
+- [VITASID57/nanobanana3-live2d-playground](https://github.com/VITASID57/nanobanana3-live2d-playground): Zero-dependency WebGL Live2D and 9-layer 3D crystal anatomy playground powered by NB3 RGBA layers.
+- [BAIKEMARK/happy-figure-edit](https://github.com/BAIKEMARK/happy-figure-edit): Decouples layered AI scientific diagrams into editable SVG/PPTX decks with resvg pixel-diff QA.
+- [MaximeRivest/spritecraftai](https://github.com/MaximeRivest/spritecraftai): AI Studio app for one-shot animated game sprite GIF generation with Nano Banana 3.
+- [CodingCatDev/nano-banana-3-layers-starter](https://github.com/CodingCatDev/nano-banana-3-layers-starter): Runnable TypeScript, Python, and REST starter covering NB3 RGBA layers, SVGs, masks, and 8K.
+- [fanhhh1103/nano-banana-3-live2d-rig](https://github.com/fanhhh1103/nano-banana-3-live2d-rig): 25-part RGBA character extractor and zero-dependency WebGL2 Live2D deformable mesh rig viewer.
+- [harslan/alight](https://github.com/harslan/alight): FastAPI and Three.js app turning flat 2D images into relightable 2.5D scenes via NB3 maps.
+- [machina-exm/banana-studio](https://github.com/machina-exm/banana-studio): Zero-build local NB3 workbench with spatial canvas, node workflows, layer studio, and sprite game.
+- [10291124jcjc-dotcom/interactive-ecard-studio-skill](https://github.com/10291124jcjc-dotcom/interactive-ecard-studio-skill): Antigravity skill generating zero-backend interactive e-cards from NB3 transparent illustrations.
+- [KaishuShito/tactile-tech-slides](https://github.com/KaishuShito/tactile-tech-slides): Agent skill building tactile 16:9 HTML tech presentation slides with NB3 transparent PNG cutouts.
+- [dominonotesexpert/hd2d-nano-banana-3-pipeline](https://github.com/dominonotesexpert/hd2d-nano-banana-3-pipeline): Pipeline converting single 2D concepts into 5-plane HD-2D scenes for Godot 4 and WebGL2.
+
+## Cases
+
+- [@GoogleDeepMind](./cases/googledeepmind-845824.md) [workflow]: GoogleDeepMind 官方发布 Nano Banana 3，演示视频展示点选隔离对象与场景拆层效果。
+- [@NanoBanana](./cases/nanobanana-889653.md) [workflow]: NanoBanana 官方发布演示视频，展示透明背景、图层拆解、HEX 颜色与字体控制及多轮一致性能力。
+- [@Google](./cases/google-020494.md) [workflow]: Google 官方发布演示视频，展示 Nano Banana 3 的图层、对象、HEX 颜色与字体控制及多轮编辑能力。
+- [@GoogleAI](./cases/googleai-088108.md) [workflow]: GoogleAI 官方长推与演示视频，系统展示扁平图拆层补全、透明背景、可编辑 SVG、HEX/字体控制及多轮编辑。
+- [@rickye55](./cases/rickye55-047455.md) [character]: 作者实测用 Nano Banana 3 两次请求将人物拆分为 17 个图层并用于 2.5D 自动绑定，附实测演示画面与耗时成本数据。
+- [@vamsibatchuk](./cases/vamsibatchuk-566059.md) [workflow]: 转发官方演示视频，展示 Nano Banana 3 隔离对象、拆分为可编辑图层、导出 SVG 及精确 HEX 调色能力。
+- [@koraykv](./cases/koraykv-934543.md) [scene3d]: 展示团队基于 Nano Banana 3 构建的交互式演示，将华盛顿广场公园拆分为 5 个深度图层并支持重光与深度排序。
+- [@googledevs](./cases/googledevs-170655.md) [workflow]: Google Developers 官方推文与演示视频，介绍并展示图层拆解补全、空间遮罩、实时 SVG 及多轮草图转 3D 建模工作流。
+- [@higgsfield](./cases/higgsfield-858828.md) [workflow]: Higgsfield 接入 Nano Banana 3 的演示视频，展示像编辑设计文件一样拆解图层、遮罩透明与字体编辑的效果。
+- [@Saboo_Shubham_](./cases/saboo-shubham-574217.md) [workflow]: 转发并展示 Nano Banana 3 将任意图片拆分为可编辑图层的演示视频。
+- [@iamai_omni](./cases/iamai-omni-592842.md) [character]: Builds open-source tool KomaRig using NB3 native transparent layers and occlusion inpaint…
+- [@javilopen](./cases/javilopen-440205.md) [design]: 展示 Nano Banana 3 拆解图层与透明通道、直接选中并旋转编辑包装袋印刷图形的演示视频。
+- [@sonic0828](./cases/sonic0828-856208.md) [character]: Reports a workflow splitting an anime character illustration into independent parts with…
+- [@photonstorm](./cases/photonstorm-390559.md) [workflow]: First-hand evaluation across 475 game art tests demonstrating NB3 alpha-channel PNGs, 20-…
+- [@misakagogogo](./cases/misakagogogo-179347.md) [character]: 作者使用 Nano Banana 3 从单张角色立绘拆出 47 个原生 RGBA 部件，并在自研 WebGL2 Live2D Studio 中实现实时面捕与物理驱动。
+- [@momotomo1](./cases/momotomo1-584113.md) [character]: Uses NB3 via API to generate 14 separate character part layers with hidden-part inpaintin…
+- [@lloydhightower](./cases/lloydhightower-540252.md) [workflow]: 作者用个人旧橄榄球照片实测 Nano Banana 3 透明 PNG 与图层拆解，输出像素对齐透明层与干净背景补全。
+- [@javilop](./cases/javilop-512514.md) [design]: 西班牙语推文展示 Nano Banana 3 图层拆解与直接选中旋转包装袋印刷图形的演示视频。
+- [@GoogleCloudTech](./cases/googlecloudtech-866778.md) [workflow]: Google Cloud 官方开发者指南，配图展示 NB3 的 svg_layering 三层拆解、transparent 背景与 mask 局部编辑效果。
+- [@nateherk](./cases/nateherk-121108.md) [scene3d]: 作者用 NB3 将单张产品图拆分为多层，再结合 Claude 制作出带有滚动视差的网页设计实测演示。
+- [@nikhilbhima](./cases/nikhilbhima-375457.md) [workflow]: 作者实测用 NB3 生成东京街景并拆分成带透明背景的独立物体图层，在演示视频中将整条街道拆开。
+- [@nayuengin](./cases/nayuengin-842163.md) [character]: Highlights a video splitting a locally generated anime illustration into parts with NB3 a…
+- [@kristofcreative](./cases/kristofcreative-081189.md) [workflow]: 作者实测用 NB3 生成图像后执行 convert to layers，并在图像编辑界面展示分层演示。
+- [@ChanduThota](./cases/chanduthota-686676.md) [workflow]: Google 官方团队展示将 NB3 图像分层与单元素编辑能力集成到 Google Pics 编辑器中的真实界面演示。
+- [@TheMattBerman](./cases/themattberman-187577.md) [design]: 展示 NB3 将广告平面图拆分为完整可拖拽的 Figma 图层树（含气泡、人物、商品袋、重建背景等）。
+- [@sunset_evm](./cases/sunset-evm-609756.md) [scene3d]: 作者用 NB3 像素级生成照片、图层、深度图与法线图，并在浏览器中实现 60fps 实时光线追踪重打光演示。
+- [@op7418](./cases/op7418-482899.md) [workflow]: Introduces NB3 release with a demo of interactive object isolation, transparent PNG outpu…
+- [@crlaze](./cases/crlaze-979384.md) [workflow]: 整理并附带演示视频展示 NB3 的 12 项核心能力，包含原生透明通道、物体抠图、3-6 层对齐 PNG 拆层、深度图与分层 SVG。
+- [@direkturcrypto](./cases/direkturcrypto-638301.md) [workflow]: 作者用免费 Gemini 账号实测 NB3 局部改摩托车颜色、保持字体改标题及导出透明 PNG 分层海报，并附分层效果图。
+- [@JackWoth98](./cases/jackwoth98-064309.md) [workflow]: NB3 发布演示视频，介绍并展示原生透明背景、图层拆解、物体抠图、硬遮罩编辑与可编辑分层 SVG 能力。
+- [@tetumemo](./cases/tetumemo-809204.md) [character]: First-hand test using NB3 layer separation and Gemini's Task feature (without API or Anti…
+- [@kumi0708](./cases/kumi0708-505825.md) [character]: First-hand demo using NB3's layer splitting feature to animate a single anime character i…
+- [@JangXiin](./cases/jangxiin-521376.md) [workflow]: Demonstrates NB3 scribble-guided layered image editing by circling the sky around a Ferri…
+- [@tetumemo](./cases/tetumemo-208399.md) [character]: Summarizes AiDeNier's 3-step workflow splitting a local illustration into parts with NB3…
+- [@GeekCatX](./cases/geekcatx-843025.md) [character]: Splits a static character illustration into 16 independent layers using NB3 and builds a…
+- [@sonic0828](./cases/sonic0828-280650.md) [workflow]: Summarizes photonstorm's 475 NB3 game art tests covering alpha-channel PNGs, 20-layer ass…
+- [@direkturcrypto](./cases/direkturcrypto-187637.md) [workflow]: 作者发布 2 分钟视频教程，演示从打开 Google 到用 NB3 将海报拆解为多层及透明 PNG 的全过程。
+- [@evanpunk2077](./cases/evanpunk2077-846843.md) [character]: 作者使用 Nano Banana 3 自动拆解 DeepSeek 大肥鱼立绘图层并补全遮挡部位，结合 WebGL2 生成可互动 Live2D 模型。
+- [@yangleiocx3](./cases/yangleiocx3-987061.md) [workflow]: 用《神奈川冲浪里》横评四个模型拆 7 层效果，实测仅 Nano Banana 3 成功输出 7 张 2K 原生透明底 PNG 图层。
+- [@Jaciezyt](./cases/jaciezyt-415445.md) [character]: 实测 Nano Banana 3 生成的单文件多层 SVG，按 Z 轴包含 6 张 1024×1024 原生透明 RGBA 图层并跑通 2.5D 转头与表情驱动。
+- [@QloveDudu](./cases/qlovedudu-988608.md) [character]: 作者用 Nano Banana 3 原生 RGBA 拆层与纯 WebGL 将角色设定图做成开源双幕交互网页，实现 Live2D 物理互动与 9 层 3D 切片透视。
+- [@Densitylucky](./cases/densitylucky-995317.md) [character]: 转述并展示日本开发者用 Nano Banana 3 拆件分层后结合 Antigravity 绑定物理的 158 FPS Live2D 动态皮套界面。
+- [@davidpham_vh](./cases/davidpham-vh-558372.md) [scene3d]: 作者使用 Nano Banana 3 parallax skill 制作多层透明图像视差场景的实测作品
+- [@Survivors492814](./cases/survivors492814-725915.md) [workflow]: 转述创作者 Angel 发布的 Nano Banana 3 + Neon 实测演示，展示一键拆解图层、遮挡背景补全、局部重绘与可编辑 SVG 工作流。
+- [@xulijian1994](./cases/xulijian1994-049901.md) [character]: 转述开发者用两次 API 请求、3 分钟约 1 美元将人物立绘拆成 17 个精细图层并自动骨骼绑定的案例，附带商业落地分析。
+- [@Densitylucky](./cases/densitylucky-828657.md) [character]: 展示用 Nano Banana 3 搭配 Sprite Hop 工具将照片转为 1024×256 原生 RGBA 透明底 4 帧游戏精灵图与 JSON 图集，并对比 GPT Im…
+- [@gshota666](./cases/gshota666-631013.md) [character]: 转述视频演示：两次 API 请求将人物立绘拆为 18 个独立图层并通过 Catchlight 自动绑骨实现眨眼等动态效果。
+- [@QloveDudu](./cases/qlovedudu-180652.md) [character]: 作者用 Nano Banana 3 原生 RGBA 拆层构建零依赖 WebGL 交互式 Live2D 与 9 层 3D 解剖展示项目，含实机界面截图与开源仓库
+- [@dextune](./cases/dextune-609663.md) [workflow]: 提供 Nano Banana 3 图层拆解、可编辑 SVG、硬遮罩与 8K 放大的开源入门代码库（TS/Python/REST）及流程示意图
+- [@egao_dene](./cases/egao-dene-932356.md) [design]: 作者用同 Prompt 跑 4 轮商业海报改稿实测，验证 Nano Banana 3 按 #EA580C 改色锁背景并拆透明层进 Figma 可守住 1817×2272 原画布坐…
+- [@Alpha_Cat](./cases/alpha-cat-726773.md) [scene3d]: 作者使用 Nano Banana 3 制作分层 3D 视频，画面展示推镜过程中前景逐渐虚化的分层景深效果
+- [@shimis_88](./cases/shimis-88-661362.md) [workflow]: 介绍 Nano Banana 3 的 5 层拆图、透明 PNG、分层 SVG 与局部重绘等能力，并附带官方交互式图层选中演示画面

@@ -1,0 +1,36 @@
+# @GeekCatX — Character, Live2D & VTuber Rigging
+
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+
+![@GeekCatX showcase](../assets/cases/geekcatx-843025.jpg)
+
+## Metadata
+
+- **Author**: `@GeekCatX`
+- **Source**: twitter ([Original Post](https://x.com/i/status/2130587677577843025))
+- **Category**: Character, Live2D & VTuber Rigging / 角色立绘、Live2D 与 VTuber 拆件
+- **Created**: Wed Dec 09 08:57:41 +0000 2026
+- **Added**: 2026-12-09
+- **Heat / Metrics**: 46.2 percentile · 31 likes · 1975 views
+- **NB3 Layer Features**: rgba-layers, live2d-rig
+- **Layer Count**: 16 层
+
+## Summary
+
+Splits a static character illustration into 16 independent layers using NB3 and builds a 120 FPS WebGL Live2D viewer with stencil eye masks and spring physics in Antigravity.
+
+## Original Post
+
+> 香蕉3（Nano Banana 3）+ Antigravity 这个 Live2D 玩法真的太离谱了 😳
+>
+> 随手扔一张静态立绘进去，按「透明拆件 + 2D 网格骨骼」思路直接搓出一个 120 FPS 的本地 Live2D 查看器：
+>
+> • 16 层独立零件（前后黑发、灰蓝眼白/虹膜、红唇、银色十字耳环、亮面黑领带、单肩漆皮包）
+>  • 真 WebGL Stencil 眼部遮罩 + 2.5D 拖拽跟随 • 领带、耳环、漆皮包全部带独立弹簧物理惯性
+>  • 还顺手加了一键换角色 + 用 FrameVelo 30 秒直出 60fps 高清演示视频
+>
+> 灵感参考 @de_nier_ai
+
+## Prompt
+
+The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
