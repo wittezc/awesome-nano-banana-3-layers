@@ -46,6 +46,32 @@
 - [KaishuShito/tactile-tech-slides](https://github.com/KaishuShito/tactile-tech-slides): Agent skill building tactile 16:9 HTML tech presentation slides with NB3 transparent PNG cutouts.
 - [dominonotesexpert/hd2d-nano-banana-3-pipeline](https://github.com/dominonotesexpert/hd2d-nano-banana-3-pipeline): Pipeline converting single 2D concepts into 5-plane HD-2D scenes for Godot 4 and WebGL2.
 
+## Frequently Asked Questions (Quick Facts)
+
+### How does Nano Banana 3 (`gemini-nano-banana-3`) image layer decomposition work?
+
+Nano Banana 3 decomposes a flat image into 3–6 full-canvas, pixel-aligned RGBA PNG layers ordered back-to-front in Z-order. Layer 0 provides a clean, solid inpainted background, while subsequent layers isolate transparent foreground subjects, effects, or text; setting `thinking_level: "high"` is recommended for accurate occlusion recovery.
+
+### How do I split an anime character into Live2D / VTuber layers with Nano Banana 3?
+
+Generate at 2K resolution with in-place RGBA part splitting—keeping a face base with an ~50px solid neck extension, a separate closed-eye layer, and split bangs/back hair. Community demos extract 10–25+ parts (up to 47 parts) ready for WebGL Live2D rigging. You can turn those split parts into a live avatar with [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).
+
+### How do I generate a true transparent PNG without a fake checkerboard background?
+
+Set the API parameters `response_format.background: "transparent"` and `mime_type: "image/png"`. Never include phrases such as `checkerboard`, `transparent grid`, or `white background` in your prompt, as they cause the model to draw literal grid patterns or leave white edge fringes.
+
+### Can Nano Banana 3 export editable SVG layers or PSD / PPTX files?
+
+Yes—for editable vector graphics, use single-turn `task: "svg_layering"`, which outputs grouped SVG layers with live `<text>` nodes and exact `#HEX` color values. For layered PSD or editable PPTX decks, combine Nano Banana 3 RGBA layers with open-source tools listed above such as `scumble-app/scumble` (PSD) and `BAIKEMARK/happy-figure-edit` (SVG/PPTX).
+
+### What resolution and API cost should I expect for Nano Banana 3 layering?
+
+Nano Banana 3 supports native 1K and 2K generation, plus upscaling up to 4K/8K via `task: "upscale"` without a text prompt. Google announced the same 1K pricing tier as Nano Banana 2.1, while community API benchmarks report ~$0.0336 per 1K image and roughly ~$1 total for a multi-request 17-layer 2K character breakdown.
+
+## SEO Metadata
+
+- [docs/github-seo-metadata.md](./docs/github-seo-metadata.md): GitHub repository topics, social preview metadata, and multilingual SEO keywords
+
 ## Cases
 
 - [@GoogleDeepMind](./cases/googledeepmind-845824.md) [workflow]: GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha b…

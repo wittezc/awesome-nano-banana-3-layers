@@ -1,8 +1,8 @@
-# @javilopen — Poster, E-commerce & Design Layers
+# Nano Banana 3 Layering: Decomposes a product package into transparent layers to select and rotate printed graphics (@javilopen)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
-![@javilopen showcase](../assets/cases/javilopen-440205.jpg)
+![Nano Banana 3 layering showcase: Decomposes a product package into transparent layers to select and rotate printed graphics. (@javilopen)](../assets/cases/javilopen-440205.jpg)
 
 ## Metadata
 
@@ -39,3 +39,9 @@ Decomposes a product package into transparent layers to select and rotate printe
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
 
 Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting).
+
+## Related Nano Banana 3 Layering Cases
+
+- [@TheMattBerman — Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.](./themattberman-187577.md)
+- [@egao_dene — 4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.](./egao-dene-932356.md)
+- [@GoogleDeepMind — GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.](./googledeepmind-845824.md)

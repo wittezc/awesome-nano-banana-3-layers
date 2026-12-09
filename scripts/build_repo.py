@@ -464,9 +464,20 @@ def render_gallery_table(
             cell_parts = ['    <td width="33%" valign="top">']
             if img_src:
                 esc_img = html.escape(img_src, quote=True)
+                alt_prefix = "Nano Banana 3 layer decomposition: "
+                alt_suffix = f" (@{case['author']})"
+                max_desc_budget = max(16, 140 - len(alt_prefix) - len(alt_suffix))
+                alt_desc = truncate_one_line(raw_desc, max_desc_budget)
+                alt_raw = f"{alt_prefix}{alt_desc}{alt_suffix}"
+                esc_alt = html.escape(alt_raw, quote=True)
+                while len(esc_alt) > 140 and max_desc_budget > 12:
+                    max_desc_budget -= 8
+                    alt_desc = truncate_one_line(raw_desc, max_desc_budget)
+                    alt_raw = f"{alt_prefix}{alt_desc}{alt_suffix}"
+                    esc_alt = html.escape(alt_raw, quote=True)
                 cell_parts.append(
                     f'      <a href="./cases/{slug}.md"><img src="{esc_img}" '
-                    f'alt="@{author}" width="100%" /></a><br />'
+                    f'alt="{esc_alt}" width="100%" /></a><br />'
                 )
             cell_parts.append(
                 f'      <strong>@{author}</strong> · {media_icon}{likes_part} '
@@ -495,6 +506,7 @@ def render_readme(
     has_mosaic: bool,
     i18n: dict[str, Any] | None = None,
     recipes_rel: str | None = None,
+    faq_entry: dict[str, Any] | None = None,
 ) -> str:
     tools = sorted(
         ecosystem.get("tools", []),
@@ -520,7 +532,8 @@ def render_readme(
         lines.append('<p align="center">')
         lines.append(
             '  <img src="./assets/_readme/mosaic.jpg" '
-            'alt="Awesome Nano Banana 3 Layers Showcase" width="800" />'
+            'alt="Nano Banana 3 (gemini-nano-banana-3) native image layer decomposition, '
+            'RGBA Live2D rigging, editable SVG, and 3D depth showcase" width="800" />'
         )
         lines.append("</p>")
         lines.append("")
@@ -535,7 +548,8 @@ def render_readme(
         sec_recipes = ui["sec_recipes"]
         sec_refs = ui["sec_refs"]
 
-        lines.append(ui["tagline"])
+        subtitle = (faq_entry or {}).get("seo_subtitle") or ui["tagline"]
+        lines.append(subtitle)
         lines.append("")
 
         # Badges
@@ -558,6 +572,10 @@ def render_readme(
             anchor = slugify_heading(title)
             count = len(grouped[cat["key"]])
             jump_links.append(f"[{title} ({count})](#{anchor})")
+        if faq_entry and faq_entry.get("sec_faq") and faq_entry.get("nav_faq"):
+            jump_links.append(
+                f"[{faq_entry['nav_faq']}](#{slugify_heading(faq_entry['sec_faq'])})"
+            )
         jump_links.append(f"[{ui['nav_docs']}](#{slugify_heading(sec_refs)})")
         lines.append(f"**{ui['quick_jump_label']}** {' · '.join(jump_links)}")
         lines.append("")
@@ -626,6 +644,16 @@ def render_readme(
             lines.append(render_gallery_table(cat_cases, lang=lang_code, i18n=i18n))
             lines.append("")
 
+        # FAQ
+        if faq_entry and faq_entry.get("sec_faq"):
+            lines.append(f"## {faq_entry['sec_faq']}")
+            lines.append("")
+            for item in faq_entry.get("items", []):
+                lines.append(f"### {item['q']}")
+                lines.append("")
+                lines.append(item["a"])
+                lines.append("")
+
         # Official refs
         lines.append(f"## {sec_refs}")
         lines.append("")
@@ -649,7 +677,9 @@ def render_readme(
 
         return "\n".join(lines)
 
-    if is_zh:
+    if faq_entry and faq_entry.get("seo_subtitle"):
+        lines.append(faq_entry["seo_subtitle"])
+    elif is_zh:
         lines.append(
             "精选 **Google Nano Banana 3** 原生分层（RGBA 透明通道、Z-order 拆件、"
             "SVG 分层、深度/法线图与 2.5D/3D 场景）高热度实战案例、开源工具与可复制 Prompt 模板。"
@@ -689,6 +719,10 @@ def render_readme(
         anchor = slugify_heading(title)
         count = len(grouped[cat["key"]])
         jump_links_en_zh.append(f"[{title} ({count})](#{anchor})")
+    if faq_entry and faq_entry.get("sec_faq") and faq_entry.get("nav_faq"):
+        jump_links_en_zh.append(
+            f"[{faq_entry['nav_faq']}](#{slugify_heading(faq_entry['sec_faq'])})"
+        )
     if is_zh:
         jump_links_en_zh.append(f"[Google 官方文档](#{slugify_heading(sec_refs_heading)})")
     else:
@@ -796,6 +830,16 @@ def render_readme(
         lines.append(render_gallery_table(cat_cases, lang=lang_code))
         lines.append("")
 
+    # FAQ
+    if faq_entry and faq_entry.get("sec_faq"):
+        lines.append(f"## {faq_entry['sec_faq']}")
+        lines.append("")
+        for item in faq_entry.get("items", []):
+            lines.append(f"### {item['q']}")
+            lines.append("")
+            lines.append(item["a"])
+            lines.append("")
+
     # Official refs
     lines.append(f"## {sec_refs_heading}")
     lines.append("")
@@ -880,19 +924,39 @@ def reproduce_workflow_line(category: str, recipes_en: list[dict[str, str]]) -> 
 
 
 def render_case_page(
-    case: dict[str, Any], recipes_en: list[dict[str, str]] | None = None
+    case: dict[str, Any],
+    recipes_en: list[dict[str, str]] | None = None,
+    all_cases: list[dict[str, Any]] | None = None,
 ) -> str:
     cat_info = CATEGORY_MAP[case["category"]]
+    raw_title_en = re.sub(
+        r"\s+",
+        " ",
+        (case.get("summary_en") or case["relevance_reason"] or cat_info["en"]),
+    ).strip().rstrip(".")
+    short_title = truncate_one_line(raw_title_en, 120).rstrip(".")
+    lang_backlinks = " · ".join(
+        f"[{entry['label']}](../{entry['readme']})"
+        for entry in LANGUAGES
+        if entry["code"] != "en"
+    )
     lines: list[str] = [
-        f"# @{case['author']} — {cat_info['en']}",
+        f"# Nano Banana 3 Layering: {short_title} (@{case['author']})",
         "",
-        "[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)",
+        f"[← Back to README](../README.md) · {lang_backlinks}",
         "",
     ]
 
     img_src = case_page_image_src(case)
     if img_src:
-        lines.append(f"![@{case['author']} showcase]({img_src})")
+        summary_alt = re.sub(
+            r"\s+",
+            " ",
+            (case.get("summary_en") or case["relevance_reason"] or cat_info["en"]),
+        ).strip()
+        lines.append(
+            f"![Nano Banana 3 layering showcase: {summary_alt} (@{case['author']})]({img_src})"
+        )
         lines.append("")
 
     layer_features = ", ".join(case["recipe"]["layer_features"]) or "—"
@@ -951,6 +1015,31 @@ def render_case_page(
         lines.append(reproduce_workflow_line(case["category"], recipes_en or []))
     lines.append("")
 
+    if all_cases:
+        related = [
+            c
+            for c in all_cases
+            if c["slug"] != case["slug"] and c["category"] == case["category"]
+        ][:3]
+        if len(related) < 3:
+            used_slugs = {case["slug"], *(c["slug"] for c in related)}
+            related.extend(
+                [c for c in all_cases if c["slug"] not in used_slugs][: 3 - len(related)]
+            )
+        if related:
+            lines.append("## Related Nano Banana 3 Layering Cases")
+            lines.append("")
+            for rel in related:
+                rel_summary = re.sub(
+                    r"\s+",
+                    " ",
+                    (rel.get("summary_en") or rel["relevance_reason"] or rel["category"]),
+                ).strip()
+                lines.append(
+                    f"- [@{rel['author']} — {rel_summary}](./{rel['slug']}.md)"
+                )
+            lines.append("")
+
     return "\n".join(lines)
 
 
@@ -993,6 +1082,7 @@ def render_llms_txt(
     cases: list[dict[str, Any]],
     ecosystem: dict[str, Any],
     build_date: str,
+    faq_data: dict[str, Any] | None = None,
 ) -> str:
     tools = sorted(
         ecosystem.get("tools", []),
@@ -1038,6 +1128,24 @@ def render_llms_txt(
         lines.append(
             f"- [{tool.get('full_name', '')}]({tool.get('url', '')}): {tool.get('one_liner_en', '')}"
         )
+    lines.append("")
+
+    en_faq_items = ((faq_data or {}).get("en") or {}).get("items") or []
+    if en_faq_items:
+        lines.append("## Frequently Asked Questions (Quick Facts)")
+        lines.append("")
+        for item in en_faq_items:
+            lines.append(f"### {item['q']}")
+            lines.append("")
+            lines.append(item["a"])
+            lines.append("")
+
+    lines.append("## SEO Metadata")
+    lines.append("")
+    lines.append(
+        "- [docs/github-seo-metadata.md](./docs/github-seo-metadata.md): "
+        "GitHub repository topics, social preview metadata, and multilingual SEO keywords"
+    )
     lines.append("")
 
     lines.append("## Cases")
@@ -1188,6 +1296,7 @@ def main() -> int:
     ecosystem_path = repo_dir / "data" / "ecosystem.json"
     recipes_en_path = repo_dir / "data" / "layering-recipes.md"
     summaries_path = repo_dir / "data" / "summaries.json"
+    faq_path = repo_dir / "data" / "i18n" / "faq.json"
     cases_json_path = repo_dir / "data" / "cases.json"
 
     site_data = load_json(site_json_path)
@@ -1196,6 +1305,7 @@ def main() -> int:
     summaries_map: dict[str, dict[str, str]] = (
         load_json(summaries_path) if summaries_path.is_file() else {}
     )
+    faq_data: dict[str, Any] = load_json(faq_path) if faq_path.is_file() else {}
 
     manifest_path = media_dir / "manifest.json"
     manifest_map: dict[str, dict[str, Any]] = {}
@@ -1228,7 +1338,7 @@ def main() -> int:
 
     expected_files: dict[str, str] = {
         "data/cases.json": render_cases_json(cases, args.date),
-        "llms.txt": render_llms_txt(cases, ecosystem, args.date),
+        "llms.txt": render_llms_txt(cases, ecosystem, args.date, faq_data=faq_data),
     }
     for entry in LANGUAGES:
         code = entry["code"]
@@ -1249,10 +1359,11 @@ def main() -> int:
             has_mosaic,
             i18n=i18n_data,
             recipes_rel=entry["recipes"],
+            faq_entry=faq_data.get(code),
         )
     for case in cases:
         expected_files[f"cases/{case['slug']}.md"] = render_case_page(
-            case, recipes_en=recipes_en
+            case, recipes_en=recipes_en, all_cases=cases
         )
 
     expected_asset_names = {

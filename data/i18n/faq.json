@@ -1,0 +1,191 @@
+{
+  "en": {
+    "sec_faq": "Frequently Asked Questions (FAQ)",
+    "nav_faq": "FAQ",
+    "seo_subtitle": "Discover how Google Nano Banana 3 (`gemini-nano-banana-3`) powers native image layer decomposition, pixel-aligned transparent RGBA PNG extraction, and editable SVG generation. Explore curated workflows, API parameters, and Live2D character rigging breakdowns from the community.",
+    "items": [
+      {
+        "q": "How does Nano Banana 3 (`gemini-nano-banana-3`) image layer decomposition work?",
+        "a": "Nano Banana 3 decomposes a flat image into 3–6 full-canvas, pixel-aligned RGBA PNG layers ordered back-to-front in Z-order. Layer 0 provides a clean, solid inpainted background, while subsequent layers isolate transparent foreground subjects, effects, or text; setting `thinking_level: \"high\"` is recommended for accurate occlusion recovery."
+      },
+      {
+        "q": "How do I split an anime character into Live2D / VTuber layers with Nano Banana 3?",
+        "a": "Generate at 2K resolution with in-place RGBA part splitting—keeping a face base with an ~50px solid neck extension, a separate closed-eye layer, and split bangs/back hair. Community demos extract 10–25+ parts (up to 47 parts) ready for WebGL Live2D rigging. You can turn those split parts into a live avatar with [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) or [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)."
+      },
+      {
+        "q": "How do I generate a true transparent PNG without a fake checkerboard background?",
+        "a": "Set the API parameters `response_format.background: \"transparent\"` and `mime_type: \"image/png\"`. Never include phrases such as `checkerboard`, `transparent grid`, or `white background` in your prompt, as they cause the model to draw literal grid patterns or leave white edge fringes."
+      },
+      {
+        "q": "Can Nano Banana 3 export editable SVG layers or PSD / PPTX files?",
+        "a": "Yes—for editable vector graphics, use single-turn `task: \"svg_layering\"`, which outputs grouped SVG layers with live `<text>` nodes and exact `#HEX` color values. For layered PSD or editable PPTX decks, combine Nano Banana 3 RGBA layers with open-source tools listed above such as `scumble-app/scumble` (PSD) and `BAIKEMARK/happy-figure-edit` (SVG/PPTX)."
+      },
+      {
+        "q": "What resolution and API cost should I expect for Nano Banana 3 layering?",
+        "a": "Nano Banana 3 supports native 1K and 2K generation, plus upscaling up to 4K/8K via `task: \"upscale\"` without a text prompt. Google announced the same 1K pricing tier as Nano Banana 2.1, while community API benchmarks report ~$0.0336 per 1K image and roughly ~$1 total for a multi-request 17-layer 2K character breakdown."
+      }
+    ]
+  },
+  "zh-CN": {
+    "sec_faq": "常见问题（FAQ）",
+    "nav_faq": "常见问题",
+    "seo_subtitle": "了解 Google Nano Banana 3（`gemini-nano-banana-3`）如何实现 AI 原生拆图层、像素对齐的透明底 PNG（RGBA）提取与可编辑 SVG 导出。汇集社区实测的 Live2D 拆件工作流、API 参数配置与开源工具。",
+    "items": [
+      {
+        "q": "Nano Banana 3（`gemini-nano-banana-3`）是如何实现图片拆图层的？",
+        "a": "它能将单张平面图像按从后到前的 Z-order 拆分为 3–6 个全画布像素对齐的 RGBA PNG 图层：Layer 0 为完整补全的纯色/实底背景，前景主体、装饰与文字则分别位于独立透明图层。官方与社区均建议开启 `thinking_level: \"high\"` 以提升遮挡区域补全精度。"
+      },
+      {
+        "q": "如何用 Nano Banana 3 对二次元角色进行 Live2D / VTuber 拆件？",
+        "a": "建议使用 2K 分辨率进行原位 RGBA 部件拆分，例如保留带约 50px 实色颈部延伸的脸部基底、独立的闭眼图层以及拆分后的前发与后发。社区实测可拆出 10–25+ 个部件（最高达 47 个部件）用于 WebGL Live2D 绑定。拆好件后，可直接使用 [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) 或 [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) 制作可动虚拟形象。"
+      },
+      {
+        "q": "怎样生成真正的透明底 PNG，避免出现假棋盘格背景？",
+        "a": "请在 API 参数中设置 `response_format.background: \"transparent\"` 与 `mime_type: \"image/png\"`。切勿在提示词中写入 `checkerboard`、`transparent grid` 或 `white background` 等字样，否则模型会直接画出棋盘格图案或产生白边残留。"
+      },
+      {
+        "q": "Nano Banana 3 支持导出可编辑的 SVG 图层或 PSD / PPTX 文件吗？",
+        "a": "支持直接导出可编辑 SVG：通过单轮调用 `task: \"svg_layering\"`，即可输出带分组图层、可编辑 `<text>` 节点与精确 `#HEX` 色值的 SVG。若需分层 PSD 或可编辑 PPTX 演示文稿，可将 NB3 输出的 RGBA 图层配合上文收录的开源工具 `scumble-app/scumble`（PSD）与 `BAIKEMARK/happy-figure-edit`（SVG/PPTX）使用。"
+      },
+      {
+        "q": "Nano Banana 3 拆图层的分辨率规格和 API 成本大概是多少？",
+        "a": "支持原生 1K 与 2K 生成，并可通过无文本提示词的 `task: \"upscale\"` 放大至 4K/8K。Google 公布的 1K 定价档位与 Nano Banana 2.1 持平；社区 API 实测基准显示，单张 1K 图像约 $0.0336，一套多请求 17 层 2K 角色拆件总成本约 $1。"
+      }
+    ]
+  },
+  "ja": {
+    "sec_faq": "よくある質問（FAQ）",
+    "nav_faq": "よくある質問",
+    "seo_subtitle": "Google Nano Banana 3（`gemini-nano-banana-3`）によるネイティブな画像レイヤー分割、ピクセル単位で一致した透過 PNG（RGBA）抽出、編集可能な SVG 生成を詳しく解説。コミュニティ検証済みの Live2D パーツ分けレシピや API 設定をまとめています。",
+    "items": [
+      {
+        "q": "Nano Banana 3（`gemini-nano-banana-3`）の画像レイヤー分割はどのような仕組みですか？",
+        "a": "1枚のフラットな画像を、背面から前面への Z オーダーに沿って 3〜6 枚のフルキャンバス・ピクセル整合済み RGBA PNG レイヤーに分解します。Layer 0 が補完済みの実体背景となり、前景の被写体やテキストが透過レイヤーとして分離されます。オクルージョン補完の精度を高めるため、`thinking_level: \"high\"` の指定が推奨されています。"
+      },
+      {
+        "q": "Nano Banana 3 でアニメキャラクターを Live2D / VTuber 用にパーツ分けするにはどうすればよいですか？",
+        "a": "2K 解像度でインプレイス（元の位置のまま）の RGBA パーツ分割を行います。約 50px の塗りつぶし首延長を含む顔ベース、独立した閉じ目レイヤー、前髪・後ろ髪などを分離でき、コミュニティのデモでは WebGL Live2D リギング向けに 10〜25+ パーツ（最大 47 パーツ）の分割実績があります。分割したパーツは [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) や [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) ですぐに動くアバターにできます。"
+      },
+      {
+        "q": "偽の市松模様（チェッカーボード）背景ではなく、本物の透過 PNG を生成する方法は？",
+        "a": "API パラメータで `response_format.background: \"transparent\"` と `mime_type: \"image/png\"` を指定してください。プロンプト内に `checkerboard`、`transparent grid`、`white background` などの語句を書くと、背景に格子模様が描かれたり白いフチが残ったりするため厳禁です。"
+      },
+      {
+        "q": "Nano Banana 3 は編集可能な SVG レイヤーや PSD / PPTX ファイルを出力できますか？",
+        "a": "編集可能な SVG については、シングルターンの `task: \"svg_layering\"` でグループ化された SVG レイヤー（編集可能な `<text>` ノードと正確な `#HEX` カラー付き）を直接生成できます。PSD や編集可能な PPTX を作成する場合は、NB3 の RGBA レイヤーを上記掲載の `scumble-app/scumble`（PSD）や `BAIKEMARK/happy-figure-edit`（SVG/PPTX）などの OSS と組み合わせて利用します。"
+      },
+      {
+        "q": "Nano Banana 3 のレイヤー分割における解像度と API コストの目安は？",
+        "a": "ネイティブ 1K・2K 生成に加え、テキストプロンプトなしの `task: \"upscale\"` による最大 4K/8K へのアップスケールに対応しています。Google の発表では 1K の価格帯は Nano Banana 2.1 と同一で、コミュニティの API ベンチマークでは 1K 画像 1 枚あたり約 $0.0336、複数リクエストを使う 17 レイヤーの 2K キャラクター分解全体で約 $1 と報告されています。"
+      }
+    ]
+  },
+  "ko": {
+    "sec_faq": "자주 묻는 질문 (FAQ)",
+    "nav_faq": "FAQ",
+    "seo_subtitle": "Google Nano Banana 3(`gemini-nano-banana-3`)의 네이티브 이미지 레이어 분리, 픽셀 정렬 투명 PNG(RGBA) 추출 및 편집 가능한 SVG 생성 방법을 확인하세요. 커뮤니티에서 검증된 Live2D 파츠 분리 워크플로우와 API 설정을 정리했습니다.",
+    "items": [
+      {
+        "q": "Nano Banana 3(`gemini-nano-banana-3`)의 이미지 레이어 분리는 어떻게 작동하나요?",
+        "a": "단일 평면 이미지를 뒤에서 앞 순서(Z-order)로 정렬된 3~6개의 전체 캔버스 픽셀 정렬 RGBA PNG 레이어로 분해합니다. Layer 0은 인페인팅으로 채워진 불투명 배경이며, 이후 레이어에 투명 배경의 전경 피사체와 텍스트가 분리됩니다. 가려진 영역 복원 품질을 높이기 위해 `thinking_level: \"high\"` 설정이 권장됩니다."
+      },
+      {
+        "q": "Nano Banana 3로 애니메이션 캐릭터를 Live2D / VTuber 파츠로 나누려면 어떻게 하나요?",
+        "a": "2K 해상도에서 제자리(in-place) RGBA 파츠 분리를 사용하세요(약 50px의 불투명 목 연장부가 포함된 얼굴 베이스, 별도의 감은 눈 레이어, 앞머리/뒷머리 분리). 커뮤니티 데모에서는 WebGL Live2D 리깅을 위해 10~25개 이상(최대 47개 파츠)으로 분리한 사례가 있습니다. 분리한 파츠는 [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) 또는 [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)에서 바로 아바타로 만들 수 있습니다."
+      },
+      {
+        "q": "가짜 체커보드 배경 없이 진짜 투명 PNG를 생성하려면 어떻게 해야 하나요?",
+        "a": "API 파라미터에 `response_format.background: \"transparent\"` 및 `mime_type: \"image/png\"`를 설정하세요. 프롬프트에 `checkerboard`, `transparent grid`, `white background` 같은 단어를 넣으면 모델이 격자 무늬를 직접 그리거나 흰색 테두리가 남으므로 절대 사용하지 마세요."
+      },
+      {
+        "q": "Nano Banana 3에서 편집 가능한 SVG 레이어나 PSD / PPTX 파일을 내보낼 수 있나요?",
+        "a": "네, 편집 가능한 SVG는 단일 턴 `task: \"svg_layering\"`을 통해 그룹화된 SVG 레이어, 편집 가능한 `<text>` 노드, 정확한 `#HEX` 색상으로 출력할 수 있습니다. PSD 또는 편집 가능한 PPTX 슬라이드가 필요하다면 NB3 RGBA 레이어를 위 목록의 `scumble-app/scumble`(PSD) 및 `BAIKEMARK/happy-figure-edit`(SVG/PPTX) 같은 오픈소스 도구와 함께 사용하세요."
+      },
+      {
+        "q": "Nano Banana 3 레이어 분리 작업의 지원 해상도와 API 비용은 어느 정도인가요?",
+        "a": "네이티브 1K 및 2K 생성을 지원하며, 텍스트 프롬프트 없이 `task: \"upscale\"`로 최대 4K/8K까지 업스케일링할 수 있습니다. Google은 1K 가격 등급이 Nano Banana 2.1과 동일하다고 발표했으며, 커뮤니티 API 벤치마크 기준 1K 이미지당 약 $0.0336, 다중 요청 기반 17레이어 2K 캐릭터 분해 전체 비용은 약 $1 수준으로 보고되었습니다."
+      }
+    ]
+  },
+  "es": {
+    "sec_faq": "Preguntas frecuentes (FAQ)",
+    "nav_faq": "FAQ",
+    "seo_subtitle": "Descubre cómo Google Nano Banana 3 (`gemini-nano-banana-3`) realiza la descomposición nativa de capas, extracción de PNG transparente RGBA alineado al píxel y exportación a SVG editable. Explora flujos de trabajo de la comunidad para rigging de personajes Live2D y parámetros de API.",
+    "items": [
+      {
+        "q": "¿Cómo funciona la descomposición de imágenes en capas con Nano Banana 3 (`gemini-nano-banana-3`)?",
+        "a": "Divide una imagen plana en 3 a 6 capas PNG RGBA de lienzo completo, alineadas al píxel y ordenadas en eje Z de atrás hacia adelante: la Capa 0 contiene el fondo sólido restaurado por inpainting y las capas superiores aíslan sujetos y texto con transparencia. Se recomienda activar `thinking_level: \"high\"` para una mejor reconstrucción de oclusiones."
+      },
+      {
+        "q": "¿Cómo puedo separar un personaje de anime en capas para Live2D / VTuber con Nano Banana 3?",
+        "a": "Usa resolución 2K con división de piezas RGBA en su posición original (base del rostro con una extensión sólida de cuello de ~50px, capa separada de ojos cerrados y flequillo/cabello trasero divididos). Las demos de la comunidad logran entre 10 y 25+ piezas (hasta 47 partes) listas para rigging WebGL Live2D. Puedes animar esas piezas fácilmente con [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) y [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)."
+      },
+      {
+        "q": "¿Cómo genero un PNG transparente real sin un falso fondo de cuadrícula (checkerboard)?",
+        "a": "Configura los parámetros de la API `response_format.background: \"transparent\"` y `mime_type: \"image/png\"`. Nunca incluyas términos como `checkerboard`, `transparent grid` o `white background` en el prompt, ya que provocan que el modelo dibuje cuadrículas falsas o deje halos blancos en los bordes."
+      },
+      {
+        "q": "¿Puede Nano Banana 3 exportar capas SVG editables o archivos PSD / PPTX?",
+        "a": "Sí en el caso de SVG editables, mediante una llamada de un solo turno con `task: \"svg_layering\"` (genera capas SVG agrupadas con nodos `<text>` editables y colores `#HEX` exactos). Para archivos PSD o presentaciones PPTX editables, combina las capas RGBA de NB3 con herramientas open-source listadas arriba como `scumble-app/scumble` (PSD) y `BAIKEMARK/happy-figure-edit` (SVG/PPTX)."
+      },
+      {
+        "q": "¿Qué resolución y costo de API debo esperar al separar capas con Nano Banana 3?",
+        "a": "Ofrece generación nativa en 1K y 2K con escalado hasta 4K/8K mediante `task: \"upscale\"` sin prompt de texto. Google anunció el mismo nivel de precios en 1K que Nano Banana 2.1; las pruebas de API de la comunidad reportan ~$0.0336 por imagen 1K y alrededor de ~$1 en total para un desglose multipetición de personaje 2K en 17 capas."
+      }
+    ]
+  },
+  "fr": {
+    "sec_faq": "Foire aux questions (FAQ)",
+    "nav_faq": "FAQ",
+    "seo_subtitle": "Découvrez comment Google Nano Banana 3 (`gemini-nano-banana-3`) assure la décomposition native en calques, l'extraction de PNG transparent RGBA aligné au pixel et l'export SVG éditable. Retrouvez les workflows de découpage Live2D et paramètres API validés par la communauté.",
+    "items": [
+      {
+        "q": "Comment fonctionne la décomposition d'image en calques avec Nano Banana 3 (`gemini-nano-banana-3`) ?",
+        "a": "Il sépare une image plate en 3 à 6 calques PNG RGBA plein format, alignés au pixel et ordonnés en Z de l'arrière vers l'avant : le calque 0 fournit un arrière-plan plein reconstitué par inpainting, tandis que les calques suivants isolent les sujets et textes sur fond transparent. L'option `thinking_level: \"high\"` est recommandée."
+      },
+      {
+        "q": "Comment découper un personnage anime en calques Live2D / VTuber avec Nano Banana 3 ?",
+        "a": "Utilisez la résolution 2K avec un découpage de pièces RGBA sur place (base du visage avec une extension de cou pleine d'environ 50px, calque séparé pour les yeux fermés, frange et cheveux arrière distincts). Les démos communautaires extraient 10 à 25+ pièces (jusqu'à 47 éléments) prêtes pour le rigging WebGL Live2D. Transformez ensuite ces calques en avatar avec [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) ou [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers)."
+      },
+      {
+        "q": "Comment générer un vrai PNG transparent sans faux damier en arrière-plan ?",
+        "a": "Définissez les paramètres API `response_format.background: \"transparent\"` et `mime_type: \"image/png\"`. N'écrivez jamais de mots comme `checkerboard`, `transparent grid` ou `white background` dans votre prompt, sous peine de voir apparaître un damier dessiné ou des franges blanches."
+      },
+      {
+        "q": "Nano Banana 3 peut-il exporter des calques SVG éditables ou des fichiers PSD / PPTX ?",
+        "a": "Oui pour les SVG éditables via un appel unique `task: \"svg_layering\"` (produisant des calques SVG groupés avec des nœuds `<text>` modifiables et des couleurs `#HEX` exactes). Pour obtenir un PSD ou un PPTX éditable, associez les calques RGBA de NB3 aux outils open-source listés plus haut tels que `scumble-app/scumble` (PSD) et `BAIKEMARK/happy-figure-edit` (SVG/PPTX)."
+      },
+      {
+        "q": "Quelles résolutions et quel coût API prévoir pour la séparation de calques Nano Banana 3 ?",
+        "a": "Le modèle gère la génération native en 1K et 2K, avec mise à l'échelle jusqu'en 4K/8K via `task: \"upscale\"` sans prompt textuel. Google a annoncé la même grille tarifaire 1K que Nano Banana 2.1 ; les benchmarks communautaires relèvent environ ~$0.0336 par image 1K et ~$1 au total pour un découpage multi-requêtes en 17 calques 2K."
+      }
+    ]
+  },
+  "de": {
+    "sec_faq": "Häufig gestellte Fragen (FAQ)",
+    "nav_faq": "FAQ",
+    "seo_subtitle": "Erfahren Sie, wie Google Nano Banana 3 (`gemini-nano-banana-3`) native Ebenenzerlegung, pixelgenaue transparente RGBA-PNG-Extraktion und editierbare SVG-Ebenen ermöglicht. Entdecken Sie erprobte Live2D-Character-Workflows und API-Einstellungen aus der Community.",
+    "items": [
+      {
+        "q": "Wie funktioniert die Ebenenzerlegung von Bildern mit Nano Banana 3 (`gemini-nano-banana-3`)?",
+        "a": "Ein flaches Bild wird in 3 bis 6 pixelgenau ausgerichtete RGBA-PNG-Ebenen in voller Leinwandgröße zerlegt, sortiert in Z-Reihenfolge von hinten nach vorn (Ebene 0 als sauber per Inpainting ergänzter Hintergrund, darüber transparente Vordergrundobjekte und Texte). Für optimale Ergebnisse empfiehlt sich `thinking_level: \"high\"`."
+      },
+      {
+        "q": "Wie teile ich eine Anime-Figur mit Nano Banana 3 in Live2D- / VTuber-Ebenen auf?",
+        "a": "Nutzen Sie die 2K-Auflösung mit positionsgetreuer RGBA-Teilezerlegung (Gesichtsbasis mit ~50px solider Halsverlängerung, separate Ebene für geschlossene Augen sowie getrennter Pony und Hinterkopf-Haare). Community-Demos zerlegen 10–25+ Teile (bis zu 47 Einzelteile) für WebGL-Live2D-Rigging. Ihre fertigen Teile lassen sich direkt mit [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) und [PNGTuber Maker](https://makevtuber.com/pngtuber?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers) animieren."
+      },
+      {
+        "q": "Wie erzeuge ich ein echtes transparentes PNG ohne falsches Schachbrettmuster?",
+        "a": "Setzen Sie die API-Parameter `response_format.background: \"transparent\"` und `mime_type: \"image/png\"`. Verwenden Sie im Prompt niemals Begriffe wie `checkerboard`, `transparent grid` oder `white background`, da das Modell sonst sichtbare Raster zeichnet oder weiße Ränder hinterlässt."
+      },
+      {
+        "q": "Kann Nano Banana 3 editierbare SVG-Ebenen oder PSD- / PPTX-Dateien exportieren?",
+        "a": "Für editierbare Vektorgrafiken nutzen Sie `task: \"svg_layering\"` in einem Durchgang (liefert gruppierte SVG-Ebenen mit echten `<text>`-Knoten und exakten `#HEX`-Farbwerten). Für PSD- oder bearbeitbare PPTX-Dateien kombinieren Sie die RGBA-Ebenen von NB3 mit den oben genannten Open-Source-Tools wie `scumble-app/scumble` (PSD) und `BAIKEMARK/happy-figure-edit` (SVG/PPTX)."
+      },
+      {
+        "q": "Welche Auflösung und API-Kosten sind bei der Ebenenzerlegung mit Nano Banana 3 zu erwarten?",
+        "a": "Unterstützt werden native 1K- und 2K-Generierung sowie Upscaling auf bis zu 4K/8K über `task: \"upscale\"` ohne Text-Prompt. Google hat für 1K dieselbe Preisstufe wie bei Nano Banana 2.1 angekündigt; Community-API-Benchmarks nennen ~$0.0336 pro 1K-Bild und rund ~$1 gesamt für eine mehrstufige 2K-Charakterzerlegung in 17 Ebenen."
+      }
+    ]
+  }
+}

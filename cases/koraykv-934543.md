@@ -1,8 +1,8 @@
-# @koraykv — 2.5D, 3D Scenes & Game Environments
+# Nano Banana 3 Layering: Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering (@koraykv)
 
-[← Back to README](../README.md) · [简体中文](../README.zh-CN.md)
+[← Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Español](../README.es.md) · [Français](../README.fr.md) · [Deutsch](../README.de.md)
 
-![@koraykv showcase](../assets/cases/koraykv-934543.jpg)
+![Nano Banana 3 layering showcase: Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering. (@koraykv)](../assets/cases/koraykv-934543.jpg)
 
 ## Metadata
 
@@ -36,3 +36,9 @@ Separates a park scene into 5 depth layers for arch isolation, relighting, and d
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
 
 Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).
+
+## Related Nano Banana 3 Layering Cases
+
+- [@nateherk — Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.](./nateherk-121108.md)
+- [@sunset_evm — Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.](./sunset-evm-609756.md)
+- [@davidpham_vh — Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.](./davidpham-vh-558372.md)
