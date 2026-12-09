@@ -17,7 +17,9 @@
 
 ## Summary
 
-展示团队基于 Nano Banana 3 构建的交互式演示，将华盛顿广场公园拆分为 5 个深度图层并支持重光与深度排序。
+Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.
+
+将公园场景拆为 5 个深度图层，支持孤立拱门重打光与调整前后遮挡顺序。
 
 ## Original Post
 
@@ -32,3 +34,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

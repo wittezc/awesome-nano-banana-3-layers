@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用 Nano Banana 3 原生 RGBA 拆层与纯 WebGL 将角色设定图做成开源双幕交互网页，实现 Live2D 物理互动与 9 层 3D 切片透视。
+Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.
+
+开源纯 WebGL 网页，用原生 RGBA 拆层实现 Live2D 互动与 9 层 3D 切片展开。
 
 ## Original Post
 
@@ -35,3 +37,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

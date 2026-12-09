@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者使用 Nano Banana 3 parallax skill 制作多层透明图像视差场景的实测作品
+Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.
+
+使用 NB3 视差工作流将场景拆分为多张独立透明图层，制作多层视差效果。
 
 ## Original Post
 
@@ -29,3 +31,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

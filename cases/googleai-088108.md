@@ -17,7 +17,9 @@
 
 ## Summary
 
-GoogleAI 官方长推与演示视频，系统展示扁平图拆层补全、透明背景、可编辑 SVG、HEX/字体控制及多轮编辑。
+Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.
+
+将扁平图拆为背景、物体与文字层并自动补全遮挡，支持透明底、SVG 及 HEX 字体控制。
 
 ## Original Post
 
@@ -39,3 +41,5 @@ GoogleAI 官方长推与演示视频，系统展示扁平图拆层补全、透�
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

@@ -17,7 +17,9 @@
 
 ## Summary
 
-展示 Nano Banana 3 拆解图层与透明通道、直接选中并旋转编辑包装袋印刷图形的演示视频。
+Decomposes a product package into transparent layers to select and rotate printed graphics.
+
+将包装袋图像拆为带透明通道的独立图层，直接选中并旋转编辑印刷图形。
 
 ## Original Post
 
@@ -35,3 +37,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting).

@@ -17,7 +17,9 @@
 
 ## Summary
 
-Demonstrates NB3 scribble-guided layered image editing by circling the sky around a Ferris wheel with handwritten '改成雨天' instructions.
+Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.
+
+在摩天轮天空手写圈画「改成雨天」草图指令，完成精准局部图层重绘。
 
 ## Original Post
 
@@ -28,3 +30,5 @@ Demonstrates NB3 scribble-guided layered image editing by circling the sky aroun
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

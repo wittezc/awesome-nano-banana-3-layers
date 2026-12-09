@@ -17,7 +17,9 @@
 
 ## Summary
 
-用《神奈川冲浪里》横评四个模型拆 7 层效果，实测仅 Nano Banana 3 成功输出 7 张 2K 原生透明底 PNG 图层。
+Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.
+
+用《神奈川冲浪里》横评四款模型拆 7 层，仅 NB3 一次输出 7 张 2K 原生透明底 PNG。
 
 ## Original Post
 
@@ -37,3 +39,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

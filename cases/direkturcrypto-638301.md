@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用免费 Gemini 账号实测 NB3 局部改摩托车颜色、保持字体改标题及导出透明 PNG 分层海报，并附分层效果图。
+Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).
+
+免费版实测局部改摩托车配色、保留字体改标题，并导出镂空透明 PNG 分层海报。
 
 ## Original Post
 
@@ -36,3 +38,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

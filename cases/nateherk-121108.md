@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用 NB3 将单张产品图拆分为多层，再结合 Claude 制作出带有滚动视差的网页设计实测演示。
+Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.
+
+将单张产品图拆为多层并由 Claude 排布到不同景深平面，实现网页滚动视差。
 
 ## Original Post
 
@@ -32,3 +34,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

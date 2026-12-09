@@ -1,0 +1,154 @@
+{
+  "googledeepmind-845824": {
+    "en": "GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.",
+    "zh": "GoogleDeepMind 官方发布演示，支持点选隔离对象、场景拆层与生成透明背景。"
+  },
+  "googleai-088108": {
+    "en": "Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.",
+    "zh": "将扁平图拆为背景、物体与文字层并自动补全遮挡，支持透明底、SVG 及 HEX 字体控制。"
+  },
+  "rickye55-047455": {
+    "en": "Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.",
+    "zh": "2 次 API 请求约 $1、3 分钟将人物拆为 17 个图层，用于 2.5D 自动绑骨。"
+  },
+  "koraykv-934543": {
+    "en": "Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.",
+    "zh": "将公园场景拆为 5 个深度图层，支持孤立拱门重打光与调整前后遮挡顺序。"
+  },
+  "googledevs-170655": {
+    "en": "Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.",
+    "zh": "介绍图层拆解补全、空间遮罩与实时 SVG，并演示草图多轮转 Blender 3D 打印台灯。"
+  },
+  "higgsfield-858828": {
+    "en": "Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.",
+    "zh": "Higgsfield 接入演示，支持图层拆解、遮罩透明、HEX 改色字体编辑与 8K 超分。"
+  },
+  "iamai-omni-592842": {
+    "en": "KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.",
+    "zh": "开源工具 KomaRig 将插画拆为 10 个透明 RGBA 部件并补全遮挡，直出 Live2D。"
+  },
+  "javilopen-440205": {
+    "en": "Decomposes a product package into transparent layers to select and rotate printed graphics.",
+    "zh": "将包装袋图像拆为带透明通道的独立图层，直接选中并旋转编辑印刷图形。"
+  },
+  "sonic0828-856208": {
+    "en": "Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Antigravity.",
+    "zh": "NB3 将二次元立绘拆为独立部件，在 Antigravity 中组装为 165 FPS Live2D。"
+  },
+  "photonstorm-390559": {
+    "en": "475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.",
+    "zh": "475 项游戏美术实测：单次拆出 20 个补全透明图层、分层 SVG、硬遮罩及 3D 贴图重绘。"
+  },
+  "misakagogogo-179347": {
+    "en": "Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.",
+    "zh": "从单张立绘拆出 47 个像素对齐部件，在无 SDK 的 WebGL2 工作室中驱动物理与面捕。"
+  },
+  "momotomo1-584113": {
+    "en": "Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.",
+    "zh": "API 洋红底生成 14 个零件，抠像合成 18 层 Live2D PSD 并用 Python 驱动。"
+  },
+  "lloydhightower-540252": {
+    "en": "Converts a flat football photo into pixel-aligned transparent layers with clean background fill.",
+    "zh": "将单张旧橄榄球照片拆分为像素对齐的透明 PNG 图层，并自动补全干净背景。"
+  },
+  "googlecloudtech-866778": {
+    "en": "Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.",
+    "zh": "Google Cloud API 开发指南，展示三层 SVG 拆解、透明背景与遮罩局部编辑。"
+  },
+  "nateherk-121108": {
+    "en": "Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.",
+    "zh": "将单张产品图拆为多层并由 Claude 排布到不同景深平面，实现网页滚动视差。"
+  },
+  "nikhilbhima-375457": {
+    "en": "Splits a Tokyo street scene into isolated object layers with transparent backgrounds.",
+    "zh": "将东京街景拆分为带透明背景的独立物体图层，可在画面中拆解整条街道。"
+  },
+  "kristofcreative-081189": {
+    "en": "Generates an image and runs \"convert to layers\" inside the editor for multi-layer separation.",
+    "zh": "先生成图像再执行「convert to layers」，在编辑器中拆分为可编辑多图层。"
+  },
+  "chanduthota-686676": {
+    "en": "Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.",
+    "zh": "将图像分层与单元素编辑集成进 Google Pics、Docs、Slides 和 Drive。"
+  },
+  "themattberman-187577": {
+    "en": "Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.",
+    "zh": "将广告平面图拆分为可拖拽的 Figma 图层树，含人物、气泡、商品与重建背景。"
+  },
+  "sunset-evm-609756": {
+    "en": "Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.",
+    "zh": "生成像素对齐的图层、深度图与法线图，结合 Neon 实现浏览器 60fps 实时光追重打光。"
+  },
+  "crlaze-979384": {
+    "en": "12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and layered SVG.",
+    "zh": "汇总 12 项能力：3–6 层对齐 PNG 拆层、透明抠图、硬遮罩、深度图与分层 SVG。"
+  },
+  "direkturcrypto-638301": {
+    "en": "Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).",
+    "zh": "免费版实测局部改摩托车配色、保留字体改标题，并导出镂空透明 PNG 分层海报。"
+  },
+  "jackwoth98-064309": {
+    "en": "Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and layered SVGs.",
+    "zh": "演示原生透明通道、图层拆解、物体抠图、硬遮罩编辑与可编辑分层 SVG 能力。"
+  },
+  "tetumemo-809204": {
+    "en": "Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).",
+    "zh": "免 API 与 Antigravity，仅靠 Gemini Task 拆层将猫娘立绘转为 Live2D。"
+  },
+  "kumi0708-505825": {
+    "en": "Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics (no SDK).",
+    "zh": "不用 Live2D SDK，用 NB3 拆层配合 FFT 定位、WebGL 网格变形与弹簧物理驱动立绘。"
+  },
+  "jangxiin-521376": {
+    "en": "Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.",
+    "zh": "在摩天轮天空手写圈画「改成雨天」草图指令，完成精准局部图层重绘。"
+  },
+  "geekcatx-843025": {
+    "en": "Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.",
+    "zh": "将立绘拆为 16 层零件，做出带 Stencil 眼罩与弹簧物理的 120 FPS WebGL 查看器。"
+  },
+  "direkturcrypto-187637": {
+    "en": "2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers.",
+    "zh": "2 分钟教程：免费版拆解海报为透明 PNG 图层，并保持原字体改标题与局部改色。"
+  },
+  "evanpunk2077-846843": {
+    "en": "Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interactive web rig.",
+    "zh": "零手工修图，自动拆解大肥鱼立绘图层并补全遮挡，生成带视线追踪与物理晃动的网页 Live2D。"
+  },
+  "yangleiocx3-987061": {
+    "en": "Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.",
+    "zh": "用《神奈川冲浪里》横评四款模型拆 7 层，仅 NB3 一次输出 7 张 2K 原生透明底 PNG。"
+  },
+  "jaciezyt-415445": {
+    "en": "Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.",
+    "zh": "单文件 SVG 含 6 张 1024px Z 轴透明 RGBA 图层，跑通 2.5D 转头与表情。"
+  },
+  "qlovedudu-988608": {
+    "en": "Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.",
+    "zh": "开源纯 WebGL 网页，用原生 RGBA 拆层实现 Live2D 互动与 9 层 3D 切片展开。"
+  },
+  "davidpham-vh-558372": {
+    "en": "Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.",
+    "zh": "使用 NB3 视差工作流将场景拆分为多张独立透明图层，制作多层视差效果。"
+  },
+  "survivors492814-725915": {
+    "en": "NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale, and layered SVG.",
+    "zh": "NB3 搭配 Neon 演示一键拆解独立图层、补全遮挡背景、局部重绘与可编辑分层 SVG。"
+  },
+  "densitylucky-828657": {
+    "en": "Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).",
+    "zh": "照片转 1024×256 RGBA 4 帧精灵图与 JSON 图集，1K 单张约 $0.0336。"
+  },
+  "dextune-609663": {
+    "en": "Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.",
+    "zh": "开源入门代码库（TS/Python/REST），提供图层拆解、分层 SVG、硬遮罩与 8K 放大示例。"
+  },
+  "egao-dene-932356": {
+    "en": "4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.",
+    "zh": "4 轮实测：精准锁色并守住 1817×2272 Figma 透明层坐标，但 GIF 降至 360p。"
+  },
+  "alpha-cat-726773": {
+    "en": "Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers.",
+    "zh": "制作分层 3D 推镜视频，呈现推镜过程中前景逐渐虚化的分层景深效果。"
+  }
+}

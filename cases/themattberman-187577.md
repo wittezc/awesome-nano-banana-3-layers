@@ -17,7 +17,9 @@
 
 ## Summary
 
-展示 NB3 将广告平面图拆分为完整可拖拽的 Figma 图层树（含气泡、人物、商品袋、重建背景等）。
+Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.
+
+将广告平面图拆分为可拖拽的 Figma 图层树，含人物、气泡、商品与重建背景。
 
 ## Original Post
 
@@ -30,3 +32,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting).

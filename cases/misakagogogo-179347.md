@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者使用 Nano Banana 3 从单张角色立绘拆出 47 个原生 RGBA 部件，并在自研 WebGL2 Live2D Studio 中实现实时面捕与物理驱动。
+Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.
+
+从单张立绘拆出 47 个像素对齐部件，在无 SDK 的 WebGL2 工作室中驱动物理与面捕。
 
 ## Original Post
 
@@ -26,3 +28,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

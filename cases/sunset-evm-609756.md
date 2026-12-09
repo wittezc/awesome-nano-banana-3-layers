@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用 NB3 像素级生成照片、图层、深度图与法线图，并在浏览器中实现 60fps 实时光线追踪重打光演示。
+Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.
+
+生成像素对齐的图层、深度图与法线图，结合 Neon 实现浏览器 60fps 实时光追重打光。
 
 ## Original Post
 
@@ -28,3 +30,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

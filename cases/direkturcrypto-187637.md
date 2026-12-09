@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者发布 2 分钟视频教程，演示从打开 Google 到用 NB3 将海报拆解为多层及透明 PNG 的全过程。
+2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers.
+
+2 分钟教程：免费版拆解海报为透明 PNG 图层，并保持原字体改标题与局部改色。
 
 ## Original Post
 
@@ -36,3 +38,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

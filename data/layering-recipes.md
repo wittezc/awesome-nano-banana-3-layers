@@ -1,19 +1,21 @@
-# Nano Banana 3 分层 Prompt 实战模板（Layering Recipes）
+**English** · [简体中文](./layering-recipes.zh-CN.md)
 
-以下 4 套模板均基于 Google 官方开发者文档（`gemini-nano-banana-3` Interactions API）及开源社区实测规律整理，可直接复制使用。
+# Nano Banana 3 Layering Prompt Recipes
+
+These 4 production-ready templates are distilled from the official Google Developer documentation (`gemini-nano-banana-3` Interactions API) and community-tested workflows. Copy and adapt them directly.
 
 ---
 
-## 模板 1：Poster & E-commerce 4-Layer Decomposition（Z-order + 背景自动补全）
+## 1. Poster & E-commerce 4-Layer Decomposition (Z-Order + Background Inpainting)
 
-适用场景：海报、电商主图、宣传画一键拆分为「全画幅对齐的 4 个 RGBA 图层」，便于后续替换背景（Layer 0 Swap）或在前端/设计软件中做 2.5D 视差合成。
+**Use Case:** Split a poster, e-commerce hero image, or promotional visual into 4 full-canvas-registered RGBA layers in a single pass, ready for background replacement (Layer 0 Swap) or 2.5D parallax compositing in web/design tools.
 
-### 关键 API 参数
-- `generation_config.thinking_level`: `"high"`（分层规划需要高思考深度）
-- `response_format.background`: 保持默认或 `"auto"`（不要在整套多图层拆分请求里强制全透明，以免 Layer 0 背景丢失）
+### Key API Parameters
+- `generation_config.thinking_level`: `"high"` (multi-layer spatial planning requires high thinking depth)
+- `response_format.background`: keep default or `"auto"` (do not force full transparency on the entire multi-layer decomposition request, or Layer 0 background will be lost)
 - `response_format.mime_type`: `"image/png"`
 
-### 可复制 Prompt
+### Ready-to-Copy Prompt
 
 ```text
 Decompose this image into 4 separate full-canvas registered layers in strict back-to-front Z-order, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer):
@@ -23,22 +25,22 @@ Decompose this image into 4 separate full-canvas registered layers in strict bac
 (Layer 3 - Foreground Typography) all headline text, badges, and callout lettering isolated at their exact original position and size on a transparent background.
 ```
 
-### 避坑要点
-- 必须明确写 `full-canvas registered` 和 `do not re-center, enlarge, or crop any layer`，否则模型容易把孤立主体自动居中放大，导致无法直接按坐标叠加。
-- Layer 0 必须显式要求 `fully inpainted background with all foreground ... removed`，确保遮挡区域自动补全。
+### Pitfalls & Best Practices
+- Always include `full-canvas registered` and `do not re-center, enlarge, or crop any layer`. Without these constraints, the model tends to auto-center and scale up isolated subjects, breaking pixel-aligned compositing.
+- Explicitly specify `fully inpainted background with all foreground ... removed` for Layer 0 so occluded regions are cleanly reconstructed.
 
 ---
 
-## 模板 2：Anime / VTuber Character RGBA Part Splitting（含防断脖、闭眼层、透明边缘避坑）
+## 2. Anime & VTuber Character RGBA Part Splitting (Live2D-Ready)
 
-适用场景：将二次元立绘 / 虚拟主播（VTuber）角色拆分为可用于 WebGL / Live2D 骨骼绑定的原位透明部件。
+**Use Case:** Split an anime illustration or VTuber character portrait into in-place transparent RGBA parts ready for WebGL or Live2D skeletal rigging.
 
-### 关键 API 参数
-- `response_format.background`: `"transparent"`（单件原位拆层或配合 `previous_interaction_id` 多轮拆分）
-- `response_format.image_size`: `"2K"`（保证发丝、睫毛与五官细节）
+### Key API Parameters
+- `response_format.background`: `"transparent"` (for single-part in-place splitting or multi-turn extraction via `previous_interaction_id`)
+- `response_format.image_size`: `"2K"` (preserves fine hair strands, eyelashes, and facial details)
 - `generation_config.thinking_level`: `"high"`
 
-### 可复制 Prompt（分步原位拆件）
+### Ready-to-Copy Prompt (In-Place Part Extraction)
 
 ```text
 From the exact same 2K character portrait, perform in-place RGBA layer splitting while keeping every anatomical landmark pixel-locked to the original coordinates:
@@ -48,23 +50,23 @@ From the exact same 2K character portrait, perform in-place RGBA layer splitting
 4. Keep all edges sharp and despill-clean; do not add drop shadows, glow halos, or checkerboard patterns.
 ```
 
-### 避坑要点
-- **防断脖铁律**：脖子顶缘切忌半透明羽化淡出，必须向上延展约 `50px` 实心不透明区域藏在下颌背后，旋转头部时才不会露馅。
-- **原画级闭眼层**：直接生成同坐标独立闭眼层，在开合度 `[0.18, 0.56]` 区间与睁眼层交叉淡入淡出，质感远好于网格硬压。
-- **边缘去溢色**：若从绿幕底图（如 `#00FF00`）提取，后处理需配合 RGB 边缘外扩（edge-bleed）与去绿溢色（despill），避免黑边或绿边。
+### Pitfalls & Best Practices
+- **Preventing Neck Gaps:** Never feather or fade the top edge of the neck to semi-transparent. Extend a solid opaque neck cylinder ~50px upward behind the jawline so head rotation never exposes a gap.
+- **Keyframed Closed-Eye Layer:** Generating an independent closed-eye layer at the exact same coordinates and cross-fading with the open-eye layer across openness `[0.18, 0.56]` yields far cleaner results than mesh deformation alone.
+- **Edge Despill:** When extracting from a green-screen base (e.g., `#00FF00`), pair post-processing with RGB edge-bleed and green despill to eliminate dark or green fringes.
 
 ---
 
-## 模板 3：Layered Editable SVG with Live Text & HEX Lock
+## 3. Layered Editable SVG with Live Text & HEX Lock
 
-适用场景：需要导出可二次编辑的矢量海报、SaaS 架构图、品牌物料（包含真实 `<text>` 节点与精确品牌色）。
+**Use Case:** Export editable vector posters, SaaS architecture diagrams, or brand assets with genuine `<text>` nodes and exact brand colors.
 
-### 关键 API 参数
-- `generation_config.image_config.task`: `"svg_layering"`（注意：使用 `svg_layering` 时必须为**单轮请求 / single-turn**）
-- `generation_config.thinking_level`: `"medium"` 或 `"high"`
-- `response_format.mime_type`: `"image/svg+xml"` 或标准图像格式配合 `svg_layering`
+### Key API Parameters
+- `generation_config.image_config.task`: `"svg_layering"` (note: `svg_layering` requires a **single-turn** request)
+- `generation_config.thinking_level`: `"medium"` or `"high"`
+- `response_format.mime_type`: `"image/svg+xml"` or standard image format paired with `svg_layering`
 
-### 可复制 Prompt
+### Ready-to-Copy Prompt
 
 ```text
 Create a minimalist vector graphic poster with clean grouped SVG layers and live editable <text> elements (do not convert text to outlined paths):
@@ -74,28 +76,28 @@ Create a minimalist vector graphic poster with clean grouped SVG layers and live
 Ensure clean vector grouping by semantic layer with zero raster textures, zero photographic gradients, and high contrast.
 ```
 
-### 避坑要点
-- 使用 `task: "svg_layering"` 时**不能**串联多轮 `previous_interaction_id` 对话；如需先定构图再精修颜色，应先做普通多轮或单轮直接锁定 `#HEX` 与引号内的精确文案（quoted copy）及命名字体（named typeface）。
-- 避免要求写实光影、胶片颗粒或复杂渐变，以免输出退化为内嵌位图或碎裂路径。
+### Pitfalls & Best Practices
+- Do **not** chain multi-turn `previous_interaction_id` calls when using `task: "svg_layering"`. If you need to iterate on layout before locking colors, either finish layout exploration in standard multi-turn mode first or lock exact `#HEX` values, quoted copy, and named typefaces in a single turn.
+- Avoid requesting photorealistic lighting, film grain, or complex gradients, which can cause the output to degrade into embedded raster images or fragmented vector paths.
 
 ---
 
-## 模板 4：Clean Transparent PNG Cutout / 2D Sprite（禁止背景冲突词）
+## 4. Clean Transparent PNG Cutout & 2D Game Sprite
 
-适用场景：游戏 2D 精灵图（Sprite Sheet）、UI 图标、贴纸、PPT/网页拼贴素材，要求纯净 Alpha 透明通道，零白边/灰边残留。
+**Use Case:** Game 2D sprite sheets, UI icons, stickers, and slide/web collage assets requiring a pure alpha channel with zero white or gray edge fringes.
 
-### 关键 API 参数
-- `response_format.background`: `"transparent"`（透明通道由 API 参数控制，**不要**在 Prompt 里描述背景）
+### Key API Parameters
+- `response_format.background`: `"transparent"` (let the API parameter control transparency; **do not** describe any background in the prompt)
 - `response_format.mime_type`: `"image/png"`
-- `response_format.aspect_ratio`: 按需指定（如 `"1:1"` 或 `"16:9"`），**不要**把尺寸/比例写进 Prompt
+- `response_format.aspect_ratio`: specify as needed (e.g., `"1:1"` or `"16:9"`); **do not** write dimensions or aspect ratios inside the prompt
 
-### 可复制 Prompt
+### Ready-to-Copy Prompt
 
 ```text
 A crisp 2D pixel-art side-scrolling hero character in an idle stance, facing right, wearing a cyan-trimmed dark tactical coat with a glowing amber visor. Clean silhouette, sharp pixel-aligned outer edges, consistent studio lighting from upper-left, isolated subject only.
 ```
 
-### 避坑要点（反冲突词清单）
-- **严禁出现 `checkerboard` / `transparent grid` / `chessboard`**：模型会真的把黑白灰棋盘格画进 PNG 像素里。
-- **严禁描述任何背景环境或纯色背景**（如 `on a white background`、`studio backdrop`、`minimalist room`）：描述背景会导致主体边缘残留半透明杂色毛边（fringes），破坏 Alpha 抠图质量。
-- **不要在 `task: "upscale"` 请求中附带文本 Prompt**：对透明图做 4K/8K 超分时仅传图片输入并省略 `aspect_ratio`，附带文本会触发 400 报错；同时避免设置 `max_output_tokens` 以免截断图像输出。
+### Pitfalls & Best Practices (Conflict-Word Blocklist)
+- **Never use `checkerboard`, `transparent grid`, or `chessboard`:** The model will literally paint black/white/gray grid squares into the PNG pixels.
+- **Never describe any background environment or solid backdrop** (such as `on a white background`, `studio backdrop`, or `minimalist room`): Describing a background introduces semi-transparent color fringes along subject edges, degrading alpha cutout quality.
+- **Do not attach a text prompt to `task: "upscale"` requests:** When upscaling transparent assets to 4K/8K, pass only the image input and omit `aspect_ratio`—including text triggers a `400` error. Also avoid setting `max_output_tokens`, which can truncate image output.

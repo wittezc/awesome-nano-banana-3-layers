@@ -17,7 +17,9 @@
 
 ## Summary
 
-First-hand evaluation across 475 game art tests demonstrating NB3 alpha-channel PNGs, 20-layer object isolation with hidden-bit inpainting, layered SVG export, and hard masks.
+475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.
+
+475 项游戏美术实测：单次拆出 20 个补全透明图层、分层 SVG、硬遮罩及 3D 贴图重绘。
 
 ## Original Post
 
@@ -50,3 +52,5 @@ First-hand evaluation across 475 game art tests demonstrating NB3 alpha-channel 
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

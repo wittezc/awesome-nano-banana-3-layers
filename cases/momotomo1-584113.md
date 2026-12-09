@@ -17,7 +17,9 @@
 
 ## Summary
 
-Uses NB3 via API to generate 14 separate character part layers with hidden-part inpainting on magenta backgrounds, keying them into an 18-layer Live2D PSD animated in Python.
+Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.
+
+API 洋红底生成 14 个零件，抠像合成 18 层 Live2D PSD 并用 Python 驱动。
 
 ## Original Post
 
@@ -153,3 +155,5 @@ Uses NB3 via API to generate 14 separate character part layers with hidden-part 
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

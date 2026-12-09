@@ -17,7 +17,9 @@
 
 ## Summary
 
-First-hand test using NB3 layer separation and Gemini's Task feature (without API or Antigravity) to convert an anime catgirl illustration into a Live2D-style avatar.
+Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).
+
+免 API 与 Antigravity，仅靠 Gemini Task 拆层将猫娘立绘转为 Live2D。
 
 ## Original Post
 
@@ -30,3 +32,5 @@ First-hand test using NB3 layer separation and Gemini's Task feature (without AP
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

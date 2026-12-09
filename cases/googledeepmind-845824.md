@@ -17,7 +17,9 @@
 
 ## Summary
 
-GoogleDeepMind 官方发布 Nano Banana 3，演示视频展示点选隔离对象与场景拆层效果。
+GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.
+
+GoogleDeepMind 官方发布演示，支持点选隔离对象、场景拆层与生成透明背景。
 
 ## Original Post
 
@@ -28,3 +30,5 @@ GoogleDeepMind 官方发布 Nano Banana 3，演示视频展示点选隔离对象
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

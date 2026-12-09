@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者实测用 NB3 生成图像后执行 convert to layers，并在图像编辑界面展示分层演示。
+Generates an image and runs "convert to layers" inside the editor for multi-layer separation.
+
+先生成图像再执行「convert to layers」，在编辑器中拆分为可编辑多图层。
 
 ## Original Post
 
@@ -30,3 +32,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

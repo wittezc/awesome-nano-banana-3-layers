@@ -17,7 +17,9 @@
 
 ## Summary
 
-展示用 Nano Banana 3 搭配 Sprite Hop 工具将照片转为 1024×256 原生 RGBA 透明底 4 帧游戏精灵图与 JSON 图集，并对比 GPT Image 2.6。
+Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).
+
+照片转 1024×256 RGBA 4 帧精灵图与 JSON 图集，1K 单张约 $0.0336。
 
 ## Original Post
 
@@ -35,3 +37,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

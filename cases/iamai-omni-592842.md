@@ -17,7 +17,9 @@
 
 ## Summary
 
-Builds open-source tool KomaRig using NB3 native transparent layers and occlusion inpainting to split an anime illustration into 10 RGBA parts for 2D Live2D rigging.
+KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.
+
+开源工具 KomaRig 将插画拆为 10 个透明 RGBA 部件并补全遮挡，直出 Live2D。
 
 ## Original Post
 
@@ -32,3 +34,5 @@ Builds open-source tool KomaRig using NB3 native transparent layers and occlusio
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

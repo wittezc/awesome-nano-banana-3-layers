@@ -17,7 +17,9 @@
 
 ## Summary
 
-实测 Nano Banana 3 生成的单文件多层 SVG，按 Z 轴包含 6 张 1024×1024 原生透明 RGBA 图层并跑通 2.5D 转头与表情驱动。
+Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.
+
+单文件 SVG 含 6 张 1024px Z 轴透明 RGBA 图层，跑通 2.5D 转头与表情。
 
 ## Original Post
 
@@ -27,3 +29,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

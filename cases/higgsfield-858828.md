@@ -17,7 +17,9 @@
 
 ## Summary
 
-Higgsfield 接入 Nano Banana 3 的演示视频，展示像编辑设计文件一样拆解图层、遮罩透明与字体编辑的效果。
+Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.
+
+Higgsfield 接入演示，支持图层拆解、遮罩透明、HEX 改色字体编辑与 8K 超分。
 
 ## Original Post
 
@@ -35,3 +37,5 @@ Higgsfield 接入 Nano Banana 3 的演示视频，展示像编辑设计文件一
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-09",
-  "count": 52,
+  "count": 38,
   "cases": [
     {
       "id": "twitter:2130347348953845824",
@@ -16,9 +16,12 @@
         "likes": 33757,
         "views": 5469907
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "showcase",
       "relevance_reason": "GoogleDeepMind 官方发布 Nano Banana 3，演示视频展示点选隔离对象与场景拆层效果。",
+      "summary_en": "GoogleDeepMind launch demo: isolate objects, split scenes into layers, and export alpha backgrounds.",
+      "summary_zh": "GoogleDeepMind 官方发布演示，支持点选隔离对象、场景拆层与生成透明背景。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -30,65 +33,6 @@
         "layer_count": []
       },
       "image": "assets/cases/googledeepmind-845824.jpg"
-    },
-    {
-      "id": "twitter:2130347878157889653",
-      "slug": "nanobanana-889653",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130347878157889653",
-      "author": "NanoBanana",
-      "text": "Introducing Nano Banana 3 🍌🍌🍌\n\nOur best and most precise image model yet, now with:\n\n- transparent backgrounds\n- layer decomposition\n- hex color &amp; font control\n- upscaling up to 8K\n- multi-turn consistency\n\nRolling out now in @GeminiApp, @GoogleAIStudio, and more. https://t.co/PvC0Elv1m2",
-      "created_at": "Tue Dec 08 17:04:48 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 99.1,
-      "metrics": {
-        "likes": 16767,
-        "views": 1046551
-      },
-      "category": "workflow",
-      "case_type": "showcase",
-      "relevance_reason": "NanoBanana 官方发布演示视频，展示透明背景、图层拆解、HEX 颜色与字体控制及多轮一致性能力。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "transparent-png",
-          "rgba-layers",
-          "hex-font",
-          "multi-turn"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/nanobanana-889653.jpg"
-    },
-    {
-      "id": "twitter:2130348006130020494",
-      "slug": "google-020494",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130348006130020494",
-      "author": "Google",
-      "text": "Nano Banana 3 is here 🍌\n\nOur best and most precise image model yet brings new controls for layers, objects, hex colors, fonts, and more. Plus, we’re rolling out higher quality, consistency, and steadier multi-turn edits.\n\nSee what you can do ↓",
-      "created_at": "Tue Dec 08 17:05:19 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 98.1,
-      "metrics": {
-        "likes": 6177,
-        "views": 842717
-      },
-      "category": "workflow",
-      "case_type": "showcase",
-      "relevance_reason": "Google 官方发布演示视频，展示 Nano Banana 3 的图层、对象、HEX 颜色与字体控制及多轮编辑能力。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "hex-font",
-          "multi-turn"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/google-020494.jpg"
     },
     {
       "id": "twitter:2130347339936088108",
@@ -104,9 +48,12 @@
         "likes": 1592,
         "views": 101222
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "showcase",
       "relevance_reason": "GoogleAI 官方长推与演示视频，系统展示扁平图拆层补全、透明背景、可编辑 SVG、HEX/字体控制及多轮编辑。",
+      "summary_en": "Splits flat images into background, object, and text layers with inpainting, SVG, and HEX/font control.",
+      "summary_zh": "将扁平图拆为背景、物体与文字层并自动补全遮挡，支持透明底、SVG 及 HEX 字体控制。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -136,9 +83,12 @@
         "likes": 1286,
         "views": 91726
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "作者实测用 Nano Banana 3 两次请求将人物拆分为 17 个图层并用于 2.5D 自动绑定，附实测演示画面与耗时成本数据。",
+      "summary_en": "Splits a character into 17 RGBA layers in 2 API calls (~$1, 3 min) for 2.5D auto-rigging.",
+      "summary_zh": "2 次 API 请求约 $1、3 分钟将人物拆为 17 个图层，用于 2.5D 自动绑骨。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -151,35 +101,6 @@
         ]
       },
       "image": "assets/cases/rickye55-047455.jpg"
-    },
-    {
-      "id": "twitter:2130348878591566059",
-      "slug": "vamsibatchuk-566059",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130348878591566059",
-      "author": "vamsibatchuk",
-      "text": "!!! Nano Banana 3 is here and the spatial editing is wild 🍌🍌🍌\n\n- you can isolate individual objects\n- split flat images into separate editable layers, export live SVGs, and \n- dial in exact hex codes without wrecking the rest of the scene.\n\nrolling out today in the Gemini app, Flow, Antigravity, and Figma Weave.",
-      "created_at": "Tue Dec 08 17:08:47 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 90.6,
-      "metrics": {
-        "likes": 741,
-        "views": 67560
-      },
-      "category": "workflow",
-      "case_type": "news",
-      "relevance_reason": "转发官方演示视频，展示 Nano Banana 3 隔离对象、拆分为可编辑图层、导出 SVG 及精确 HEX 调色能力。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "editable-svg",
-          "hex-font"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/vamsibatchuk-566059.jpg"
     },
     {
       "id": "twitter:2130359160021934543",
@@ -195,9 +116,12 @@
         "likes": 701,
         "views": 38566
       },
+      "has_video": true,
       "category": "scene3d",
       "case_type": "showcase",
       "relevance_reason": "展示团队基于 Nano Banana 3 构建的交互式演示，将华盛顿广场公园拆分为 5 个深度图层并支持重光与深度排序。",
+      "summary_en": "Separates a park scene into 5 depth layers for arch isolation, relighting, and depth reordering.",
+      "summary_zh": "将公园场景拆为 5 个深度图层，支持孤立拱门重打光与调整前后遮挡顺序。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -225,9 +149,12 @@
         "likes": 569,
         "views": 35468
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "showcase",
       "relevance_reason": "Google Developers 官方推文与演示视频，介绍并展示图层拆解补全、空间遮罩、实时 SVG 及多轮草图转 3D 建模工作流。",
+      "summary_en": "Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.",
+      "summary_zh": "介绍图层拆解补全、空间遮罩与实时 SVG，并演示草图多轮转 Blender 3D 打印台灯。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -257,9 +184,12 @@
         "likes": 560,
         "views": 49535
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "showcase",
       "relevance_reason": "Higgsfield 接入 Nano Banana 3 的演示视频，展示像编辑设计文件一样拆解图层、遮罩透明与字体编辑的效果。",
+      "summary_en": "Higgsfield integration demo: layer decomposition, masks, transparency, and HEX/font editing.",
+      "summary_zh": "Higgsfield 接入演示，支持图层拆解、遮罩透明、HEX 改色字体编辑与 8K 超分。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -272,33 +202,6 @@
         "layer_count": []
       },
       "image": "assets/cases/higgsfield-858828.jpg"
-    },
-    {
-      "id": "twitter:2130349940593574217",
-      "slug": "saboo-shubham-574217",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130349940593574217",
-      "author": "Saboo_Shubham_",
-      "text": "Shipping continues at Google.\n\nIt’s crazy…Nano Banana 3 can split any image into editable layers.\n\nTry it out in Antigravity today. https://t.co/GjdWBFnR9k",
-      "created_at": "Tue Dec 08 17:13:00 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 85.8,
-      "metrics": {
-        "likes": 560,
-        "views": 36992
-      },
-      "category": "workflow",
-      "case_type": "news",
-      "relevance_reason": "转发并展示 Nano Banana 3 将任意图片拆分为可编辑图层的演示视频。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/saboo-shubham-574217.jpg"
     },
     {
       "id": "twitter:2130515288827592842",
@@ -314,9 +217,12 @@
         "likes": 417,
         "views": 26000
       },
+      "has_video": false,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "Builds open-source tool KomaRig using NB3 native transparent layers and occlusion inpainting to split an anime illustration into 10 RGBA parts for 2D Live2D rigging.",
+      "summary_en": "KomaRig open-source tool splits a flat illustration into 10 RGBA parts for 2D Live2D rigging.",
+      "summary_zh": "开源工具 KomaRig 将插画拆为 10 个透明 RGBA 部件并补全遮挡，直出 Live2D。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -343,9 +249,12 @@
         "likes": 367,
         "views": 91359
       },
+      "has_video": true,
       "category": "design",
       "case_type": "news",
       "relevance_reason": "展示 Nano Banana 3 拆解图层与透明通道、直接选中并旋转编辑包装袋印刷图形的演示视频。",
+      "summary_en": "Decomposes a product package into transparent layers to select and rotate printed graphics.",
+      "summary_zh": "将包装袋图像拆为带透明通道的独立图层，直接选中并旋转编辑印刷图形。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -371,9 +280,12 @@
         "likes": 320,
         "views": 23242
       },
+      "has_video": true,
       "category": "character",
       "case_type": "news",
       "relevance_reason": "Reports a workflow splitting an anime character illustration into independent parts with NB3 and assembling a 165 FPS Live2D-style rig viewer in Antigravity.",
+      "summary_en": "Splits an anime illustration into independent parts and builds a 165 FPS Live2D rig in Antigravity.",
+      "summary_zh": "NB3 将二次元立绘拆为独立部件，在 Antigravity 中组装为 165 FPS Live2D。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -399,9 +311,12 @@
         "likes": 303,
         "views": 21063
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "First-hand evaluation across 475 game art tests demonstrating NB3 alpha-channel PNGs, 20-layer object isolation with hidden-bit inpainting, layered SVG export, and hard masks.",
+      "summary_en": "475 game-art tests covering 20-layer isolation with inpainting, alpha PNGs, layered SVG, and UV maps.",
+      "summary_zh": "475 项游戏美术实测：单次拆出 20 个补全透明图层、分层 SVG、硬遮罩及 3D 贴图重绘。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -432,9 +347,12 @@
         "likes": 272,
         "views": 13057
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "作者使用 Nano Banana 3 从单张角色立绘拆出 47 个原生 RGBA 部件，并在自研 WebGL2 Live2D Studio 中实现实时面捕与物理驱动。",
+      "summary_en": "Decomposes a character sheet into a 47-part rig for a zero-SDK WebGL2 Live2D studio with ARKit tracking.",
+      "summary_zh": "从单张立绘拆出 47 个像素对齐部件，在无 SDK 的 WebGL2 工作室中驱动物理与面捕。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -462,9 +380,12 @@
         "likes": 260,
         "views": 15032
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "Uses NB3 via API to generate 14 separate character part layers with hidden-part inpainting on magenta backgrounds, keying them into an 18-layer Live2D PSD animated in Python.",
+      "summary_en": "Generates 14 parts on #FF00FF magenta via API, keyed into an 18-layer Live2D PSD animated in Python.",
+      "summary_zh": "API 洋红底生成 14 个零件，抠像合成 18 层 Live2D PSD 并用 Python 驱动。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -493,9 +414,12 @@
         "likes": 254,
         "views": 16160
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "作者用个人旧橄榄球照片实测 Nano Banana 3 透明 PNG 与图层拆解，输出像素对齐透明层与干净背景补全。",
+      "summary_en": "Converts a flat football photo into pixel-aligned transparent layers with clean background fill.",
+      "summary_zh": "将单张旧橄榄球照片拆分为像素对齐的透明 PNG 图层，并自动补全干净背景。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -507,33 +431,6 @@
         "layer_count": []
       },
       "image": "assets/cases/lloydhightower-540252.jpg"
-    },
-    {
-      "id": "twitter:2130409605205512514",
-      "slug": "javilop-512514",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130409605205512514",
-      "author": "javilop",
-      "text": "Qué LOCURÓN Nano Banana 3\n\n- Te reconoce todas las partes de una imagen y te permite EDITAR directamente ellas... ¡hasta moverlas de sitio, rotarlas, lo que quieras!\n- Descompone la imagen en layers\n- Ediciones de color, texturas, etc. SIN PÉRDIDA de calidad (adios a lo de que la imagen se fuera degradando tras cada edición).\n- 8k upscaling => ESTA DUELE 😅\n\n\"Image is solved\". No queda nada por hacer aquí.\n\nLo siguiente es vídeo, que está solucionado al 90%, pero dudo que dentro de un año no esté \"solved\" también. https://t.co/DQ7UExycbA",
-      "created_at": "Tue Dec 08 21:10:05 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 77.4,
-      "metrics": {
-        "likes": 251,
-        "views": 48593
-      },
-      "category": "design",
-      "case_type": "news",
-      "relevance_reason": "西班牙语推文展示 Nano Banana 3 图层拆解与直接选中旋转包装袋印刷图形的演示视频。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/javilop-512514.jpg"
     },
     {
       "id": "twitter:2130346683296866778",
@@ -549,9 +446,12 @@
         "likes": 240,
         "views": 14854
       },
+      "has_video": false,
       "category": "workflow",
       "case_type": "news",
       "relevance_reason": "Google Cloud 官方开发者指南，配图展示 NB3 的 svg_layering 三层拆解、transparent 背景与 mask 局部编辑效果。",
+      "summary_en": "Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.",
+      "summary_zh": "Google Cloud API 开发指南，展示三层 SVG 拆解、透明背景与遮罩局部编辑。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -579,9 +479,12 @@
         "likes": 218,
         "views": 10661
       },
+      "has_video": true,
       "category": "scene3d",
       "case_type": "first_hand",
       "relevance_reason": "作者用 NB3 将单张产品图拆分为多层，再结合 Claude 制作出带有滚动视差的网页设计实测演示。",
+      "summary_en": "Splits a product photo into layers, stacked by Claude into a multi-plane scroll-parallax web design.",
+      "summary_zh": "将单张产品图拆为多层并由 Claude 排布到不同景深平面，实现网页滚动视差。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -606,9 +509,12 @@
         "likes": 190,
         "views": 41913
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "作者实测用 NB3 生成东京街景并拆分成带透明背景的独立物体图层，在演示视频中将整条街道拆开。",
+      "summary_en": "Splits a Tokyo street scene into isolated object layers with transparent backgrounds.",
+      "summary_zh": "将东京街景拆分为带透明背景的独立物体图层，可在画面中拆解整条街道。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -619,34 +525,6 @@
         "layer_count": []
       },
       "image": "assets/cases/nikhilbhima-375457.jpg"
-    },
-    {
-      "id": "twitter:2130515027530842163",
-      "slug": "nayuengin-842163",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130515027530842163",
-      "author": "nayuengin",
-      "text": "うぉ…これすごい。\n\nローカル生成のイラストをNano Banana 3でパーツ分けして、AntigravityでLive2D風アバターまで組み立てた動画。\n\nパーツ分けで終わらず、角度・目・口・頬の赤みまでパラメータ化したリグとビューアが付いていて、ずっと表情も頭の動きも破綻してない。\n\nNano Banana 3 のレイヤー神通力によってイラスト1枚から動かせるアバターまでが一気通貫になったってかんじ！\n\n今回のこの機能さすがに可能性無限大すぎるでしょｗ https://t.co/dkjjx5MCab",
-      "created_at": "Wed Dec 09 04:09:00 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 72.6,
-      "metrics": {
-        "likes": 185,
-        "views": 12464
-      },
-      "category": "character",
-      "case_type": "news",
-      "relevance_reason": "Highlights a video splitting a locally generated anime illustration into parts with NB3 and assembling a parameterized Live2D-style rig viewer in Antigravity.",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "live2d-rig"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/nayuengin-842163.jpg"
     },
     {
       "id": "twitter:2130387448912081189",
@@ -662,9 +540,12 @@
         "likes": 182,
         "views": 22237
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "作者实测用 NB3 生成图像后执行 convert to layers，并在图像编辑界面展示分层演示。",
+      "summary_en": "Generates an image and runs \"convert to layers\" inside the editor for multi-layer separation.",
+      "summary_zh": "先生成图像再执行「convert to layers」，在编辑器中拆分为可编辑多图层。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -689,9 +570,12 @@
         "likes": 138,
         "views": 35365
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "news",
       "relevance_reason": "Google 官方团队展示将 NB3 图像分层与单元素编辑能力集成到 Google Pics 编辑器中的真实界面演示。",
+      "summary_en": "Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.",
+      "summary_zh": "将图像分层与单元素编辑集成进 Google Pics、Docs、Slides 和 Drive。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -716,9 +600,12 @@
         "likes": 133,
         "views": 11795
       },
+      "has_video": true,
       "category": "design",
       "case_type": "showcase",
       "relevance_reason": "展示 NB3 将广告平面图拆分为完整可拖拽的 Figma 图层树（含气泡、人物、商品袋、重建背景等）。",
+      "summary_en": "Splits an ad poster into a draggable Figma layer tree with characters, props, and rebuilt backdrop.",
+      "summary_zh": "将广告平面图拆分为可拖拽的 Figma 图层树，含人物、气泡、商品与重建背景。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -745,9 +632,12 @@
         "likes": 129,
         "views": 6154
       },
+      "has_video": true,
       "category": "scene3d",
       "case_type": "first_hand",
       "relevance_reason": "作者用 NB3 像素级生成照片、图层、深度图与法线图，并在浏览器中实现 60fps 实时光线追踪重打光演示。",
+      "summary_en": "Generates pixel-aligned layers, depth, and normal maps for 60fps browser ray-marched relighting.",
+      "summary_zh": "生成像素对齐的图层、深度图与法线图，结合 Neon 实现浏览器 60fps 实时光追重打光。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -758,36 +648,6 @@
         "layer_count": []
       },
       "image": "assets/cases/sunset-evm-609756.jpg"
-    },
-    {
-      "id": "twitter:2130349507137482899",
-      "slug": "op7418-482899",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130349507137482899",
-      "author": "op7418",
-      "text": "Nano banana 3 正式发布了！\n\n这次的新版本在图像的可控性上有了非常大的提升。\n\n支持通过点选或者是提示词隔离物体\n支持颜色和字体的精确控制\n支持直接输出透明 PNG\n支持直接输出可以编辑的 SVG 图层\n\n而且 SVG 拖动的时候还会根据背景图片的纹理进行变化。 https://t.co/HrsHHOY0fJ",
-      "created_at": "Tue Dec 08 17:11:17 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 64.2,
-      "metrics": {
-        "likes": 108,
-        "views": 17440
-      },
-      "category": "workflow",
-      "case_type": "news",
-      "relevance_reason": "Introduces NB3 release with a demo of interactive object isolation, transparent PNG output, editable SVG layers, and precise color/font control.",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "transparent-png",
-          "editable-svg",
-          "hex-font"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/op7418-482899.jpg"
     },
     {
       "id": "twitter:2130365831267979384",
@@ -803,9 +663,12 @@
         "likes": 102,
         "views": 4816
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "tutorial",
       "relevance_reason": "整理并附带演示视频展示 NB3 的 12 项核心能力，包含原生透明通道、物体抠图、3-6 层对齐 PNG 拆层、深度图与分层 SVG。",
+      "summary_en": "12-feature showcase covering 3-6 aligned PNG layers, depth maps, hard masks, cutouts, and layered SVG.",
+      "summary_zh": "汇总 12 项能力：3–6 层对齐 PNG 拆层、透明抠图、硬遮罩、深度图与分层 SVG。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -837,9 +700,12 @@
         "likes": 90,
         "views": 5527
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "作者用免费 Gemini 账号实测 NB3 局部改摩托车颜色、保持字体改标题及导出透明 PNG 分层海报，并附分层效果图。",
+      "summary_en": "Free-tier test: recolors a bike, keeps poster fonts, and exports transparent PNG layers (spokes too).",
+      "summary_zh": "免费版实测局部改摩托车配色、保留字体改标题，并导出镂空透明 PNG 分层海报。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -866,9 +732,12 @@
         "likes": 80,
         "views": 2874
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "news",
       "relevance_reason": "NB3 发布演示视频，介绍并展示原生透明背景、图层拆解、物体抠图、硬遮罩编辑与可编辑分层 SVG 能力。",
+      "summary_en": "Launch demo highlighting native transparency, layer splitting, cutouts, hard masks, and layered SVGs.",
+      "summary_zh": "演示原生透明通道、图层拆解、物体抠图、硬遮罩编辑与可编辑分层 SVG 能力。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -896,9 +765,12 @@
         "likes": 65,
         "views": 8580
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "First-hand test using NB3 layer separation and Gemini's Task feature (without API or Antigravity) to convert an anime catgirl illustration into a Live2D-style avatar.",
+      "summary_en": "Turns an anime catgirl illustration into a Live2D-style avatar using only Gemini Task (no API).",
+      "summary_zh": "免 API 与 Antigravity，仅靠 Gemini Task 拆层将猫娘立绘转为 Live2D。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -924,9 +796,12 @@
         "likes": 62,
         "views": 5596
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "First-hand demo using NB3's layer splitting feature to animate a single anime character illustration into a Live2D-style WebGL viewer with FFT placement and spring physics.",
+      "summary_en": "Open-source WebGL Live2D viewer using NB3 layer splitting, FFT placement, and spring physics (no SDK).",
+      "summary_zh": "不用 Live2D SDK，用 NB3 拆层配合 FFT 定位、WebGL 网格变形与弹簧物理驱动立绘。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -952,9 +827,12 @@
         "likes": 48,
         "views": 3039
       },
+      "has_video": false,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "Demonstrates NB3 scribble-guided layered image editing by circling the sky around a Ferris wheel with handwritten '改成雨天' instructions.",
+      "summary_en": "Uses handwritten scribble annotations on a Ferris wheel sky to trigger targeted layered edits.",
+      "summary_zh": "在摩天轮天空手写圈画「改成雨天」草图指令，完成精准局部图层重绘。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -964,34 +842,6 @@
         "layer_count": []
       },
       "image": "assets/cases/jangxiin-521376.jpg"
-    },
-    {
-      "id": "twitter:2130565634241208399",
-      "slug": "tetumemo-208399",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130565634241208399",
-      "author": "tetumemo",
-      "text": "📝Nano Banana 3のレイヤー分け能力が素晴らしすぎる！\nAiDeNierさんが、ローカルで生成したイラスト1枚を、動くアバターに仕立てた\nhttps://t.co/qb2CthtXe5\n\n作り方は3段に分かれている\n・イラストはローカルで生成\n・パーツ分けはNano Banana 3\n・組み立てはAntigravityで、Live2D風のアバターに\n\n出来上がりはブラウザで動くビューアだ\n表情の切り替え（通常・ツン・照れ・ウィンク・驚き・おやすみ）と、うなずき・おしゃべり等のモーションが付いている\n顔の角度、目の開閉、髪や体の揺れまで、スライダーで動かせる\n\n絵を描く所と、動かす所が、別の道具に分かれたカタチ\n私はGeminiのTask機能で雑にやってみたけど、確かにレイヤー分けできちゃいましたね\nhttps://t.co/x35B5ycKm6",
-      "created_at": "Wed Dec 09 07:30:05 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 52.8,
-      "metrics": {
-        "likes": 43,
-        "views": 4493
-      },
-      "category": "character",
-      "case_type": "news",
-      "relevance_reason": "Summarizes AiDeNier's 3-step workflow splitting a local illustration into parts with NB3 and assembling a browser-based Live2D-style avatar viewer in Antigravity.",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "live2d-rig"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/tetumemo-208399.jpg"
     },
     {
       "id": "twitter:2130587677577843025",
@@ -1007,9 +857,12 @@
         "likes": 31,
         "views": 1975
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "Splits a static character illustration into 16 independent layers using NB3 and builds a 120 FPS WebGL Live2D viewer with stencil eye masks and spring physics in Antigravity.",
+      "summary_en": "Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.",
+      "summary_zh": "将立绘拆为 16 层零件，做出带 Stencil 眼罩与弹簧物理的 120 FPS WebGL 查看器。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1022,39 +875,6 @@
         ]
       },
       "image": "assets/cases/geekcatx-843025.jpg"
-    },
-    {
-      "id": "twitter:2130566114493280650",
-      "slug": "sonic0828-280650",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130566114493280650",
-      "author": "sonic0828",
-      "text": "做 AI 游戏美术的朋友，强烈建议收藏这个 Nano Banana 3 测试合集！\n\n@photonstorm 老哥提前测试了几周，累计完成了 475 次测试，并认为这是他用过最适合制作游戏美术的 AI 工具。\n\n几个值得重点关注的能力 👇\n\n• 透明背景：真正带 Alpha 通道的 PNG\n• 资产拆分：单图拆分 20 层，自动补全遮挡区域\n• 物体移除：逐个移除场景物体，适合找物游戏\n• SVG 分层：自动拆解为可编辑的矢量图层\n• 精准遮罩：仅修改指定区域\n• 高清放大：支持 2K、4K、8K 及自定义尺寸\n• UV 贴图：直接修改 3D 模型贴图，保持 UV 对应关系\n• 游戏素材：行走序列帧、精灵图集、无缝纹理、瓦片集\n\n相比单纯提升生图质量，这些能力才是游戏开发者真正需要的，尤其是透明背景、资产拆分和 UV 贴图！\n\n475 个测试案例地址 👇 https://t.co/f655Umn7Mn",
-      "created_at": "Wed Dec 09 07:32:00 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 45.3,
-      "metrics": {
-        "likes": 30,
-        "views": 2530
-      },
-      "category": "workflow",
-      "case_type": "news",
-      "relevance_reason": "Summarizes photonstorm's 475 NB3 game art tests covering alpha-channel PNGs, 20-layer asset splitting with occlusion inpainting, editable SVG layers, and hard masks.",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "background-inpaint",
-          "transparent-png",
-          "editable-svg",
-          "hard-mask"
-        ],
-        "layer_count": [
-          "20 层"
-        ]
-      },
-      "image": "assets/cases/sonic0828-280650.jpg"
     },
     {
       "id": "twitter:2130443304777187637",
@@ -1070,9 +890,12 @@
         "likes": 25,
         "views": 2044
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "tutorial",
       "relevance_reason": "作者发布 2 分钟视频教程，演示从打开 Google 到用 NB3 将海报拆解为多层及透明 PNG 的全过程。",
+      "summary_en": "2-minute walkthrough on Google's free tier: recolor objects, swap text, and export transparent layers.",
+      "summary_zh": "2 分钟教程：免费版拆解海报为透明 PNG 图层，并保持原字体改标题与局部改色。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1099,9 +922,12 @@
         "likes": 25,
         "views": 1464
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "作者使用 Nano Banana 3 自动拆解 DeepSeek 大肥鱼立绘图层并补全遮挡部位，结合 WebGL2 生成可互动 Live2D 模型。",
+      "summary_en": "Zero-manual Live2D pipeline auto-splitting and inpainting a whale mascot into an interactive web rig.",
+      "summary_zh": "零手工修图，自动拆解大肥鱼立绘图层并补全遮挡，生成带视线追踪与物理晃动的网页 Live2D。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1128,9 +954,12 @@
         "likes": 24,
         "views": 2685
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "first_hand",
       "relevance_reason": "用《神奈川冲浪里》横评四个模型拆 7 层效果，实测仅 Nano Banana 3 成功输出 7 张 2K 原生透明底 PNG 图层。",
+      "summary_en": "Benchmarks 4 models on 7-layer splitting of The Great Wave; only NB3 outputs 7 real 2K alpha PNGs.",
+      "summary_zh": "用《神奈川冲浪里》横评四款模型拆 7 层，仅 NB3 一次输出 7 张 2K 原生透明底 PNG。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1158,9 +987,12 @@
         "likes": 16,
         "views": 422
       },
+      "has_video": false,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "实测 Nano Banana 3 生成的单文件多层 SVG，按 Z 轴包含 6 张 1024×1024 原生透明 RGBA 图层并跑通 2.5D 转头与表情驱动。",
+      "summary_en": "Generates a single multi-layer SVG with 6 Z-ordered 1024px RGBA layers for 2.5D head-turn rigging.",
+      "summary_zh": "单文件 SVG 含 6 张 1024px Z 轴透明 RGBA 图层，跑通 2.5D 转头与表情。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1188,9 +1020,12 @@
         "likes": 15,
         "views": 1514
       },
+      "has_video": true,
       "category": "character",
       "case_type": "first_hand",
       "relevance_reason": "作者用 Nano Banana 3 原生 RGBA 拆层与纯 WebGL 将角色设定图做成开源双幕交互网页，实现 Live2D 物理互动与 9 层 3D 切片透视。",
+      "summary_en": "Open-source zero-dependency WebGL dual-mode app: Live2D physics plus a 9-layer 3D X-ray slice view.",
+      "summary_zh": "开源纯 WebGL 网页，用原生 RGBA 拆层实现 Live2D 互动与 9 层 3D 切片展开。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1203,35 +1038,6 @@
         ]
       },
       "image": "assets/cases/qlovedudu-988608.jpg"
-    },
-    {
-      "id": "twitter:2130585921707995317",
-      "slug": "densitylucky-995317",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130585921707995317",
-      "author": "Densitylucky",
-      "text": "我靠，Nano Banana 3 的“拆图层”功能，直接被日本老哥玩出 Live2D 终极用法了 😭\n\n拿一张本地画好的二次元立绘，用 Nano Banana 3 一键拆件分层，再丢进 Antigravity 写绑定和物理，硬生生搓出一个 158 FPS 的 Live2D 动态皮套——傲娇、害羞、眨眼、歪头、呼吸加上双马尾物理摇晃，参数全都能实时拉。\n\n以前做套 Live2D 光找画师拆件补画、找建模师绑骨头动辄几千上万还得排期几周，现在 Nano Banana 3 配上 Antigravity 直接一条龙干完了 😂\n\n二次元皮套和游戏动态立绘这行，怕是要彻底变天了。 https://t.co/tiKAYAPY5M",
-      "created_at": "Wed Dec 09 08:50:42 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 31.1,
-      "metrics": {
-        "likes": 15,
-        "views": 966
-      },
-      "category": "character",
-      "case_type": "news",
-      "relevance_reason": "转述并展示日本开发者用 Nano Banana 3 拆件分层后结合 Antigravity 绑定物理的 158 FPS Live2D 动态皮套界面。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "background-inpaint",
-          "live2d-rig"
-        ],
-        "layer_count": []
-      },
-      "image": "assets/cases/densitylucky-995317.jpg"
     },
     {
       "id": "twitter:2130427067355558372",
@@ -1247,9 +1053,12 @@
         "likes": 14,
         "views": 995
       },
+      "has_video": true,
       "category": "scene3d",
       "case_type": "first_hand",
       "relevance_reason": "作者使用 Nano Banana 3 parallax skill 制作多层透明图像视差场景的实测作品",
+      "summary_en": "Builds a multi-layer parallax scene where every plane is exported as a transparent image via NB3.",
+      "summary_zh": "使用 NB3 视差工作流将场景拆分为多张独立透明图层，制作多层视差效果。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1275,9 +1084,12 @@
         "likes": 12,
         "views": 2667
       },
+      "has_video": true,
       "category": "workflow",
       "case_type": "news",
       "relevance_reason": "转述创作者 Angel 发布的 Nano Banana 3 + Neon 实测演示，展示一键拆解图层、遮挡背景补全、局部重绘与可编辑 SVG 工作流。",
+      "summary_en": "NB3 + Neon demo showing one-click layer splitting, background inpainting, 8K upscale, and layered SVG.",
+      "summary_zh": "NB3 搭配 Neon 演示一键拆解独立图层、补全遮挡背景、局部重绘与可编辑分层 SVG。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1290,36 +1102,6 @@
         "layer_count": []
       },
       "image": "assets/cases/survivors492814-725915.jpg"
-    },
-    {
-      "id": "twitter:2130540832810049901",
-      "slug": "xulijian1994-049901",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130540832810049901",
-      "author": "xulijian1994",
-      "text": "Nano Banana 3 的分层能力，比单纯的生图能力更有商业想象空间\n\n已经有开发者用两次 API 请求、3 分钟、约 1 美元，将一张人物立绘拆成 17 个独立图层，甚至精细到眼白、瞳孔、上下睫毛，再通过自动骨骼绑定让人物动起来\n\n结合 Nano Banana 3 本身强大的素材生成能力，这里面的想象空间非常大\n\n1️⃣ 游戏开发，批量生成角色、装备、道具、场景，并自动拆解为可用的游戏资产\n2️⃣ 虚拟主播，从一张人物立绘到可动的 Live2D 角色\n3️⃣ 动画制作，批量生产可独立操控的人物与场景资产\n4️⃣ 电商设计，商品、背景、装饰元素独立编辑和复用\n5️⃣ 广告制作，一张海报衍生出大量动态广告素材\n\n从素材生成、自动分层到骨骼绑定、资产组装，整个生产流程都有机会实现自动化，过去 AI 生成的是一张图片，现在生产的是能够进入工业化流水线的数字资产，可编辑、可操控、可复用、可批量生产，这才是图像生成模型真正能够大规模商业落地的价值。。 https://t.co/iPYAtjBBWZ",
-      "created_at": "Wed Dec 09 05:51:32 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 24.5,
-      "metrics": {
-        "likes": 12,
-        "views": 2133
-      },
-      "category": "character",
-      "case_type": "news",
-      "relevance_reason": "转述开发者用两次 API 请求、3 分钟约 1 美元将人物立绘拆成 17 个精细图层并自动骨骼绑定的案例，附带商业落地分析。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "live2d-rig"
-        ],
-        "layer_count": [
-          "17 layers"
-        ]
-      },
-      "image": "assets/cases/xulijian1994-049901.jpg"
     },
     {
       "id": "twitter:2130557809435828657",
@@ -1335,9 +1117,12 @@
         "likes": 10,
         "views": 915
       },
+      "has_video": true,
       "category": "character",
       "case_type": "news",
       "relevance_reason": "展示用 Nano Banana 3 搭配 Sprite Hop 工具将照片转为 1024×256 原生 RGBA 透明底 4 帧游戏精灵图与 JSON 图集，并对比 GPT Image 2.6。",
+      "summary_en": "Generates 4-frame 1024x256 RGBA sprite sheets plus JSON atlases from photos (~$0.0336 per 1K image).",
+      "summary_zh": "照片转 1024×256 RGBA 4 帧精灵图与 JSON 图集，1K 单张约 $0.0336。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1350,66 +1135,6 @@
         "layer_count": []
       },
       "image": "assets/cases/densitylucky-828657.jpg"
-    },
-    {
-      "id": "twitter:2130586750187631013",
-      "slug": "gshota666-631013",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130586750187631013",
-      "author": "gshota666",
-      "text": "🚨 Nano Banana 3 的分层能力，可能比单纯生图更值得期待！\n\n视频里的演示非常直观：\n\n两次 API 请求，将一个人物拆成 18 个独立图层，从头发、衣服、四肢，到眼睛、眉毛、鼻子、嘴巴，甚至细化到面部零件。\n\n拆分完成后还能通过 Catchlight 自动绑定骨骼，让静态人物直接动起来，甚至实现眨眼！\n\n这背后的想象空间太大了：\n\n1️⃣ 游戏开发：一键生成可拆分的角色、服装、道具资产。\n\n2️⃣ 虚拟主播：从人物立绘直接生成可驱动的 Live2D 素材。\n\n3️⃣ 动画制作：批量生成角色与场景，再进行独立控制和动画制作。\n\n4️⃣ 电商设计：商品、背景、装饰元素独立分层，随时修改复用。\n\n5️⃣ 广告创作：一张海报直接拆解成多个可编辑元素，批量衍生不同广告素材。\n\n过去 AI 给你一张图片，后续的拆分、绑定、动画还得靠人工。\n\n未来如果这套流程真正打通，AI 交付的就不再只是一张图片，而是一套可以直接进入生产流水线的数字资产。\n\n我觉得这才是 Nano Banana 3 分层能力最值得期待的地方！ https://t.co/jS7nqQMI4U",
-      "created_at": "Wed Dec 09 08:54:00 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 21.7,
-      "metrics": {
-        "likes": 10,
-        "views": 819
-      },
-      "category": "character",
-      "case_type": "news",
-      "relevance_reason": "转述视频演示：两次 API 请求将人物立绘拆为 18 个独立图层并通过 Catchlight 自动绑骨实现眨眼等动态效果。",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "live2d-rig"
-        ],
-        "layer_count": [
-          "18 layers"
-        ]
-      },
-      "image": "assets/cases/gshota666-631013.jpg"
-    },
-    {
-      "id": "twitter:2130542441472180652",
-      "slug": "qlovedudu-180652",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130542441472180652",
-      "author": "QloveDudu",
-      "text": "Built a zero-dependency WebGL interactive Live2D + 9-layer 3D Crystal Anatomy playground using Nano Banana 3's native RGBA layer decomposition — no Cubism, no Spine, no external frameworks ✨\n\n🐾 Act I — Live2D: Jelly-mesh physics w/ fading cat paw prints, crawling black scorpion (tickles, stings nose red, pinches cheeks), 3-mode gaze tracking & Polaroid export 💎 Act II — 3D Crystal Anatomy: 9-layer 3D exploded specimen gallery, live GLSL X-Ray lens, laser scan & 72 BPM beating rose-crystal heart\n\nPlay live & open-source code + layer-splitting notes 👇 \n🔗 Live Demo:\nhttps://t.co/LDIvMJNQWy \n📦 Repo: \nhttps://t.co/HuJ8jbmQxo\n\n#NanoBanana3 #Live2D #WebGL #CreativeCoding",
-      "created_at": "Wed Dec 09 05:57:56 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 20.8,
-      "metrics": {
-        "likes": 10,
-        "views": 794
-      },
-      "category": "character",
-      "case_type": "first_hand",
-      "relevance_reason": "作者用 Nano Banana 3 原生 RGBA 拆层构建零依赖 WebGL 交互式 Live2D 与 9 层 3D 解剖展示项目，含实机界面截图与开源仓库",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "live2d-rig"
-        ],
-        "layer_count": [
-          "9 layers"
-        ]
-      },
-      "image": "assets/cases/qlovedudu-180652.jpg"
     },
     {
       "id": "twitter:2130520313104609663",
@@ -1425,9 +1150,12 @@
         "likes": 8,
         "views": 677
       },
+      "has_video": false,
       "category": "workflow",
       "case_type": "tutorial",
       "relevance_reason": "提供 Nano Banana 3 图层拆解、可编辑 SVG、硬遮罩与 8K 放大的开源入门代码库（TS/Python/REST）及流程示意图",
+      "summary_en": "Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.",
+      "summary_zh": "开源入门代码库（TS/Python/REST），提供图层拆解、分层 SVG、硬遮罩与 8K 放大示例。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1454,9 +1182,12 @@
         "likes": 8,
         "views": 298
       },
+      "has_video": true,
       "category": "design",
       "case_type": "first_hand",
       "relevance_reason": "作者用同 Prompt 跑 4 轮商业海报改稿实测，验证 Nano Banana 3 按 #EA580C 改色锁背景并拆透明层进 Figma 可守住 1817×2272 原画布坐标。",
+      "summary_en": "4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.",
+      "summary_zh": "4 轮实测：精准锁色并守住 1817×2272 Figma 透明层坐标，但 GIF 降至 360p。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1484,9 +1215,12 @@
         "likes": 5,
         "views": 3537
       },
+      "has_video": true,
       "category": "scene3d",
       "case_type": "showcase",
       "relevance_reason": "作者使用 Nano Banana 3 制作分层 3D 视频，画面展示推镜过程中前景逐渐虚化的分层景深效果",
+      "summary_en": "Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers.",
+      "summary_zh": "制作分层 3D 推镜视频，呈现推镜过程中前景逐渐虚化的分层景深效果。",
       "prompt": "",
       "prompt_partial": false,
       "recipe": {
@@ -1494,40 +1228,6 @@
         "layer_count": []
       },
       "image": "assets/cases/alpha-cat-726773.jpg"
-    },
-    {
-      "id": "twitter:2130400203446661362",
-      "slug": "shimis-88-661362",
-      "source": "twitter",
-      "source_url": "https://x.com/i/status/2130400203446661362",
-      "author": "shimis_88",
-      "text": "卧槽 🔥 不会 AI 的设计师 这次天塌了\n\n谷歌刚推出迄今最强的图像模型 Nano Banana 3\nGemini App 免费就能用 👇\n\n1️⃣ 点一下就选中任意物体 只改它 其他不动\n2️⃣ 一张图拆成背景 / 物体 / 文字图层\n3️⃣ 看得懂远近 照片能拆成 5 层单独改光、挪位置\n4️⃣ 原生透明背景 PNG 老图主体一键抠\n5️⃣ 导出分层 SVG 文字还能继续改\n6️⃣ 输 hex 色值精准改色 写字体名换字体\n7️⃣ Mask 局部重绘 还能联网搜图再生成\n8️⃣ 多轮编辑人物不走样 能翻译图里的字\n9️⃣ 原生 2K 能放大到 4K、8K\n🔟 一次出 4 张 风格存好 @ 一下就能调用\n\n在哪用：\n· Gemini App：免费号也能用\n· Flow：网页版新编辑器\n· Antigravity：边写代码边生图\n· AI Studio / API：跟上一代同价 Batch 5 折\n· Adobe、Figma、ComfyUI、Unreal 都已接入\n\n入口：https://t.co/ddJbrjJVMg\n\n官方博客演示：https://t.co/pMGe4Xu3LF",
-      "created_at": "Tue Dec 08 20:32:44 +0000 2026",
-      "added": "2026-12-09",
-      "heat_percentile": 8.5,
-      "metrics": {
-        "likes": 5,
-        "views": 773
-      },
-      "category": "workflow",
-      "case_type": "news",
-      "relevance_reason": "介绍 Nano Banana 3 的 5 层拆图、透明 PNG、分层 SVG 与局部重绘等能力，并附带官方交互式图层选中演示画面",
-      "prompt": "",
-      "prompt_partial": false,
-      "recipe": {
-        "layer_features": [
-          "rgba-layers",
-          "transparent-png",
-          "editable-svg",
-          "hard-mask",
-          "hex-font",
-          "multi-turn"
-        ],
-        "layer_count": [
-          "5 层"
-        ]
-      },
-      "image": "assets/cases/shimis-88-661362.jpg"
     }
   ]
 }

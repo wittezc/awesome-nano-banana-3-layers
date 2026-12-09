@@ -81,6 +81,12 @@ def load_json(path: Path) -> Any:
         return json.load(f)
 
 
+def format_likes_badge(likes: int) -> str:
+    if likes >= 1000:
+        return f"{likes / 1000:.1f}K"
+    return str(likes)
+
+
 def resolve_local_poster(raw_path: str | None, media_dir: Path) -> Path | None:
     if not raw_path or not isinstance(raw_path, str):
         return None
@@ -165,6 +171,7 @@ def prepare_cases(
     existing_by_id: dict[str, str],
     existing_by_url: dict[str, str],
     build_date: str,
+    summaries_map: dict[str, dict[str, str]] | None = None,
 ) -> list[dict[str, Any]]:
     raw_cases = site_data.get("cases", [])
     core_cases = [
@@ -242,6 +249,11 @@ def prepare_cases(
         views = int(metrics.get("views") or 0)
         heat = case.get("heat_percentile")
         heat_val = float(heat) if isinstance(heat, (int, float)) else 0.0
+        has_video = bool(media.get("has_video"))
+
+        slug_summary = (summaries_map or {}).get(slug) or {}
+        summary_en = str(slug_summary.get("en") or "").strip()
+        summary_zh = str(slug_summary.get("zh") or "").strip()
 
         added = existing_by_id.get(cid) or existing_by_url.get(source_url) or build_date
 
@@ -257,9 +269,12 @@ def prepare_cases(
                 "added": added,
                 "heat_percentile": heat_val,
                 "metrics": {"likes": likes, "views": views},
+                "has_video": has_video,
                 "category": category,
                 "case_type": str(extract.get("case_type") or ""),
                 "relevance_reason": str(extract.get("relevance_reason") or "").strip(),
+                "summary_en": summary_en,
+                "summary_zh": summary_zh,
                 "prompt": prompt_str,
                 "prompt_partial": bool(extract.get("prompt_partial")),
                 "recipe": {
@@ -281,11 +296,13 @@ def truncate_one_line(text: str, max_len: int = 110) -> str:
     return clean[: max_len - 1].rstrip() + "…"
 
 
-def format_recipe_meta(case: dict[str, Any]) -> str:
+def format_recipe_meta(case: dict[str, Any], is_zh: bool = False) -> str:
     parts: list[str] = []
     lc = case["recipe"]["layer_count"]
     if lc:
         lc_str = "/".join(lc)
+        if not is_zh:
+            lc_str = re.sub(r"\s*(层|レイヤー)", " layers", lc_str)
         if re.search(r"(layer|层|レイヤー|part)", lc_str, re.I):
             parts.append(lc_str)
         else:
@@ -318,26 +335,39 @@ def case_page_image_src(case: dict[str, Any]) -> str | None:
     return f"../{img}"
 
 
-def parse_recipe_titles(recipes_md_path: Path) -> list[str]:
-    if not recipes_md_path.is_file():
-        return []
-    titles: list[str] = []
-    with recipes_md_path.open("r", encoding="utf-8") as f:
-        for line in f:
-            stripped = line.strip()
-            if stripped.startswith("## "):
-                titles.append(stripped[3:].strip())
-    return titles
-
-
 def slugify_heading(text: str) -> str:
     anchor = text.lower()
     anchor = re.sub(r"[^\w\s-]", "", anchor)
-    anchor = re.sub(r"\s+", "-", anchor.strip())
+    anchor = re.sub(r"\s", "-", anchor.strip())
     return anchor
 
 
-def render_gallery_table(cases: list[dict[str, Any]]) -> str:
+def parse_recipes(recipes_md_path: Path) -> list[dict[str, str]]:
+    if not recipes_md_path.is_file():
+        return []
+    content = recipes_md_path.read_text(encoding="utf-8")
+    sections = re.split(r"(?m)^## ", content)
+    recipes: list[dict[str, str]] = []
+    for sec in sections[1:]:
+        sec_lines = sec.splitlines()
+        title = sec_lines[0].strip() if sec_lines else ""
+        if not title:
+            continue
+        body = "\n".join(sec_lines[1:])
+        m = re.search(r"```text\s*\n(.*?)\n```", body, re.DOTALL)
+        prompt_text = m.group(1).strip() if m else ""
+        recipes.append(
+            {
+                "title": title,
+                "anchor": slugify_heading(title),
+                "prompt": prompt_text,
+            }
+        )
+    return recipes
+
+
+def render_gallery_table(cases: list[dict[str, Any]], lang: str = "en") -> str:
+    is_zh = lang == "zh"
     lines: list[str] = ["<table>"]
     for idx in range(0, len(cases), 3):
         row = cases[idx : idx + 3]
@@ -346,12 +376,20 @@ def render_gallery_table(cases: list[dict[str, Any]]) -> str:
             slug = case["slug"]
             author = html.escape(case["author"], quote=True)
             source_url = html.escape(case["source_url"], quote=True)
-            summary = html.escape(
-                truncate_one_line(case["relevance_reason"] or case["text"], 110),
-                quote=True,
-            )
-            meta = html.escape(format_recipe_meta(case), quote=True)
+            if is_zh:
+                raw_desc = (
+                    case.get("summary_zh")
+                    or case.get("summary_en")
+                    or case["relevance_reason"]
+                )
+            else:
+                raw_desc = case.get("summary_en") or case["relevance_reason"]
+            summary = html.escape(truncate_one_line(raw_desc, 110), quote=True)
+            meta = html.escape(format_recipe_meta(case, is_zh=is_zh), quote=True)
             img_src = readme_image_src(case)
+            media_icon = "🎬" if case.get("has_video") else "🖼️"
+            likes = int((case.get("metrics") or {}).get("likes") or 0)
+            likes_part = f" · ❤️ {format_likes_badge(likes)}" if likes >= 50 else ""
 
             cell_parts = ['    <td width="33%" valign="top">']
             if img_src:
@@ -361,7 +399,8 @@ def render_gallery_table(cases: list[dict[str, Any]]) -> str:
                     f'alt="@{author}" width="100%" /></a><br />'
                 )
             cell_parts.append(
-                f'      <strong>@{author}</strong> · <a href="{source_url}">Post</a> '
+                f'      <strong>@{author}</strong> · {media_icon}{likes_part} '
+                f'· <a href="{source_url}">Post</a> '
                 f'· <a href="./cases/{slug}.md">Details</a><br />'
             )
             if summary:
@@ -381,7 +420,7 @@ def render_readme(
     lang: str,
     cases: list[dict[str, Any]],
     ecosystem: dict[str, Any],
-    recipe_titles: list[str],
+    recipes: list[dict[str, str]],
     build_date: str,
     has_mosaic: bool,
 ) -> str:
@@ -433,14 +472,36 @@ def render_readme(
 
     # Badges
     lines.append(
-        f"![Cases](https://img.shields.io/badge/Cases-{len(cases)}-blue) "
+        f"![Unique Cases](https://img.shields.io/badge/Unique%20Cases-{len(cases)}-blue) "
         f"![Open--Source Tools](https://img.shields.io/badge/Open--Source%20Tools-{len(tools)}-green) "
+        f"![Prompt Recipes](https://img.shields.io/badge/Prompt%20Recipes-{len(recipes)}-purple) "
         f"![Official Guides](https://img.shields.io/badge/Official%20Guides-{len(official_refs)}-orange) "
         f"![Updated](https://img.shields.io/badge/Updated-{build_date.replace('-', '--')}-lightgrey)"
     )
     lines.append("")
 
-    # Top MakeVTuber banner
+    # Quick Jump navigation bar
+    jump_links: list[str] = []
+    if is_zh:
+        jump_links.append("[开源工具与演示](#开源分层工具与在线演示)")
+        jump_links.append("[Prompt 模板](#可复制实战分层-prompt-模板)")
+    else:
+        jump_links.append("[Tools & Demos](#open-source-layering-tools--live-demos)")
+        jump_links.append("[Prompt Recipes](#copy-ready-layering-prompt-recipes)")
+    for cat in active_categories:
+        title = cat["zh"] if is_zh else cat["en"]
+        anchor = slugify_heading(title)
+        count = len(grouped[cat["key"]])
+        jump_links.append(f"[{title} ({count})](#{anchor})")
+    if is_zh:
+        jump_links.append("[Google 官方文档](#google-官方参考文档)")
+        lines.append(f"**Quick Jump:** {' · '.join(jump_links)}")
+    else:
+        jump_links.append("[Official Docs](#official-google-references)")
+        lines.append(f"**Quick Jump:** {' · '.join(jump_links)}")
+    lines.append("")
+
+    # Concise MakeVTuber banner
     if is_zh:
         lines.append(
             f"> 想把拆好的二次元分层立绘直接变成可动的 VTuber 或 PNGTuber 形象？"
@@ -448,61 +509,12 @@ def render_readme(
         )
     else:
         lines.append(
-            f"Looking to turn layered anime art straight into a working VTuber or PNGTuber avatar? "
+            f"> Looking to turn layered anime art straight into a working VTuber or PNGTuber avatar? "
             f"Try [MakeVTuber]({MAKEVTUBER_MODEL_URL}) (or [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL}))."
         )
     lines.append("")
 
-    # Contents
-    lines.append("## 目录" if is_zh else "## Contents")
-    lines.append("")
-    for cat in active_categories:
-        title = cat["zh"] if is_zh else cat["en"]
-        anchor = slugify_heading(title)
-        count = len(grouped[cat["key"]])
-        lines.append(f"- [{title} ({count})](#{anchor})")
-
-    if is_zh:
-        lines.append("- [开源分层工具与在线演示](#开源分层工具与在线演示)")
-        lines.append("- [可复制实战分层 Prompt 模板](#可复制实战分层-prompt-模板)")
-        lines.append("- [Google 官方参考文档](#google-官方参考文档)")
-        lines.append("- [致谢与下架说明](#致谢与下架说明)")
-        lines.append("- [开源协议](#开源协议)")
-    else:
-        lines.append(
-            "- [Open-Source Layering Tools & Live Demos](#open-source-layering-tools--live-demos)"
-        )
-        lines.append(
-            "- [Copy-Ready Layering Prompt Recipes](#copy-ready-layering-prompt-recipes)"
-        )
-        lines.append("- [Official Google References](#official-google-references)")
-        lines.append("- [Credits & Takedown](#credits--takedown)")
-        lines.append("- [License](#license)")
-    lines.append("")
-
-    # Category galleries
-    for cat in active_categories:
-        title = cat["zh"] if is_zh else cat["en"]
-        cat_cases = grouped[cat["key"]]
-        lines.append(f"## {title}")
-        lines.append("")
-        if cat["key"] == "character":
-            if is_zh:
-                lines.append(
-                    f"> 将拆好的角色部件直接驱动起来：体验 [MakeVTuber]({MAKEVTUBER_MODEL_URL}) "
-                    f"或 [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})。"
-                )
-            else:
-                lines.append(
-                    f"> Turn extracted character parts into a live avatar: try "
-                    f"[MakeVTuber]({MAKEVTUBER_MODEL_URL}) or "
-                    f"[PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})."
-                )
-            lines.append("")
-        lines.append(render_gallery_table(cat_cases))
-        lines.append("")
-
-    # Open-source tools table
+    # Open-source tools table (first actionable section)
     if is_zh:
         lines.append("## 开源分层工具与在线演示")
         lines.append("")
@@ -531,29 +543,63 @@ def render_readme(
         )
     lines.append("")
 
-    # Copy-ready recipes
+    # Copy-ready recipes (expandable inline prompt blocks)
+    recipes_file = "./data/layering-recipes.zh-CN.md" if is_zh else "./data/layering-recipes.md"
     if is_zh:
         lines.append("## 可复制实战分层 Prompt 模板")
         lines.append("")
-        lines.append(
-            "完整参数与避坑指南见 [data/layering-recipes.md](./data/layering-recipes.md)："
-        )
+        lines.append("点击展开任意模板即可直接复制 Prompt：")
     else:
         lines.append("## Copy-Ready Layering Prompt Recipes")
         lines.append("")
+        lines.append("Expand any template below to copy the ready-to-use prompt:")
+    lines.append("")
+
+    for recipe in recipes:
+        r_title = html.escape(recipe["title"], quote=True)
+        r_prompt = recipe["prompt"]
+        fence = "````" if "```" in r_prompt else "```"
+        lines.append("<details>")
+        lines.append(f"<summary><strong>{r_title}</strong></summary>")
+        lines.append("")
+        lines.append(f"{fence}text")
+        lines.append(r_prompt)
+        lines.append(fence)
+        lines.append("")
+        lines.append("</details>")
+        lines.append("")
+
+    if is_zh:
         lines.append(
-            "See [data/layering-recipes.md](./data/layering-recipes.md) for full API "
-            "parameters and pitfalls:"
+            f"完整 API 参数与避坑指南见：[data/layering-recipes.zh-CN.md]({recipes_file})"
+        )
+    else:
+        lines.append(
+            f"Full API parameters and pitfalls: [data/layering-recipes.md]({recipes_file})"
         )
     lines.append("")
-    for r_title in recipe_titles:
-        anchor = slugify_heading(r_title)
-        display_title = r_title
-        if not is_zh:
-            display_title = re.sub(r"^模板\s*\d+[：:]\s*", "", display_title)
-            display_title = re.sub(r"（[^）]*）", "", display_title).strip()
-        lines.append(f"- [{display_title}](./data/layering-recipes.md#{anchor})")
-    lines.append("")
+
+    # Category galleries
+    for cat in active_categories:
+        title = cat["zh"] if is_zh else cat["en"]
+        cat_cases = grouped[cat["key"]]
+        lines.append(f"## {title}")
+        lines.append("")
+        if cat["key"] == "character":
+            if is_zh:
+                lines.append(
+                    f"> 将拆好的角色部件直接驱动起来：体验 [MakeVTuber]({MAKEVTUBER_MODEL_URL}) "
+                    f"或 [PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})。"
+                )
+            else:
+                lines.append(
+                    f"> Turn extracted character parts into a live avatar: try "
+                    f"[MakeVTuber]({MAKEVTUBER_MODEL_URL}) or "
+                    f"[PNGTuber Maker]({MAKEVTUBER_PNGTUBER_URL})."
+                )
+            lines.append("")
+        lines.append(render_gallery_table(cat_cases, lang=lang))
+        lines.append("")
 
     # Official refs
     lines.append("## Google 官方参考文档" if is_zh else "## Official Google References")
@@ -593,7 +639,54 @@ def render_readme(
     return "\n".join(lines)
 
 
-def render_case_page(case: dict[str, Any]) -> str:
+def reproduce_workflow_line(category: str, recipes_en: list[dict[str, str]]) -> str:
+    a1 = (
+        recipes_en[0]["anchor"]
+        if len(recipes_en) > 0
+        else "1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting"
+    )
+    a2 = (
+        recipes_en[1]["anchor"]
+        if len(recipes_en) > 1
+        else "2-anime--vtuber-character-rgba-part-splitting-live2d-ready"
+    )
+    a3 = (
+        recipes_en[2]["anchor"]
+        if len(recipes_en) > 2
+        else "3-layered-editable-svg-with-live-text--hex-lock"
+    )
+    a4 = (
+        recipes_en[3]["anchor"]
+        if len(recipes_en) > 3
+        else "4-clean-transparent-png-cutout--2d-game-sprite"
+    )
+    if category == "character":
+        return (
+            "Reproduce a similar workflow: "
+            f"[Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#{a2}). "
+            "Looking to turn layered character parts into a live VTuber avatar? "
+            f"Try [MakeVTuber]({MAKEVTUBER_MODEL_URL})."
+        )
+    if category == "design":
+        return (
+            "Reproduce a similar workflow: "
+            f"[Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#{a1})."
+        )
+    if category == "diagram":
+        return (
+            "Reproduce a similar workflow: "
+            f"[Template 3 (Layered Editable SVG)](../data/layering-recipes.md#{a3})."
+        )
+    return (
+        "Reproduce a similar workflow: "
+        f"[Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#{a1}) "
+        f"& [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#{a4})."
+    )
+
+
+def render_case_page(
+    case: dict[str, Any], recipes_en: list[dict[str, str]] | None = None
+) -> str:
     cat_info = CATEGORY_MAP[case["category"]]
     lines: list[str] = [
         f"# @{case['author']} — {cat_info['en']}",
@@ -610,6 +703,12 @@ def render_case_page(case: dict[str, Any]) -> str:
     layer_features = ", ".join(case["recipe"]["layer_features"]) or "—"
     layer_count = ", ".join(case["recipe"]["layer_count"]) or "—"
     metrics = case["metrics"]
+
+    summary_en = case.get("summary_en") or case["relevance_reason"] or "—"
+    summary_zh = case.get("summary_zh") or ""
+    summary_lines = [summary_en]
+    if summary_zh:
+        summary_lines.extend(["", summary_zh])
 
     lines.extend(
         [
@@ -629,7 +728,7 @@ def render_case_page(case: dict[str, Any]) -> str:
             "",
             "## Summary",
             "",
-            case["relevance_reason"] or "—",
+            *summary_lines,
             "",
             "## Original Post",
             "",
@@ -653,6 +752,8 @@ def render_case_page(case: dict[str, Any]) -> str:
         lines.append(fence)
     else:
         lines.append(NO_VERBATIM_PROMPT_MSG)
+        lines.append("")
+        lines.append(reproduce_workflow_line(case["category"], recipes_en or []))
     lines.append("")
 
     return "\n".join(lines)
@@ -673,9 +774,12 @@ def render_cases_json(cases: list[dict[str, Any]], build_date: str) -> str:
                 "added": case["added"],
                 "heat_percentile": case["heat_percentile"],
                 "metrics": case["metrics"],
+                "has_video": case["has_video"],
                 "category": case["category"],
                 "case_type": case["case_type"],
                 "relevance_reason": case["relevance_reason"],
+                "summary_en": case["summary_en"],
+                "summary_zh": case["summary_zh"],
                 "prompt": case["prompt"],
                 "prompt_partial": case["prompt_partial"],
                 "recipe": case["recipe"],
@@ -740,7 +844,9 @@ def render_llms_txt(
     lines.append("## Cases")
     lines.append("")
     for case in cases:
-        reason = truncate_one_line(case["relevance_reason"] or case["text"], 90)
+        reason = truncate_one_line(
+            case.get("summary_en") or case["relevance_reason"] or case["text"], 90
+        )
         lines.append(
             f"- [@{case['author']}](./cases/{case['slug']}.md) [{case['category']}]: {reason}"
         )
@@ -810,7 +916,11 @@ def run_ffmpeg_mosaic(poster_paths: list[Path], dst: Path) -> None:
     subprocess.run(cmd, check=True)
 
 
-def check_outputs(repo_dir: Path, expected_files: dict[str, str]) -> int:
+def check_outputs(
+    repo_dir: Path,
+    expected_files: dict[str, str],
+    expected_asset_names: set[str] | None = None,
+) -> int:
     mismatches = 0
     for rel_path, expected_content in sorted(expected_files.items()):
         target = repo_dir / rel_path
@@ -845,6 +955,24 @@ def check_outputs(repo_dir: Path, expected_files: dict[str, str]) -> int:
                 )
                 mismatches += 1
 
+    if expected_asset_names is not None:
+        assets_cases_dir = repo_dir / "assets" / "cases"
+        if assets_cases_dir.is_dir():
+            for existing_img in sorted(assets_cases_dir.glob("*.jpg")):
+                if existing_img.name not in expected_asset_names:
+                    print(
+                        f"[CHECK FAIL] Unexpected extra asset image: assets/cases/{existing_img.name}",
+                        file=sys.stderr,
+                    )
+                    mismatches += 1
+            for expected_img in sorted(expected_asset_names):
+                if not (assets_cases_dir / expected_img).is_file():
+                    print(
+                        f"[CHECK FAIL] Missing asset image: assets/cases/{expected_img}",
+                        file=sys.stderr,
+                    )
+                    mismatches += 1
+
     if mismatches > 0:
         print(f"Check failed with {mismatches} mismatch(es).", file=sys.stderr)
         return 1
@@ -859,12 +987,18 @@ def main() -> int:
     media_dir = Path(args.media_dir)
 
     ecosystem_path = repo_dir / "data" / "ecosystem.json"
-    recipes_path = repo_dir / "data" / "layering-recipes.md"
+    recipes_en_path = repo_dir / "data" / "layering-recipes.md"
+    recipes_zh_path = repo_dir / "data" / "layering-recipes.zh-CN.md"
+    summaries_path = repo_dir / "data" / "summaries.json"
     cases_json_path = repo_dir / "data" / "cases.json"
 
     site_data = load_json(site_json_path)
     ecosystem = load_json(ecosystem_path)
-    recipe_titles = parse_recipe_titles(recipes_path)
+    recipes_en = parse_recipes(recipes_en_path)
+    recipes_zh = parse_recipes(recipes_zh_path) or recipes_en
+    summaries_map: dict[str, dict[str, str]] = (
+        load_json(summaries_path) if summaries_path.is_file() else {}
+    )
 
     manifest_path = media_dir / "manifest.json"
     manifest_map: dict[str, dict[str, Any]] = {}
@@ -887,6 +1021,7 @@ def main() -> int:
         existing_by_id=existing_by_id,
         existing_by_url=existing_by_url,
         build_date=args.date,
+        summaries_map=summaries_map,
     )
 
     local_posters = [
@@ -896,23 +1031,36 @@ def main() -> int:
 
     expected_files: dict[str, str] = {
         "README.md": render_readme(
-            "en", cases, ecosystem, recipe_titles, args.date, has_mosaic
+            "en", cases, ecosystem, recipes_en, args.date, has_mosaic
         ),
         "README.zh-CN.md": render_readme(
-            "zh", cases, ecosystem, recipe_titles, args.date, has_mosaic
+            "zh", cases, ecosystem, recipes_zh, args.date, has_mosaic
         ),
         "data/cases.json": render_cases_json(cases, args.date),
         "llms.txt": render_llms_txt(cases, ecosystem, args.date),
     }
     for case in cases:
-        expected_files[f"cases/{case['slug']}.md"] = render_case_page(case)
+        expected_files[f"cases/{case['slug']}.md"] = render_case_page(
+            case, recipes_en=recipes_en
+        )
+
+    expected_asset_names = {
+        f"{case['slug']}.jpg"
+        for case in cases
+        if case["_local_poster_path"] is not None
+    }
 
     if args.check:
-        return check_outputs(repo_dir, expected_files)
+        return check_outputs(
+            repo_dir, expected_files, expected_asset_names=expected_asset_names
+        )
 
-    # Write media assets
+    # Write media assets and clean stale case images
     cases_assets_dir = repo_dir / "assets" / "cases"
     cases_assets_dir.mkdir(parents=True, exist_ok=True)
+    for old_img in cases_assets_dir.glob("*.jpg"):
+        if old_img.name not in expected_asset_names:
+            old_img.unlink()
     import hashlib
     by_cat_imgs: dict[str, list[Path]] = {}
     seen_hashes: set[str] = set()

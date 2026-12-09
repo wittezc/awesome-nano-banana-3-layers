@@ -17,7 +17,9 @@
 
 ## Summary
 
-Splits a static character illustration into 16 independent layers using NB3 and builds a 120 FPS WebGL Live2D viewer with stencil eye masks and spring physics in Antigravity.
+Splits an illustration into 16 parts for a 120 FPS WebGL Live2D viewer with stencil eye masks.
+
+将立绘拆为 16 层零件，做出带 Stencil 眼罩与弹簧物理的 120 FPS WebGL 查看器。
 
 ## Original Post
 
@@ -34,3 +36,5 @@ Splits a static character illustration into 16 independent layers using NB3 and 
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 2 (Anime & VTuber Character RGBA Part Splitting)](../data/layering-recipes.md#2-anime--vtuber-character-rgba-part-splitting-live2d-ready). Looking to turn layered character parts into a live VTuber avatar? Try [MakeVTuber](https://makevtuber.com/ai-vtuber-model?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-layers).

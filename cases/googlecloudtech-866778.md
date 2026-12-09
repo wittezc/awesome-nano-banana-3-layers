@@ -17,7 +17,9 @@
 
 ## Summary
 
-Google Cloud 官方开发者指南，配图展示 NB3 的 svg_layering 三层拆解、transparent 背景与 mask 局部编辑效果。
+Google Cloud API guide covering 3-layer SVG decomposition, transparent PNGs, and mask-based edits.
+
+Google Cloud API 开发指南，展示三层 SVG 拆解、透明背景与遮罩局部编辑。
 
 ## Original Post
 
@@ -30,3 +32,5 @@ Google Cloud 官方开发者指南，配图展示 NB3 的 svg_layering 三层拆
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

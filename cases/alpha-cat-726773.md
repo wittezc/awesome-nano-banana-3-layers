@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者使用 Nano Banana 3 制作分层 3D 视频，画面展示推镜过程中前景逐渐虚化的分层景深效果
+Builds a layered 3D push-in video with gradual foreground bokeh defocus using NB3 depth layers.
+
+制作分层 3D 推镜视频，呈现推镜过程中前景逐渐虚化的分层景深效果。
 
 ## Original Post
 
@@ -28,3 +30,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

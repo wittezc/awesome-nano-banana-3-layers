@@ -17,7 +17,9 @@
 
 ## Summary
 
-Google Developers 官方推文与演示视频，介绍并展示图层拆解补全、空间遮罩、实时 SVG 及多轮草图转 3D 建模工作流。
+Covers layer decomposition, hard masks, live SVG, and a sketch-to-Blender 3D lamp workflow.
+
+介绍图层拆解补全、空间遮罩与实时 SVG，并演示草图多轮转 Blender 3D 打印台灯。
 
 ## Original Post
 
@@ -36,3 +38,5 @@ Google Developers 官方推文与演示视频，介绍并展示图层拆解补�
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

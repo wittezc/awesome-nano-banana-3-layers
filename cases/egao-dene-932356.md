@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用同 Prompt 跑 4 轮商业海报改稿实测，验证 Nano Banana 3 按 #EA580C 改色锁背景并拆透明层进 Figma 可守住 1817×2272 原画布坐标。
+4-turn ad test: locks #EA580C colors and 1817x2272 Figma canvas alignment, but drops GIFs to 360p.
+
+4 轮实测：精准锁色并守住 1817×2272 Figma 透明层坐标，但 GIF 降至 360p。
 
 ## Original Post
 
@@ -31,3 +33,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting).

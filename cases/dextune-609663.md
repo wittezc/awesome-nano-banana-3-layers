@@ -17,7 +17,9 @@
 
 ## Summary
 
-提供 Nano Banana 3 图层拆解、可编辑 SVG、硬遮罩与 8K 放大的开源入门代码库（TS/Python/REST）及流程示意图
+Open-source starter repo (TS, Python, REST) for layer decomposition, layered SVGs, masks, and 8K.
+
+开源入门代码库（TS/Python/REST），提供图层拆解、分层 SVG、硬遮罩与 8K 放大示例。
 
 ## Original Post
 
@@ -34,3 +36,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

@@ -17,7 +17,9 @@
 
 ## Summary
 
-Google 官方团队展示将 NB3 图像分层与单元素编辑能力集成到 Google Pics 编辑器中的真实界面演示。
+Integrates NB3 layer splitting and single-element editing into Google Pics, Docs, Slides, and Drive.
+
+将图像分层与单元素编辑集成进 Google Pics、Docs、Slides 和 Drive。
 
 ## Original Post
 
@@ -30,3 +32,5 @@ Google 官方团队展示将 NB3 图像分层与单元素编辑能力集成到 G
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).

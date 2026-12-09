@@ -17,7 +17,9 @@
 
 ## Summary
 
-作者用个人旧橄榄球照片实测 Nano Banana 3 透明 PNG 与图层拆解，输出像素对齐透明层与干净背景补全。
+Converts a flat football photo into pixel-aligned transparent layers with clean background fill.
+
+将单张旧橄榄球照片拆分为像素对齐的透明 PNG 图层，并自动补全干净背景。
 
 ## Original Post
 
@@ -28,3 +30,5 @@
 ## Prompt
 
 The creator shared a visual/video demo without posting a verbatim text prompt in the main post. See the original post for details.
+
+Reproduce a similar workflow: [Template 1 (Poster & E-commerce 4-Layer Decomposition)](../data/layering-recipes.md#1-poster--e-commerce-4-layer-decomposition-z-order--background-inpainting) & [Template 4 (Clean Transparent PNG Cutout & 2D Game Sprite)](../data/layering-recipes.md#4-clean-transparent-png-cutout--2d-game-sprite).
