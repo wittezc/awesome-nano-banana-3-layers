@@ -302,6 +302,7 @@
 
 | 项目 | 分类 | Stars | 在线演示 | 简介 |
 | --- | --- | ---: | --- | --- |
+| [livliv-dev/player](https://github.com/livliv-dev/player) | `live2d_character` | 1717 | [演示](https://livliv-dev.github.io/player/example/import.html) | 零依赖 WebGL2 二次元角色播放器（~57 KB gz），支持口型同步、面捕与直读分层 PSD 及各大 NB3 拆件包。 |
 | [scumble-app/scumble](https://github.com/scumble-app/scumble) | `editor_studio` | 195 | [演示](https://scumble-app.github.io/scumble/) | 开源 AI 局部重绘编辑器，支持独立图层与 PSD 导出。 |
 | [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | `3d_scene` | 113 | [演示](https://xikhar.github.io/playbanana3/) | 基于 NB3 深度与法线图在浏览器重建可交互 3D 场景。 |
 | [VITASID57/nanobanana3-live2d-playground](https://github.com/VITASID57/nanobanana3-live2d-playground) | `live2d_character` | 5 | [演示](https://vitasid57.github.io/nanobanana3-live2d-playground/) | 零依赖 WebGL Live2D 与 9 层琉璃解剖游乐场。 |
