@@ -2,6 +2,24 @@
   "checked_at": "2026-12-09",
   "tools": [
     {
+      "full_name": "livliv-dev/player",
+      "url": "https://github.com/livliv-dev/player",
+      "stars": 1717,
+      "forks": 177,
+      "created_at": "2026-11-04T03:28:33Z",
+      "category": "live2d_character",
+      "nb3_capabilities": [
+        "psd_layer_import",
+        "universal_nb3_rig_import",
+        "webgl2_25d_runtime",
+        "lip_sync_and_face_tracking",
+        "soft_part_physics"
+      ],
+      "live_demo_url": "https://livliv-dev.github.io/player/example/import.html",
+      "one_liner_en": "Zero-dependency WebGL2 2.5D character player (~57 KB gz) with lip sync, face tracking, and direct browser import for layered PSDs and NB3 rig packages.",
+      "one_liner_zh": "零依赖 WebGL2 二次元角色播放器（~57 KB gz），支持口型同步、面捕与直读分层 PSD 及各大 NB3 拆件包。"
+    },
+    {
       "full_name": "scumble-app/scumble",
       "url": "https://github.com/scumble-app/scumble",
       "stars": 195,

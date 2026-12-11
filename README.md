@@ -302,6 +302,7 @@ Explore curated examples of how Google Nano Banana 3 (`gemini-nano-banana-3`) le
 
 | Project | Category | Stars | Live Demo | What it does |
 | --- | --- | ---: | --- | --- |
+| [livliv-dev/player](https://github.com/livliv-dev/player) | `live2d_character` | 1717 | [Demo](https://livliv-dev.github.io/player/example/import.html) | Zero-dependency WebGL2 2.5D character player (~57 KB gz) with lip sync, face tracking, and direct browser import for layered PSDs and NB3 rig packages. |
 | [scumble-app/scumble](https://github.com/scumble-app/scumble) | `editor_studio` | 195 | [Demo](https://scumble-app.github.io/scumble/) | Open-source desktop AI inpainting editor turning every edit into a color-matched layer with PSD export. |
 | [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | `3d_scene` | 113 | [Demo](https://xikhar.github.io/playbanana3/) | Browser-based 3D scene reconstructor using Nano Banana 3 depth, normal, segment, and background maps. |
 | [VITASID57/nanobanana3-live2d-playground](https://github.com/VITASID57/nanobanana3-live2d-playground) | `live2d_character` | 5 | [Demo](https://vitasid57.github.io/nanobanana3-live2d-playground/) | Zero-dependency WebGL Live2D and 9-layer 3D crystal anatomy playground powered by NB3 RGBA layers. |
